@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "record": {
+    "key": "cloudflare/l5uf6ck9jgpb",
+    "vendor": "cloudflare",
+    "native_id": "l5uf6ck9jgpb",
+    "title": "Availability issues affecting Workers AI Deepgram models",
+    "url": "https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb",
+    "impact": "minor",
+    "status": "resolved",
+    "started_at": "2026-11-29T02:54:01.999Z",
+    "resolved_at": "2026-11-29T03:24:47.547Z",
+    "duration_minutes": 30,
+    "components": [
+      "Workers AI"
+    ],
+    "updates": [
+      {
+        "native_id": "0qyzpb2sdtzj",
+        "status": "investigating",
+        "body": "We are investigating an issue affecting the availability of Workers AI Deepgram models. The following models are currently unavailable or at risk of becoming unavailable:\n@cf/deepgram/nova-3\n@cf/deepgram/aura-1\n@cf/deepgram/aura-2-en\n@cf/deepgram/aura-2-es\n@cf/deepgram/flux\n\nCustomers using these models may experience failed inference requests or be unable to access the affected models.\n\nOur engineering team is investigating the cause and working to restore full availability. More updates to follow shortly.",
+        "created_at": "2026-11-29T02:54:01.998Z"
+      },
+      {
+        "native_id": "r06d3ceckj3h",
+        "status": "identified",
+        "body": "The issue has been identified and a fix is being implemented.",
+        "created_at": "2026-11-29T02:56:24.07Z"
+      },
+      {
+        "native_id": "hy9yiiw3kulu",
+        "status": "monitoring",
+        "body": "A fix has been implemented and we are monitoring the results.",
+        "created_at": "2026-11-29T03:14:22.373Z"
+      },
+      {
+        "native_id": "twk0xzf2zz74",
+        "status": "resolved",
+        "body": "This incident has been resolved.",
+        "created_at": "2026-11-29T03:24:47.547Z"
+      }
+    ],
+    "first_seen_at": "0001-01-01T00:00:00Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2024-02-14T15:05:51.000Z",
+          "description": "Workers AI allows you to run machine learning models, on the Cloudflare network, from your own code – whether that be from Workers, Pages, or anywhere via REST API.",
+          "group": false,
+          "group_id": "1km35smx8p41",
+          "id": "zvm7mqn92xzc",
+          "name": "Workers AI",
+          "only_show_if_degraded": false,
+          "page_id": "yh6f0r4529hb",
+          "position": 1,
+          "showcase": false,
+          "start_date": "2024-02-14",
+          "status": "operational",
+          "updated_at": "2026-11-29T03:24:47.547Z"
+        }
+      ],
+      "created_at": "2026-11-29T02:54:01.998Z",
+      "id": "l5uf6ck9jgpb",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": null,
+          "body": "This incident has been resolved.",
+          "created_at": "2026-11-29T03:24:47.547Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-11-29T03:24:47.547Z",
+          "id": "twk0xzf2zz74",
+          "incident_id": "l5uf6ck9jgpb",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-11-29T03:24:47.547Z"
+        },
+        {
+          "affected_components": null,
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "created_at": "2026-11-29T03:14:22.373Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-11-29T03:14:22.373Z",
+          "id": "hy9yiiw3kulu",
+          "incident_id": "l5uf6ck9jgpb",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-11-29T03:14:22.373Z"
+        },
+        {
+          "affected_components": null,
+          "body": "The issue has been identified and a fix is being implemented.",
+          "created_at": "2026-11-29T02:56:24.070Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-11-29T02:56:24.070Z",
+          "id": "r06d3ceckj3h",
+          "incident_id": "l5uf6ck9jgpb",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-11-29T02:56:24.070Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "zvm7mqn92xzc",
+              "name": "AI - Workers AI",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are investigating an issue affecting the availability of Workers AI Deepgram models. The following models are currently unavailable or at risk of becoming unavailable:\n@cf/deepgram/nova-3\n@cf/deepgram/aura-1\n@cf/deepgram/aura-2-en\n@cf/deepgram/aura-2-es\n@cf/deepgram/flux\n\nCustomers using these models may experience failed inference requests or be unable to access the affected models.\n\nOur engineering team is investigating the cause and working to restore full availability. More updates to follow shortly.",
+          "created_at": "2026-11-29T02:54:01.998Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-11-29T02:54:01.998Z",
+          "id": "0qyzpb2sdtzj",
+          "incident_id": "l5uf6ck9jgpb",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-11-29T02:54:01.998Z"
+        }
+      ],
+      "monitoring_at": null,
+      "name": "Availability issues affecting Workers AI Deepgram models",
+      "page_id": "yh6f0r4529hb",
+      "reminder_intervals": null,
+      "resolved_at": "2026-11-29T03:24:47.547Z",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb",
+      "started_at": "2026-11-29T02:54:01.999Z",
+      "status": "resolved",
+      "updated_at": "2026-11-29T03:24:47.547Z"
+    }
+  }
+}
