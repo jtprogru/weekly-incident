@@ -13,7 +13,7 @@
 ## 1. anthropic — Claude for Microsoft 365 add-in missing for some users
 
 - URL: https://stspg.io/ffdq2qfv8frk
-- Window: 2026-11-24 00:10 UTC to now (6d 18h 13m, ongoing)
+- Window: 2026-11-24 00:10 UTC to now (6d 19h 37m, ongoing)
 - Impact: major, status: monitoring
 - Components: claude.ai
 

@@ -1,6 +1,6 @@
 # Week 2026-W48
 
-2026-11-23 to 2026-11-29 (UTC). Generated 2026-11-30 18:24.
+2026-11-23 to 2026-11-29 (UTC). Generated 2026-11-30 19:48.
 
 42 canonical incidents, 19 above threshold.
 
@@ -16,7 +16,7 @@
 
 | # | Vendor | Incident | Started (UTC) | Duration | Impact | Components | Score |
 |---|--------|----------|---------------|----------|--------|------------|-------|
-| 1 | anthropic | [Claude for Microsoft 365 add-in missing for some users](https://stspg.io/ffdq2qfv8frk) | 2026-11-24 00:10 | 6d 18h 13m (ongoing) | major | claude.ai | 14600 = 9733 × 1 × 1.5 |
+| 1 | anthropic | [Claude for Microsoft 365 add-in missing for some users](https://stspg.io/ffdq2qfv8frk) | 2026-11-24 00:10 | 6d 19h 37m (ongoing) | major | claude.ai | 14726 = 9817 × 1 × 1.5 |
 | 2 | cloudflare | [Cloudflare Workers API – Delayed or Inconsistent Responses](https://www.cloudflarestatus.com/incidents/00dp7cliyqqt) | 2026-11-23 13:52 | 1d 7h 43m | minor | Workers | 3425 = 1903 × 1 × 1.8 |
 | 3 | cloudflare | [Magic Transit Degraded Performance](https://www.cloudflarestatus.com/incidents/no721jcnlrbh) | 2026-11-24 11:29 | 20h 47m | major | Magic Transit | 2245 = 1247 × 1 × 1.8 |
 | 4 | openai | [Elevated errors with Codex GitHub reviews and pull request merges](https://status.openai.com/incidents/01M89RGC3STKK2MT53TXHFMY4H) | 2026-11-25 16:27 | 21h 40m | minor | — | 1950 = 1300 × 1 × 1.5 |
@@ -45,7 +45,7 @@ Score is duration in minutes, times component count, times vendor weight.
 - URL: https://stspg.io/ffdq2qfv8frk
 - Started: 2026-11-24 00:10 UTC
 - Resolved: ongoing
-- Duration: 6d 18h 13m
+- Duration: 6d 19h 37m
 - Impact: major, status: monitoring
 - Components: claude.ai
 - Canonical incident: [ci-b59c3c1d31db38e074111c0b](#ci-b59c3c1d31db38e074111c0b)
