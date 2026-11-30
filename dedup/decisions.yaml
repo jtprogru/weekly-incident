@@ -1,4 +1,4 @@
-# Reviewed legacy timestamp contradictions; original dates and payloads stay intact.
+# Reviewed timestamp contradictions; original dates and payloads stay intact.
 schema_version: 1
 decisions:
   - id: legacy-time-anthropic-1019wwb67615
@@ -254,3 +254,14 @@ decisions:
     value: true
     expected_hashes:
       "openai/01M5G9QQ9V4CYDWFRYF9BWZ5GG": c604e7eaa7affb755e8a28e11eb6592b5b69f566cc28f21c8c57e900a1dfd988
+  - id: unknown-duration-openai-01M8PEZ6ST0071XMVZ4067FTR0
+    type: field_override
+    members: ["openai/01M8PEZ6ST0071XMVZ4067FTR0"]
+    reason: "В raw нет started_at. Карточка создана в 14:50:30 UTC, после resolved_at (14:07 UTC). Время 13:08 UTC относится к сообщению о расследовании и не подтверждает начало сбоя. Длительность неизвестна."
+    evidence: ["data/2026/W49/openai.json#openai/01M8PEZ6ST0071XMVZ4067FTR0", "snapshot:5829a96e57ed6c9c701e1f6ee1c5ecbf2510e2ebaa2cfe76d7b7444165dc7f01"]
+    author: Codex
+    at: 2026-11-30T17:52:49Z
+    field: duration_unknown
+    value: true
+    expected_hashes:
+      "openai/01M8PEZ6ST0071XMVZ4067FTR0": 5829a96e57ed6c9c701e1f6ee1c5ecbf2510e2ebaa2cfe76d7b7444165dc7f01

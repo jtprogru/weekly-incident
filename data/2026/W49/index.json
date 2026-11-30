@@ -1,0 +1,123 @@
+{
+  "dedup": {
+    "rules_version": "identity-v1",
+    "source_records_total": 3,
+    "source_versions_total": 3,
+    "canonical_incidents_total": 3,
+    "merged_source_records_total": 0,
+    "pending_candidate_pairs": 0,
+    "conflicted_groups_total": 0
+  },
+  "week": "2026-W49",
+  "from": "2026-11-30T00:00:00Z",
+  "to": "2026-12-07T00:00:00Z",
+  "generated_at": "2026-11-30T17:52:49Z",
+  "sources": null,
+  "incidents": [
+    {
+      "canonical": {
+        "id": "ci-38a7bc02c46dc11431d737c7",
+        "sources": [
+          {
+            "key": "cloudflare/w4ln07q2sqx0",
+            "path": "2026/W49/cloudflare.json",
+            "url": "https://www.cloudflarestatus.com/incidents/w4ln07q2sqx0"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-38a7bc02c46dc11431d737c7",
+      "vendor": "cloudflare",
+      "title": "R2 elevated 500 errors",
+      "url": "https://www.cloudflarestatus.com/incidents/w4ln07q2sqx0",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-11-30T06:00:00Z",
+      "resolved_at": "2026-11-30T12:41:00Z",
+      "duration_minutes": 401,
+      "ongoing": false,
+      "components": [
+        "R2"
+      ],
+      "score": {
+        "value": 721.8000000000001,
+        "duration_minutes": 401,
+        "components": 1,
+        "vendor_weight": 1.8
+      },
+      "above_threshold": true
+    },
+    {
+      "canonical": {
+        "id": "ci-e2111010e10881c1905fb5fb",
+        "sources": [
+          {
+            "key": "cloudflare/41yg9vcjbt2a",
+            "path": "2026/W49/cloudflare.json",
+            "url": "https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-e2111010e10881c1905fb5fb",
+      "vendor": "cloudflare",
+      "title": "R2 elevated 500 errors",
+      "url": "https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-11-30T12:30:21.123Z",
+      "resolved_at": "2026-11-30T13:22:10.46Z",
+      "duration_minutes": 51,
+      "ongoing": false,
+      "components": [
+        "R2"
+      ],
+      "score": {
+        "value": 91.8,
+        "duration_minutes": 51,
+        "components": 1,
+        "vendor_weight": 1.8
+      },
+      "above_threshold": false
+    },
+    {
+      "canonical": {
+        "duration_unknown": true,
+        "id": "ci-af2da5acdf8651b1431ba32d",
+        "sources": [
+          {
+            "key": "openai/01M8PEZ6ST0071XMVZ4067FTR0",
+            "path": "2026/W49/openai.json",
+            "url": "https://status.openai.com/incidents/01M8PEZ6ST0071XMVZ4067FTR0"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": [
+          "Vendor resolved_at precedes started_at; duration is unknown, score uses zero duration; decision:unknown-duration-openai-01M8PEZ6ST0071XMVZ4067FTR0"
+        ]
+      },
+      "key": "ci-af2da5acdf8651b1431ba32d",
+      "vendor": "openai",
+      "title": "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex",
+      "url": "https://status.openai.com/incidents/01M8PEZ6ST0071XMVZ4067FTR0",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-11-30T14:50:30Z",
+      "resolved_at": "2026-11-30T14:07:00Z",
+      "ongoing": false,
+      "components": [],
+      "score": {
+        "value": 0,
+        "duration_minutes": 0,
+        "components": 1,
+        "vendor_weight": 1.5
+      },
+      "above_threshold": false
+    }
+  ]
+}
