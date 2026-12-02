@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "record": {
+    "key": "grafana/tkbqh1y1rhpf",
+    "vendor": "grafana",
+    "native_id": "tkbqh1y1rhpf",
+    "title": "Degraded Query Performance for Grafana Cloud Logs in GCP Belgium",
+    "url": "https://stspg.io/fm1ly1m8f7jk",
+    "impact": "minor",
+    "status": "resolved",
+    "started_at": "2026-12-01T10:32:52.251Z",
+    "resolved_at": "2026-12-01T11:56:43.918Z",
+    "duration_minutes": 83,
+    "components": [
+      "GCP Belgium - prod-eu-west-0"
+    ],
+    "updates": [
+      {
+        "native_id": "np86tsn9tmxs",
+        "status": "investigating",
+        "body": "We are investigating degraded query performance affecting Grafana Cloud Logs in `prod-eu-west-0`, starting at approximately 09:35 UTC. Customers may see slower log queries in dashboards and Explore. Next update by 11:30 UTC.",
+        "created_at": "2026-12-01T10:32:52.403Z"
+      },
+      {
+        "native_id": "zzx74wbcqs91",
+        "status": "identified",
+        "body": "We have identified the cause of the degraded query performance affecting Grafana Cloud Logs in `prod-eu-west-0` (GCP Belgium) and are continuing to work toward full recovery. Customers may still see slower log queries in dashboards and Explore while this takes effect. Next update by 11:30 UTC.",
+        "created_at": "2026-12-01T10:54:03.747Z"
+      },
+      {
+        "native_id": "86n9415y53gm",
+        "status": "monitoring",
+        "body": "A mitigation has been applied and we are seeing improvement in query performance for Grafana Cloud Logs in `prod-eu-west-0`GCP Belgium. We are monitoring the results to confirm full recovery. Next update by 11:30 UTC.",
+        "created_at": "2026-12-01T11:05:02.36Z"
+      },
+      {
+        "native_id": "jbxbx0h80r4f",
+        "status": "monitoring",
+        "body": "Query performance for Grafana Cloud Logs in GCP Belgium - prod-eu-west-0 has returned to normal levels following the mitigation. We are continuing to monitor to confirm the issue is fully resolved. Next update by 12:00 UTC.",
+        "created_at": "2026-12-01T11:20:53.787Z"
+      },
+      {
+        "native_id": "393vnkrjw3dd",
+        "status": "resolved",
+        "body": "Between 09:35 and 10:57 UTC, Grafana Cloud Logs in GCP Belgium - prod-eu-west-0 experienced degraded query performance, with some queries failing until about 10:50 UTC. Service has been fully restored.",
+        "created_at": "2026-12-01T11:56:43.918Z"
+      }
+    ],
+    "first_seen_at": "0001-01-01T00:00:00Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2022-01-13T20:32:16.949Z",
+          "description": null,
+          "group": false,
+          "group_id": "r8qj089qzgy1",
+          "id": "rwvs9fvrnhp2",
+          "name": "GCP Belgium - prod-eu-west-0",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 21,
+          "showcase": false,
+          "start_date": "2022-01-13",
+          "status": "operational",
+          "updated_at": "2026-12-01T11:56:43.857Z"
+        }
+      ],
+      "created_at": "2026-12-01T10:32:52.264Z",
+      "id": "tkbqh1y1rhpf",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "rwvs9fvrnhp2",
+              "name": "Logs - GCP Belgium - prod-eu-west-0",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Between 09:35 and 10:57 UTC, Grafana Cloud Logs in GCP Belgium - prod-eu-west-0 experienced degraded query performance, with some queries failing until about 10:50 UTC. Service has been fully restored.",
+          "created_at": "2026-12-01T11:56:43.918Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-01T11:56:43.918Z",
+          "id": "393vnkrjw3dd",
+          "incident_id": "tkbqh1y1rhpf",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-01T11:56:43.918Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "rwvs9fvrnhp2",
+              "name": "Logs - GCP Belgium - prod-eu-west-0",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Query performance for Grafana Cloud Logs in GCP Belgium - prod-eu-west-0 has returned to normal levels following the mitigation. We are continuing to monitor to confirm the issue is fully resolved. Next update by 12:00 UTC.",
+          "created_at": "2026-12-01T11:20:53.787Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-01T11:20:53.787Z",
+          "id": "jbxbx0h80r4f",
+          "incident_id": "tkbqh1y1rhpf",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-01T11:20:53.787Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "rwvs9fvrnhp2",
+              "name": "Logs - GCP Belgium - prod-eu-west-0",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "A mitigation has been applied and we are seeing improvement in query performance for Grafana Cloud Logs in `prod-eu-west-0`GCP Belgium. We are monitoring the results to confirm full recovery. Next update by 11:30 UTC.",
+          "created_at": "2026-12-01T11:05:02.360Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-01T11:05:02.360Z",
+          "id": "86n9415y53gm",
+          "incident_id": "tkbqh1y1rhpf",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-01T11:05:02.360Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "rwvs9fvrnhp2",
+              "name": "Logs - GCP Belgium - prod-eu-west-0",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "We have identified the cause of the degraded query performance affecting Grafana Cloud Logs in `prod-eu-west-0` (GCP Belgium) and are continuing to work toward full recovery. Customers may still see slower log queries in dashboards and Explore while this takes effect. Next update by 11:30 UTC.",
+          "created_at": "2026-12-01T10:54:03.747Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-01T10:54:03.747Z",
+          "id": "zzx74wbcqs91",
+          "incident_id": "tkbqh1y1rhpf",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-01T10:54:03.747Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "rwvs9fvrnhp2",
+              "name": "Logs - GCP Belgium - prod-eu-west-0",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are investigating degraded query performance affecting Grafana Cloud Logs in `prod-eu-west-0`, starting at approximately 09:35 UTC. Customers may see slower log queries in dashboards and Explore. Next update by 11:30 UTC.",
+          "created_at": "2026-12-01T10:32:52.403Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-01T10:32:52.403Z",
+          "id": "np86tsn9tmxs",
+          "incident_id": "tkbqh1y1rhpf",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-01T10:32:52.403Z"
+        }
+      ],
+      "monitoring_at": "2026-12-01T11:05:02.360Z",
+      "name": "Degraded Query Performance for Grafana Cloud Logs in GCP Belgium",
+      "page_id": "6r99zhljywjf",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-01T11:56:43.918Z",
+      "shortlink": "https://stspg.io/fm1ly1m8f7jk",
+      "started_at": "2026-12-01T10:32:52.251Z",
+      "status": "resolved",
+      "updated_at": "2026-12-01T11:56:43.946Z"
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "record": {
+    "key": "grafana/tkg63t287h4c",
+    "vendor": "grafana",
+    "native_id": "tkg63t287h4c",
+    "title": "Grafana Assistant - Some Dashboard Searches Return No Results",
+    "url": "https://stspg.io/hhypdzwll214",
+    "impact": "minor",
+    "status": "resolved",
+    "started_at": "2026-12-01T18:13:02.294Z",
+    "resolved_at": "2026-12-01T21:55:15.869Z",
+    "duration_minutes": 222,
+    "components": [
+      "AWS Germany - prod-eu-west-2",
+      "AWS US East - prod-us-east-0",
+      "AWS US East - prod-us-east-3",
+      "GCP US Central - prod-us-central-0"
+    ],
+    "updates": [
+      {
+        "native_id": "qk884b0486vk",
+        "status": "identified",
+        "body": "We’ve identified an issue where Grafana Assistant dashboard searches return no results for some Grafana Cloud stacks, even when matching dashboards exist. Standard Grafana dashboard search is not affected. \n\nWe’re validating a fix and will post an update once it’s rolling out. Next update by 20:11 UTC.",
+        "created_at": "2026-12-01T18:13:02.595Z"
+      },
+      {
+        "native_id": "5vxvj0r743wj",
+        "status": "identified",
+        "body": "We are still validating the fix for the Grafana Assistant dashboard search issue and will post an update once it’s rolling out. \n\nNext update by 22:11 UTC.",
+        "created_at": "2026-12-01T20:22:12.35Z"
+      },
+      {
+        "native_id": "5ksqkscpj331",
+        "status": "resolved",
+        "body": "A fix has been fully rolled out and dashboard searches are returning results as expected.",
+        "created_at": "2026-12-01T21:55:15.869Z"
+      }
+    ],
+    "first_seen_at": "0001-01-01T00:00:00Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2026-01-22T16:23:26.751Z",
+          "description": null,
+          "group": false,
+          "group_id": "f8st3qzr5j3m",
+          "id": "9fpjqnx4cbpb",
+          "name": "AWS Germany - prod-eu-west-2",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 4,
+          "showcase": false,
+          "start_date": "2026-01-22",
+          "status": "operational",
+          "updated_at": "2026-12-01T21:55:15.642Z"
+        },
+        {
+          "created_at": "2026-01-22T16:26:12.290Z",
+          "description": null,
+          "group": false,
+          "group_id": "f8st3qzr5j3m",
+          "id": "qt1bbc3yrddv",
+          "name": "AWS US East - prod-us-east-0",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 11,
+          "showcase": false,
+          "start_date": "2026-01-22",
+          "status": "operational",
+          "updated_at": "2026-12-01T21:55:15.670Z"
+        },
+        {
+          "created_at": "2026-09-14T21:53:25.215Z",
+          "description": null,
+          "group": false,
+          "group_id": "f8st3qzr5j3m",
+          "id": "dn1fhrg75vrd",
+          "name": "AWS US East - prod-us-east-3",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 16,
+          "showcase": false,
+          "start_date": "2026-09-14",
+          "status": "operational",
+          "updated_at": "2026-12-01T21:55:15.691Z"
+        },
+        {
+          "created_at": "2026-01-22T16:45:10.364Z",
+          "description": null,
+          "group": false,
+          "group_id": "f8st3qzr5j3m",
+          "id": "4gf2kxp258h2",
+          "name": "GCP US Central - prod-us-central-0",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 26,
+          "showcase": false,
+          "start_date": "2026-01-22",
+          "status": "operational",
+          "updated_at": "2026-12-01T21:55:15.814Z"
+        }
+      ],
+      "created_at": "2026-12-01T18:13:02.309Z",
+      "id": "tkg63t287h4c",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "9fpjqnx4cbpb",
+              "name": "Grafana Assistant - AWS Germany - prod-eu-west-2",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "qt1bbc3yrddv",
+              "name": "Grafana Assistant - AWS US East - prod-us-east-0",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "dn1fhrg75vrd",
+              "name": "Grafana Assistant - AWS US East - prod-us-east-3",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "4gf2kxp258h2",
+              "name": "Grafana Assistant - GCP US Central - prod-us-central-0",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "A fix has been fully rolled out and dashboard searches are returning results as expected.",
+          "created_at": "2026-12-01T21:55:15.869Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-01T21:55:15.869Z",
+          "id": "5ksqkscpj331",
+          "incident_id": "tkg63t287h4c",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-01T21:55:15.869Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "9fpjqnx4cbpb",
+              "name": "Grafana Assistant - AWS Germany - prod-eu-west-2",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "qt1bbc3yrddv",
+              "name": "Grafana Assistant - AWS US East - prod-us-east-0",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "dn1fhrg75vrd",
+              "name": "Grafana Assistant - AWS US East - prod-us-east-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "4gf2kxp258h2",
+              "name": "Grafana Assistant - GCP US Central - prod-us-central-0",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "We are still validating the fix for the Grafana Assistant dashboard search issue and will post an update once it’s rolling out. \n\nNext update by 22:11 UTC.",
+          "created_at": "2026-12-01T20:22:12.350Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-01T20:22:12.350Z",
+          "id": "5vxvj0r743wj",
+          "incident_id": "tkg63t287h4c",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-01T20:22:12.350Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "9fpjqnx4cbpb",
+              "name": "Grafana Assistant - AWS Germany - prod-eu-west-2",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            },
+            {
+              "code": "qt1bbc3yrddv",
+              "name": "Grafana Assistant - AWS US East - prod-us-east-0",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            },
+            {
+              "code": "dn1fhrg75vrd",
+              "name": "Grafana Assistant - AWS US East - prod-us-east-3",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            },
+            {
+              "code": "4gf2kxp258h2",
+              "name": "Grafana Assistant - GCP US Central - prod-us-central-0",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We’ve identified an issue where Grafana Assistant dashboard searches return no results for some Grafana Cloud stacks, even when matching dashboards exist. Standard Grafana dashboard search is not affected. \n\nWe’re validating a fix and will post an update once it’s rolling out. Next update by 20:11 UTC.",
+          "created_at": "2026-12-01T18:13:02.595Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-01T18:13:02.595Z",
+          "id": "qk884b0486vk",
+          "incident_id": "tkg63t287h4c",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-01T18:13:02.595Z"
+        }
+      ],
+      "monitoring_at": null,
+      "name": "Grafana Assistant - Some Dashboard Searches Return No Results",
+      "page_id": "6r99zhljywjf",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-01T21:55:15.869Z",
+      "shortlink": "https://stspg.io/hhypdzwll214",
+      "started_at": "2026-12-01T18:13:02.294Z",
+      "status": "resolved",
+      "updated_at": "2026-12-01T21:55:15.894Z"
+    }
+  }
+}
