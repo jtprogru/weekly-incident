@@ -425,7 +425,7 @@
       {
         "native_id": "122z1kg4mz7d",
         "status": "resolved",
-        "body": "On December 2, 2026, between 12:18 UTC and 12:34 UTC, we experienced elevated error rates affecting requests to the MAI-Code-2 model, resulting in intermittent request failures for some GitHub Copilot users.\u003cbr /\u003eOur investigation identified elevated error rates associated with request throttling by an upstream service provider, resulting in HTTP 503 errors for some requests.\u003cbr /\u003eError rates subsequently returned to normal levels, and service availability was restored. After monitoring the recovery and confirming service stability, the incident was mitigated at approximately 12:53 UTC and we marked the incident as resolved.\u003cbr /\u003eWe are continuing to investigate the underlying cause of the throttling and will use our findings to identify opportunities to improve service reliability and prevent similar disruptions.",
+        "body": "On December 2, 2026, between approximately 12:18 and 12:36 UTC, the Copilot service experienced degradation due to an infrastructure issue that affected the MAI Code 2 model. During this period, an average of 47% of MAI Code 2 requests failed, peaking at about 67%. No other models were affected.\u003cbr /\u003eThe issue resolved at 12:53 UTC without intervention as the infrastructure recovered. GitHub is working with our provider to identify the cause and improve the resilience of the service to prevent similar incidents in the future.",
         "created_at": "2026-12-02T12:53:24.37Z"
       }
     ],
@@ -445,7 +445,7 @@
           "showcase": true,
           "start_date": "2026-04-17",
           "status": "operational",
-          "updated_at": "2026-12-02T12:53:13.069Z"
+          "updated_at": "2026-12-03T11:56:03.575Z"
         }
       ],
       "created_at": "2026-12-02T12:37:44.462Z",
@@ -461,7 +461,7 @@
               "old_status": "operational"
             }
           ],
-          "body": "On December 2, 2026, between 12:18 UTC and 12:34 UTC, we experienced elevated error rates affecting requests to the MAI-Code-2 model, resulting in intermittent request failures for some GitHub Copilot users.\u003cbr /\u003eOur investigation identified elevated error rates associated with request throttling by an upstream service provider, resulting in HTTP 503 errors for some requests.\u003cbr /\u003eError rates subsequently returned to normal levels, and service availability was restored. After monitoring the recovery and confirming service stability, the incident was mitigated at approximately 12:53 UTC and we marked the incident as resolved.\u003cbr /\u003eWe are continuing to investigate the underlying cause of the throttling and will use our findings to identify opportunities to improve service reliability and prevent similar disruptions.",
+          "body": "On December 2, 2026, between approximately 12:18 and 12:36 UTC, the Copilot service experienced degradation due to an infrastructure issue that affected the MAI Code 2 model. During this period, an average of 47% of MAI Code 2 requests failed, peaking at about 67%. No other models were affected.\u003cbr /\u003eThe issue resolved at 12:53 UTC without intervention as the infrastructure recovered. GitHub is working with our provider to identify the cause and improve the resilience of the service to prevent similar incidents in the future.",
           "created_at": "2026-12-02T12:53:24.370Z",
           "custom_tweet": null,
           "deliver_notifications": true,
@@ -470,7 +470,7 @@
           "incident_id": "4vb3myg6142y",
           "status": "resolved",
           "tweet_id": null,
-          "updated_at": "2026-12-02T13:58:01.649Z"
+          "updated_at": "2026-12-03T21:31:35.366Z"
         },
         {
           "affected_components": [
@@ -547,7 +547,7 @@
       "shortlink": "https://stspg.io/pf9wn8kj0jh1",
       "started_at": "2026-12-02T12:37:44.458Z",
       "status": "resolved",
-      "updated_at": "2026-12-02T13:58:01.654Z"
+      "updated_at": "2026-12-03T21:31:35.373Z"
     }
   },
   {
@@ -732,7 +732,7 @@
           "showcase": true,
           "start_date": null,
           "status": "operational",
-          "updated_at": "2026-12-02T19:12:37.632Z"
+          "updated_at": "2026-12-04T01:31:01.712Z"
         }
       ],
       "created_at": "2026-12-02T16:26:01.677Z",
@@ -1438,6 +1438,472 @@
       "started_at": "2026-12-02T22:24:24.867Z",
       "status": "resolved",
       "updated_at": "2026-12-02T23:06:36.535Z"
+    }
+  },
+  {
+    "key": "github/1hp0szvgfvx1",
+    "vendor": "github",
+    "native_id": "1hp0szvgfvx1",
+    "title": "Disruption with some GitHub services",
+    "url": "https://stspg.io/44r0zc0cdyxh",
+    "impact": "critical",
+    "status": "resolved",
+    "started_at": "2026-12-03T11:29:40.624Z",
+    "resolved_at": "2026-12-03T11:57:58.987Z",
+    "duration_minutes": 28,
+    "components": [
+      "Copilot AI Model Providers"
+    ],
+    "updates": [
+      {
+        "native_id": "9g4t5b1qtm54",
+        "status": "investigating",
+        "body": "We are investigating reports of degraded availability for Copilot AI Model Providers",
+        "created_at": "2026-12-03T11:29:40.764Z"
+      },
+      {
+        "native_id": "yjh9v89w92y4",
+        "status": "investigating",
+        "body": "We are investigating elevated error rates affecting GitHub Copilot requests using the MAI Code 2 model. Initial findings suggest that high volumes of uncached input tokens are contributing to capacity constraints and request failures. Our engineering team is actively working on mitigations to reduce the impact and restore service reliability. We will provide further updates as our investigation progresses.",
+        "created_at": "2026-12-03T11:39:20.766Z"
+      },
+      {
+        "native_id": "r2801fsz8mh0",
+        "status": "investigating",
+        "body": "Copilot AI Model Providers is experiencing degraded availability. We are continuing to investigate.",
+        "created_at": "2026-12-03T11:43:11.175Z"
+      },
+      {
+        "native_id": "xz6khcgrbx7t",
+        "status": "investigating",
+        "body": "Copilot AI Model Providers is experiencing degraded performance. We are continuing to investigate.",
+        "created_at": "2026-12-03T11:49:50.485Z"
+      },
+      {
+        "native_id": "pfrl9cjk1lw3",
+        "status": "investigating",
+        "body": "Error rates affecting MAI Code 2 have declined significantly and are now near normal. We’re continuing to monitor for sustained recovery.",
+        "created_at": "2026-12-03T11:53:53.767Z"
+      },
+      {
+        "native_id": "d2tj1h0vv29v",
+        "status": "monitoring",
+        "body": "The degradation affecting Copilot AI Model Providers has been mitigated. We are monitoring to ensure stability.",
+        "created_at": "2026-12-03T11:56:03.609Z"
+      },
+      {
+        "native_id": "lp3z9tp4v7dj",
+        "status": "resolved",
+        "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+        "created_at": "2026-12-03T11:57:58.987Z"
+      }
+    ],
+    "first_seen_at": "2026-12-04T06:27:59.608282983Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2026-04-17T12:33:08.827Z",
+          "description": null,
+          "group": false,
+          "group_id": null,
+          "id": "cnnb39dkkk82",
+          "name": "Copilot AI Model Providers",
+          "only_show_if_degraded": false,
+          "page_id": "kctbh9vrtdwd",
+          "position": 12,
+          "showcase": true,
+          "start_date": "2026-04-17",
+          "status": "operational",
+          "updated_at": "2026-12-03T11:56:03.575Z"
+        }
+      ],
+      "created_at": "2026-12-03T11:29:40.634Z",
+      "id": "1hp0szvgfvx1",
+      "impact": "critical",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "cnnb39dkkk82",
+              "name": "Copilot AI Model Providers",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+          "created_at": "2026-12-03T11:57:58.987Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-03T11:57:58.987Z",
+          "id": "lp3z9tp4v7dj",
+          "incident_id": "1hp0szvgfvx1",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-03T11:57:58.987Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "cnnb39dkkk82",
+              "name": "Copilot AI Model Providers",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "The degradation affecting Copilot AI Model Providers has been mitigated. We are monitoring to ensure stability.",
+          "created_at": "2026-12-03T11:56:03.609Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-03T11:56:03.609Z",
+          "id": "d2tj1h0vv29v",
+          "incident_id": "1hp0szvgfvx1",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-03T11:56:03.609Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "cnnb39dkkk82",
+              "name": "Copilot AI Model Providers",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Error rates affecting MAI Code 2 have declined significantly and are now near normal. We’re continuing to monitor for sustained recovery.",
+          "created_at": "2026-12-03T11:53:53.767Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-03T11:53:53.767Z",
+          "id": "pfrl9cjk1lw3",
+          "incident_id": "1hp0szvgfvx1",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-03T11:53:53.767Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "cnnb39dkkk82",
+              "name": "Copilot AI Model Providers",
+              "new_status": "degraded_performance",
+              "old_status": "partial_outage"
+            }
+          ],
+          "body": "Copilot AI Model Providers is experiencing degraded performance. We are continuing to investigate.",
+          "created_at": "2026-12-03T11:49:50.485Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-03T11:49:50.485Z",
+          "id": "xz6khcgrbx7t",
+          "incident_id": "1hp0szvgfvx1",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-03T11:49:50.485Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "cnnb39dkkk82",
+              "name": "Copilot AI Model Providers",
+              "new_status": "partial_outage",
+              "old_status": "major_outage"
+            }
+          ],
+          "body": "Copilot AI Model Providers is experiencing degraded availability. We are continuing to investigate.",
+          "created_at": "2026-12-03T11:43:11.175Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-03T11:43:11.175Z",
+          "id": "r2801fsz8mh0",
+          "incident_id": "1hp0szvgfvx1",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-03T11:43:11.175Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "cnnb39dkkk82",
+              "name": "Copilot AI Model Providers",
+              "new_status": "major_outage",
+              "old_status": "major_outage"
+            }
+          ],
+          "body": "We are investigating elevated error rates affecting GitHub Copilot requests using the MAI Code 2 model. Initial findings suggest that high volumes of uncached input tokens are contributing to capacity constraints and request failures. Our engineering team is actively working on mitigations to reduce the impact and restore service reliability. We will provide further updates as our investigation progresses.",
+          "created_at": "2026-12-03T11:39:20.766Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-03T11:39:20.766Z",
+          "id": "yjh9v89w92y4",
+          "incident_id": "1hp0szvgfvx1",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-03T11:39:20.766Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "cnnb39dkkk82",
+              "name": "Copilot AI Model Providers",
+              "new_status": "major_outage",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are investigating reports of degraded availability for Copilot AI Model Providers",
+          "created_at": "2026-12-03T11:29:40.764Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-03T11:29:40.764Z",
+          "id": "9g4t5b1qtm54",
+          "incident_id": "1hp0szvgfvx1",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-03T11:29:40.764Z"
+        }
+      ],
+      "monitoring_at": "2026-12-03T11:56:03.609Z",
+      "name": "Disruption with some GitHub services",
+      "page_id": "kctbh9vrtdwd",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-03T11:57:58.987Z",
+      "shortlink": "https://stspg.io/44r0zc0cdyxh",
+      "started_at": "2026-12-03T11:29:40.624Z",
+      "status": "resolved",
+      "updated_at": "2026-12-03T11:57:59.011Z"
+    }
+  },
+  {
+    "key": "github/v78mpshn6902",
+    "vendor": "github",
+    "native_id": "v78mpshn6902",
+    "title": "Incident with Actions",
+    "url": "https://stspg.io/ty2lj8g7ps5q",
+    "impact": "minor",
+    "status": "resolved",
+    "started_at": "2026-12-04T01:00:28.078Z",
+    "resolved_at": "2026-12-04T02:30:11.506Z",
+    "duration_minutes": 89,
+    "components": [
+      "Actions"
+    ],
+    "updates": [
+      {
+        "native_id": "jqpk2p6wz6qs",
+        "status": "investigating",
+        "body": "We are investigating reports of degraded performance for Actions",
+        "created_at": "2026-12-04T01:00:28.177Z"
+      },
+      {
+        "native_id": "p34sb0ksdklh",
+        "status": "investigating",
+        "body": "We are observing sporadic errors and timeouts accessing some GitHub services. We are also observing delays starting about 2% of Actions runs. We are investigating.",
+        "created_at": "2026-12-04T01:06:24.139Z"
+      },
+      {
+        "native_id": "2yjrp8znrrwn",
+        "status": "investigating",
+        "body": "Actions and Copilot Mission Control have recovered and are operational. Users may observe stale logs while the system processes a backlog.",
+        "created_at": "2026-12-04T01:30:25.826Z"
+      },
+      {
+        "native_id": "lr406kwcfsqv",
+        "status": "investigating",
+        "body": "The degradation affecting Actions has been mitigated. We are monitoring to ensure stability.",
+        "created_at": "2026-12-04T01:31:01.773Z"
+      },
+      {
+        "native_id": "482hlm62g28p",
+        "status": "monitoring",
+        "body": "The degradation has been mitigated. We are monitoring to ensure stability.",
+        "created_at": "2026-12-04T01:37:23.514Z"
+      },
+      {
+        "native_id": "b1wwfx7nzny9",
+        "status": "monitoring",
+        "body": "All service have recovered and are operational. Users may observe stale Actions logs while the system processes a backlog.",
+        "created_at": "2026-12-04T01:37:57.062Z"
+      },
+      {
+        "native_id": "l03qbr5vf11w",
+        "status": "resolved",
+        "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+        "created_at": "2026-12-04T02:30:11.506Z"
+      }
+    ],
+    "first_seen_at": "2026-12-04T06:27:59.608282983Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2019-11-13T18:02:19.432Z",
+          "description": "Workflows, Compute and Orchestration for GitHub Actions",
+          "group": false,
+          "group_id": null,
+          "id": "br0l2tvcx85d",
+          "name": "Actions",
+          "only_show_if_degraded": false,
+          "page_id": "kctbh9vrtdwd",
+          "position": 7,
+          "showcase": true,
+          "start_date": null,
+          "status": "operational",
+          "updated_at": "2026-12-04T01:31:01.712Z"
+        }
+      ],
+      "created_at": "2026-12-04T01:00:28.085Z",
+      "id": "v78mpshn6902",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+          "created_at": "2026-12-04T02:30:11.506Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-04T02:30:11.506Z",
+          "id": "l03qbr5vf11w",
+          "incident_id": "v78mpshn6902",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-04T02:30:11.506Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "All service have recovered and are operational. Users may observe stale Actions logs while the system processes a backlog.",
+          "created_at": "2026-12-04T01:37:57.062Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-04T01:37:57.062Z",
+          "id": "b1wwfx7nzny9",
+          "incident_id": "v78mpshn6902",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-04T01:37:57.062Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "The degradation has been mitigated. We are monitoring to ensure stability.",
+          "created_at": "2026-12-04T01:37:23.514Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-04T01:37:23.514Z",
+          "id": "482hlm62g28p",
+          "incident_id": "v78mpshn6902",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-04T01:37:23.514Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "The degradation affecting Actions has been mitigated. We are monitoring to ensure stability.",
+          "created_at": "2026-12-04T01:31:01.773Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-04T01:31:01.773Z",
+          "id": "lr406kwcfsqv",
+          "incident_id": "v78mpshn6902",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-04T01:31:01.773Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Actions and Copilot Mission Control have recovered and are operational. Users may observe stale logs while the system processes a backlog.",
+          "created_at": "2026-12-04T01:30:25.826Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-04T01:30:25.826Z",
+          "id": "2yjrp8znrrwn",
+          "incident_id": "v78mpshn6902",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-04T01:30:25.826Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "We are observing sporadic errors and timeouts accessing some GitHub services. We are also observing delays starting about 2% of Actions runs. We are investigating.",
+          "created_at": "2026-12-04T01:06:24.139Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-04T01:06:24.139Z",
+          "id": "p34sb0ksdklh",
+          "incident_id": "v78mpshn6902",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-04T01:06:24.139Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are investigating reports of degraded performance for Actions",
+          "created_at": "2026-12-04T01:00:28.177Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-04T01:00:28.177Z",
+          "id": "jqpk2p6wz6qs",
+          "incident_id": "v78mpshn6902",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-04T01:00:28.177Z"
+        }
+      ],
+      "monitoring_at": "2026-12-04T01:37:23.514Z",
+      "name": "Incident with Actions",
+      "page_id": "kctbh9vrtdwd",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-04T02:30:11.506Z",
+      "shortlink": "https://stspg.io/ty2lj8g7ps5q",
+      "started_at": "2026-12-04T01:00:28.078Z",
+      "status": "resolved",
+      "updated_at": "2026-12-04T02:30:11.534Z"
     }
   }
 ]

@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "record": {
+    "key": "grafana/12dbhc8pn8ky",
+    "vendor": "grafana",
+    "native_id": "12dbhc8pn8ky",
+    "title": "Partial Read Path Outage For Cloud Profiles",
+    "url": "https://stspg.io/dz62pfrry836",
+    "impact": "major",
+    "status": "resolved",
+    "started_at": "2026-12-03T20:53:22.656Z",
+    "resolved_at": "2026-12-03T21:18:54.222Z",
+    "duration_minutes": 25,
+    "components": [
+      "AWS US East (VA) - prod-us-east-3"
+    ],
+    "updates": [
+      {
+        "native_id": "yvlx3f5pfcbh",
+        "status": "investigating",
+        "body": "We are experiencing a partial outage affecting Grafana Cloud Profiles queries in prod-us-east-3. Customers on this cluster may see errors or timeouts when querying their profiles.\n\nNext update by 21:55UTC",
+        "created_at": "2026-12-03T20:53:22.924Z"
+      },
+      {
+        "native_id": "gd83dhd11nv1",
+        "status": "monitoring",
+        "body": "We have identified the cause and applied changes to the affected cluster. We are seeing Cloud Profiles queries in prod-us-east-3 recover, and we are monitoring to confirm stability.\n\nNext update by 22:05 UTC",
+        "created_at": "2026-12-03T21:05:12.712Z"
+      },
+      {
+        "native_id": "wmwr4367scmv",
+        "status": "resolved",
+        "body": "This incident has been resolved.",
+        "created_at": "2026-12-03T21:18:54.222Z"
+      }
+    ],
+    "first_seen_at": "0001-01-01T00:00:00Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2026-10-20T16:50:41.333Z",
+          "description": null,
+          "group": false,
+          "group_id": "xx0g558ptf5t",
+          "id": "mf99pkdbtcl3",
+          "name": "AWS US East (VA) - prod-us-east-3",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 15,
+          "showcase": false,
+          "start_date": "2026-10-20",
+          "status": "operational",
+          "updated_at": "2026-12-03T21:05:12.655Z"
+        }
+      ],
+      "created_at": "2026-12-03T20:53:22.701Z",
+      "id": "12dbhc8pn8ky",
+      "impact": "major",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "mf99pkdbtcl3",
+              "name": "Profiles - AWS US East (VA) - prod-us-east-3",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "This incident has been resolved.",
+          "created_at": "2026-12-03T21:18:54.222Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-03T21:18:54.222Z",
+          "id": "wmwr4367scmv",
+          "incident_id": "12dbhc8pn8ky",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-03T21:18:54.222Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "mf99pkdbtcl3",
+              "name": "Profiles - AWS US East (VA) - prod-us-east-3",
+              "new_status": "operational",
+              "old_status": "partial_outage"
+            }
+          ],
+          "body": "We have identified the cause and applied changes to the affected cluster. We are seeing Cloud Profiles queries in prod-us-east-3 recover, and we are monitoring to confirm stability.\n\nNext update by 22:05 UTC",
+          "created_at": "2026-12-03T21:05:12.712Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-03T21:05:12.712Z",
+          "id": "gd83dhd11nv1",
+          "incident_id": "12dbhc8pn8ky",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-03T21:05:12.712Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "mf99pkdbtcl3",
+              "name": "Profiles - AWS US East (VA) - prod-us-east-3",
+              "new_status": "partial_outage",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are experiencing a partial outage affecting Grafana Cloud Profiles queries in prod-us-east-3. Customers on this cluster may see errors or timeouts when querying their profiles.\n\nNext update by 21:55UTC",
+          "created_at": "2026-12-03T20:53:22.924Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-03T20:53:22.924Z",
+          "id": "yvlx3f5pfcbh",
+          "incident_id": "12dbhc8pn8ky",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-03T20:53:22.924Z"
+        }
+      ],
+      "monitoring_at": "2026-12-03T21:05:12.712Z",
+      "name": "Partial Read Path Outage For Cloud Profiles",
+      "page_id": "6r99zhljywjf",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-03T21:18:54.222Z",
+      "shortlink": "https://stspg.io/dz62pfrry836",
+      "started_at": "2026-12-03T20:53:22.656Z",
+      "status": "resolved",
+      "updated_at": "2026-12-03T21:18:54.246Z"
+    }
+  }
+}
