@@ -37,7 +37,7 @@
           "showcase": false,
           "start_date": "2022-07-05",
           "status": "operational",
-          "updated_at": "2026-12-04T19:54:18.077Z"
+          "updated_at": "2026-12-05T22:13:57.933Z"
         }
       ],
       "created_at": "2026-11-30T14:08:37.086Z",
@@ -184,7 +184,7 @@
           "showcase": false,
           "start_date": "2022-07-05",
           "status": "operational",
-          "updated_at": "2026-12-04T19:54:18.077Z"
+          "updated_at": "2026-12-05T22:13:57.933Z"
         }
       ],
       "created_at": "2026-11-30T12:30:21.123Z",
@@ -1049,7 +1049,7 @@
           "showcase": false,
           "start_date": "2022-07-05",
           "status": "operational",
-          "updated_at": "2026-12-04T19:54:18.077Z"
+          "updated_at": "2026-12-05T22:13:57.933Z"
         }
       ],
       "created_at": "2026-12-01T23:54:28.540Z",
@@ -1153,7 +1153,7 @@
           "showcase": false,
           "start_date": "2021-04-16",
           "status": "operational",
-          "updated_at": "2026-12-02T22:46:05.811Z"
+          "updated_at": "2026-12-05T16:55:59.759Z"
         },
         {
           "created_at": "2025-05-27T17:04:31.000Z",
@@ -1168,7 +1168,7 @@
           "showcase": false,
           "start_date": "2025-05-27",
           "status": "operational",
-          "updated_at": "2026-12-02T22:46:05.811Z"
+          "updated_at": "2026-12-05T16:55:59.759Z"
         }
       ],
       "created_at": "2026-12-02T22:46:05.811Z",
@@ -1701,7 +1701,7 @@
           "showcase": false,
           "start_date": "2022-07-05",
           "status": "operational",
-          "updated_at": "2026-12-04T19:54:18.077Z"
+          "updated_at": "2026-12-05T22:13:57.933Z"
         }
       ],
       "created_at": "2026-12-03T19:46:32.832Z",
@@ -2231,7 +2231,7 @@
           "showcase": false,
           "start_date": "2022-07-05",
           "status": "operational",
-          "updated_at": "2026-12-04T19:54:18.077Z"
+          "updated_at": "2026-12-05T22:13:57.933Z"
         }
       ],
       "created_at": "2026-12-04T15:36:29.188Z",
@@ -2492,12 +2492,16 @@
     "key": "cloudflare/u03uuo520xhp",
     "vendor": "cloudflare",
     "native_id": "u03uuo520xhp",
-    "title": "Increased latency and errors for Workflows in WNAM",
+    "title": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
     "url": "https://www.cloudflarestatus.com/incidents/u03uuo520xhp",
     "impact": "minor",
-    "status": "investigating",
+    "status": "resolved",
     "started_at": "2026-12-05T14:08:13.437Z",
+    "resolved_at": "2026-12-05T16:55:59.759Z",
+    "duration_minutes": 167,
     "components": [
+      "Pages",
+      "Workers Builds",
       "Workflows"
     ],
     "updates": [
@@ -2506,11 +2510,53 @@
         "status": "investigating",
         "body": "We are seeing Increased latency and errors for Workflows in Western North America region (WNAM).\nWe are currently investigating this issue.",
         "created_at": "2026-12-05T14:08:13.437Z"
+      },
+      {
+        "native_id": "h8vcs5qj1mwo",
+        "status": "investigating",
+        "body": "We are seeing increased latency and errors for Workflows in the Western North America region (WNAM). Additionally, some users of Pages and Workers Builds may experience errors when starting builds.\n\nWe are still investigating this issue.",
+        "created_at": "2026-12-05T14:50:54.682Z"
+      },
+      {
+        "native_id": "flf55cd9xdxo",
+        "status": "resolved",
+        "body": "This incident has been resolved.",
+        "created_at": "2026-12-05T16:55:59.759Z"
       }
     ],
     "first_seen_at": "2026-12-05T14:47:48.828172056Z",
     "raw": {
       "components": [
+        {
+          "created_at": "2021-04-16T21:04:08.000Z",
+          "description": null,
+          "group": false,
+          "group_id": "1km35smx8p41",
+          "id": "vgxj684rcw7t",
+          "name": "Pages",
+          "only_show_if_degraded": false,
+          "page_id": "yh6f0r4529hb",
+          "position": 11,
+          "showcase": false,
+          "start_date": "2021-04-16",
+          "status": "operational",
+          "updated_at": "2026-12-05T16:55:59.759Z"
+        },
+        {
+          "created_at": "2025-05-27T17:04:31.000Z",
+          "description": "Workers Builds is Cloudflare's native CI/CD system that allows you to integrate with GitHub or GitLab to automatically deploy changes with each new push to a selected branch (e.g. main).",
+          "group": false,
+          "group_id": "1km35smx8p41",
+          "id": "vcpsk0w6g86k",
+          "name": "Workers Builds",
+          "only_show_if_degraded": false,
+          "page_id": "yh6f0r4529hb",
+          "position": 19,
+          "showcase": false,
+          "start_date": "2025-05-27",
+          "status": "operational",
+          "updated_at": "2026-12-05T16:55:59.759Z"
+        },
         {
           "created_at": "2025-04-04T09:39:26.000Z",
           "description": "Workflows is Cloudflare Durable Execution engine, that give the ability to build and execute applications that are durable in the face of errors, network issues, upstream API outages, rate limits, and (most importantly) infrastructure failure.",
@@ -2523,8 +2569,8 @@
           "position": 22,
           "showcase": false,
           "start_date": "2025-04-04",
-          "status": "degraded_performance",
-          "updated_at": "2026-12-05T14:08:13.437Z"
+          "status": "operational",
+          "updated_at": "2026-12-05T16:55:59.759Z"
         }
       ],
       "created_at": "2026-12-05T14:08:13.437Z",
@@ -2532,10 +2578,48 @@
       "impact": "minor",
       "incident_updates": [
         {
+          "affected_components": null,
+          "body": "This incident has been resolved.",
+          "created_at": "2026-12-05T16:55:59.759Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-05T16:55:59.759Z",
+          "id": "flf55cd9xdxo",
+          "incident_id": "u03uuo520xhp",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-05T16:55:59.759Z"
+        },
+        {
+          "affected_components": null,
+          "body": "We are seeing increased latency and errors for Workflows in the Western North America region (WNAM). Additionally, some users of Pages and Workers Builds may experience errors when starting builds.\n\nWe are still investigating this issue.",
+          "created_at": "2026-12-05T14:50:54.682Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-05T14:50:54.682Z",
+          "id": "h8vcs5qj1mwo",
+          "incident_id": "u03uuo520xhp",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-05T14:50:54.682Z"
+        },
+        {
           "affected_components": [
             {
               "code": "5df6y9z3fsky",
               "name": "Developer Services - Workflows",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            },
+            {
+              "code": "vgxj684rcw7t",
+              "name": "Developer Services - Pages",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            },
+            {
+              "code": "vcpsk0w6g86k",
+              "name": "Developer Services - Workers Builds",
               "new_status": "degraded_performance",
               "old_status": "operational"
             }
@@ -2553,14 +2637,247 @@
         }
       ],
       "monitoring_at": null,
-      "name": "Increased latency and errors for Workflows in WNAM",
+      "name": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
       "page_id": "yh6f0r4529hb",
       "reminder_intervals": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-05T16:55:59.759Z",
       "shortlink": "https://www.cloudflarestatus.com/incidents/u03uuo520xhp",
       "started_at": "2026-12-05T14:08:13.437Z",
-      "status": "investigating",
-      "updated_at": "2026-12-05T14:08:36.591Z"
+      "status": "resolved",
+      "updated_at": "2026-12-05T16:55:59.759Z"
+    }
+  },
+  {
+    "key": "cloudflare/hy3lj647bygg",
+    "vendor": "cloudflare",
+    "native_id": "hy3lj647bygg",
+    "title": "Elevated R2 error rates in Dar es Salaam",
+    "url": "https://www.cloudflarestatus.com/incidents/hy3lj647bygg",
+    "impact": "minor",
+    "status": "resolved",
+    "started_at": "2026-12-05T15:58:01.904Z",
+    "resolved_at": "2026-12-05T16:13:01.257Z",
+    "duration_minutes": 14,
+    "components": [
+      "Dar es Salaam, Tanzania - (DAR)",
+      "R2"
+    ],
+    "updates": [
+      {
+        "native_id": "mrzxz23llqcd",
+        "status": "investigating",
+        "body": "Requests to R2 in Dar es Salaam (DAR) may experience higher error rates.",
+        "created_at": "2026-12-05T15:58:01.904Z"
+      },
+      {
+        "native_id": "lwbk4nuw0dtw",
+        "status": "monitoring",
+        "body": "A fix has been implemented and we are monitoring the results.",
+        "created_at": "2026-12-05T16:07:39.598Z"
+      },
+      {
+        "native_id": "ug1zxgfumpgn",
+        "status": "resolved",
+        "body": "This incident has been resolved.",
+        "created_at": "2026-12-05T16:13:01.257Z"
+      }
+    ],
+    "first_seen_at": "2026-12-06T14:46:45.960380524Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2019-06-10T05:19:20.000Z",
+          "description": null,
+          "group": false,
+          "group_id": "00gpj4s37mz4",
+          "id": "cscgtg7yfz1b",
+          "name": "Dar es Salaam, Tanzania - (DAR)",
+          "only_show_if_degraded": false,
+          "page_id": "yh6f0r4529hb",
+          "position": 8,
+          "showcase": false,
+          "start_date": null,
+          "status": "under_maintenance",
+          "updated_at": "2026-12-05T16:13:01.257Z"
+        },
+        {
+          "created_at": "2022-07-05T10:55:24.000Z",
+          "description": "High-performance storage for files and objects with zero egress charges",
+          "group": false,
+          "group_id": "1km35smx8p41",
+          "id": "hb7g5sq2zz0h",
+          "name": "R2",
+          "only_show_if_degraded": false,
+          "page_id": "yh6f0r4529hb",
+          "position": 14,
+          "showcase": false,
+          "start_date": "2022-07-05",
+          "status": "operational",
+          "updated_at": "2026-12-05T22:13:57.933Z"
+        }
+      ],
+      "created_at": "2026-12-05T15:58:01.904Z",
+      "id": "hy3lj647bygg",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": null,
+          "body": "This incident has been resolved.",
+          "created_at": "2026-12-05T16:13:01.257Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-05T16:13:01.257Z",
+          "id": "ug1zxgfumpgn",
+          "incident_id": "hy3lj647bygg",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-05T16:13:01.257Z"
+        },
+        {
+          "affected_components": null,
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "created_at": "2026-12-05T16:07:39.598Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-05T16:07:39.598Z",
+          "id": "lwbk4nuw0dtw",
+          "incident_id": "hy3lj647bygg",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-05T16:07:39.598Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "cscgtg7yfz1b",
+              "name": "Africa - Dar es Salaam, Tanzania - (DAR)",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "hb7g5sq2zz0h",
+              "name": "Developer Services - R2",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "Requests to R2 in Dar es Salaam (DAR) may experience higher error rates.",
+          "created_at": "2026-12-05T15:58:01.904Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-05T15:58:01.904Z",
+          "id": "mrzxz23llqcd",
+          "incident_id": "hy3lj647bygg",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-05T15:58:01.904Z"
+        }
+      ],
+      "monitoring_at": null,
+      "name": "Elevated R2 error rates in Dar es Salaam",
+      "page_id": "yh6f0r4529hb",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-05T16:13:01.257Z",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/hy3lj647bygg",
+      "started_at": "2026-12-05T15:58:01.904Z",
+      "status": "resolved",
+      "updated_at": "2026-12-05T16:13:01.257Z"
+    }
+  },
+  {
+    "key": "cloudflare/nkg8k3b47m44",
+    "vendor": "cloudflare",
+    "native_id": "nkg8k3b47m44",
+    "title": "Elevated R2 errors for buckets in Western North America",
+    "url": "https://www.cloudflarestatus.com/incidents/nkg8k3b47m44",
+    "impact": "minor",
+    "status": "resolved",
+    "started_at": "2026-12-05T21:28:34.669Z",
+    "resolved_at": "2026-12-05T22:13:57.933Z",
+    "duration_minutes": 45,
+    "components": [
+      "R2"
+    ],
+    "updates": [
+      {
+        "native_id": "cipt1lxhx8ey",
+        "status": "investigating",
+        "body": "We are investigating an issue where requests to R2 buckets in Western North America may experience elevated error rates.",
+        "created_at": "2026-12-05T21:28:34.669Z"
+      },
+      {
+        "native_id": "o05mzfv2tz1i",
+        "status": "resolved",
+        "body": "This incident has been resolved.",
+        "created_at": "2026-12-05T22:13:57.933Z"
+      }
+    ],
+    "first_seen_at": "2026-12-06T14:46:45.960380524Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2022-07-05T10:55:24.000Z",
+          "description": "High-performance storage for files and objects with zero egress charges",
+          "group": false,
+          "group_id": "1km35smx8p41",
+          "id": "hb7g5sq2zz0h",
+          "name": "R2",
+          "only_show_if_degraded": false,
+          "page_id": "yh6f0r4529hb",
+          "position": 14,
+          "showcase": false,
+          "start_date": "2022-07-05",
+          "status": "operational",
+          "updated_at": "2026-12-05T22:13:57.933Z"
+        }
+      ],
+      "created_at": "2026-12-05T21:28:34.669Z",
+      "id": "nkg8k3b47m44",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": null,
+          "body": "This incident has been resolved.",
+          "created_at": "2026-12-05T22:13:57.933Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-05T22:13:57.933Z",
+          "id": "o05mzfv2tz1i",
+          "incident_id": "nkg8k3b47m44",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-05T22:13:57.933Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hb7g5sq2zz0h",
+              "name": "Developer Services - R2",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are investigating an issue where requests to R2 buckets in Western North America may experience elevated error rates.",
+          "created_at": "2026-12-05T21:28:34.669Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-05T21:28:34.669Z",
+          "id": "cipt1lxhx8ey",
+          "incident_id": "nkg8k3b47m44",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-05T21:28:34.669Z"
+        }
+      ],
+      "monitoring_at": null,
+      "name": "Elevated R2 errors for buckets in Western North America",
+      "page_id": "yh6f0r4529hb",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-05T22:13:57.933Z",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/nkg8k3b47m44",
+      "started_at": "2026-12-05T21:28:34.669Z",
+      "status": "resolved",
+      "updated_at": "2026-12-05T22:13:57.933Z"
     }
   }
 ]

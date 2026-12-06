@@ -6,8 +6,10 @@
     "title": "Managed Kubernetes Worker Node Connectivity",
     "url": "https://stspg.io/v5c1nmrzf8v3",
     "impact": "minor",
-    "status": "monitoring",
+    "status": "resolved",
     "started_at": "2026-12-03T13:03:34.584Z",
+    "resolved_at": "2026-12-05T23:57:37.402Z",
+    "duration_minutes": 3534,
     "components": [
       "Global",
       "Cloud Firewall"
@@ -24,6 +26,12 @@
         "status": "monitoring",
         "body": "Our Engineering team has implemented a fix to restore connectivity for newly provisioned Managed Kubernetes worker nodes. Further investigation confirmed that the disruption also affected Droplets added to tag-based Cloud Firewalls and team creation operations.\n\nCustomers should no longer experience connectivity failures with newly provisioned Managed Kubernetes worker nodes or errors when adding Droplets to tag-based Cloud Firewalls or creating teams.\n\nOperations are returning to normal, and our Engineering team is monitoring the affected systems to ensure continued stability. If you continue to experience unexpected behavior, please open a ticket with our Support team through the Cloud Control Panel.\n\nWe appreciate your patience and will provide another update once full recovery has been confirmed.",
         "created_at": "2026-12-03T19:16:36.118Z"
+      },
+      {
+        "native_id": "dcbj8nrlc50v",
+        "status": "resolved",
+        "body": "As of approximately 19:11 UTC on December 3, 2026, Managed Kubernetes worker-node connectivity, tag-based Cloud Firewall updates, and team creation have returned to normal operation. \n\nFrom approximately 10:24 UTC to 19:11 UTC on December 3, customers may have experienced connectivity issues with newly provisioned Managed Kubernetes worker nodes, delays applying tag-based Cloud Firewall rules to Droplets, and errors creating teams. The disruption was related to an internal service issue that interrupted resource-tag event processing. Our Engineering team has confirmed that services are operating normally. \n\nWe apologize for any inconvenience this may have caused. If you continue to experience unexpected behavior, please open a support ticket so our team can investigate further.",
+        "created_at": "2026-12-05T23:57:37.402Z"
       }
     ],
     "first_seen_at": "2026-12-04T06:27:59.608282983Z",
@@ -64,6 +72,32 @@
       "id": "xwt4pl9m092s",
       "impact": "minor",
       "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "ljktrzzffk6j",
+              "name": "Kubernetes - Global",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "pg9zc33244c7",
+              "name": "Cloud Firewall",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "As of approximately 19:11 UTC on December 3, 2026, Managed Kubernetes worker-node connectivity, tag-based Cloud Firewall updates, and team creation have returned to normal operation. \n\nFrom approximately 10:24 UTC to 19:11 UTC on December 3, customers may have experienced connectivity issues with newly provisioned Managed Kubernetes worker nodes, delays applying tag-based Cloud Firewall rules to Droplets, and errors creating teams. The disruption was related to an internal service issue that interrupted resource-tag event processing. Our Engineering team has confirmed that services are operating normally. \n\nWe apologize for any inconvenience this may have caused. If you continue to experience unexpected behavior, please open a support ticket so our team can investigate further.",
+          "created_at": "2026-12-05T23:57:37.402Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-05T23:57:37.402Z",
+          "id": "dcbj8nrlc50v",
+          "incident_id": "xwt4pl9m092s",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-05T23:57:37.402Z"
+        },
         {
           "affected_components": [
             {
@@ -115,11 +149,11 @@
       "name": "Managed Kubernetes Worker Node Connectivity",
       "page_id": "w4cz49tckxhp",
       "reminder_intervals": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-05T23:57:37.402Z",
       "shortlink": "https://stspg.io/v5c1nmrzf8v3",
       "started_at": "2026-12-03T13:03:34.584Z",
-      "status": "monitoring",
-      "updated_at": "2026-12-03T19:16:36.140Z"
+      "status": "resolved",
+      "updated_at": "2026-12-05T23:57:37.427Z"
     }
   }
 ]
