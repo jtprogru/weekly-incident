@@ -1,0 +1,237 @@
+{
+  "dedup": {
+    "rules_version": "identity-v1",
+    "source_records_total": 3,
+    "source_versions_total": 3,
+    "canonical_incidents_total": 3,
+    "merged_source_records_total": 0,
+    "pending_candidate_pairs": 0,
+    "conflicted_groups_total": 0
+  },
+  "week": "2026-W50",
+  "from": "2026-12-07T00:00:00Z",
+  "to": "2026-12-14T00:00:00Z",
+  "generated_at": "2026-12-07T17:41:53.012157305Z",
+  "sources": [
+    {
+      "last_success_at": "2026-12-07T17:41:53.012157305Z",
+      "vendor": "anthropic",
+      "ok": true,
+      "fetched_at": "2026-12-07T17:41:53.012157305Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-07T17:41:53.012157305Z",
+      "vendor": "atlassian",
+      "ok": true,
+      "fetched_at": "2026-12-07T17:41:53.012157305Z",
+      "incidents_seen": 34,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-07T17:41:53.012157305Z",
+      "vendor": "aws",
+      "ok": true,
+      "fetched_at": "2026-12-07T17:41:53.012157305Z",
+      "incidents_seen": 6,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-07T17:41:53.012157305Z",
+      "vendor": "circleci",
+      "ok": true,
+      "fetched_at": "2026-12-07T17:41:53.012157305Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-07T17:41:53.012157305Z",
+      "vendor": "cloudflare",
+      "ok": true,
+      "fetched_at": "2026-12-07T17:41:53.012157305Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-10-29T11:52:25.981929879Z",
+      "vendor": "datadog",
+      "ok": false,
+      "error": "GET https://status.datadoghq.com/api/v2/incidents.json: status 403",
+      "fetched_at": "2026-12-07T17:41:53.012157305Z",
+      "incidents_seen": 0,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-07T17:41:53.012157305Z",
+      "vendor": "digitalocean",
+      "ok": true,
+      "fetched_at": "2026-12-07T17:41:53.012157305Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-07T17:41:53.012157305Z",
+      "vendor": "gcp",
+      "ok": true,
+      "fetched_at": "2026-12-07T17:41:53.012157305Z",
+      "incidents_seen": 8,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-07T17:41:53.012157305Z",
+      "vendor": "github",
+      "ok": true,
+      "fetched_at": "2026-12-07T17:41:53.012157305Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-07T17:41:53.012157305Z",
+      "vendor": "grafana",
+      "ok": true,
+      "fetched_at": "2026-12-07T17:41:53.012157305Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-07T17:41:53.012157305Z",
+      "vendor": "openai",
+      "ok": true,
+      "fetched_at": "2026-12-07T17:41:53.012157305Z",
+      "incidents_seen": 25,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-07T17:41:53.012157305Z",
+      "vendor": "slack",
+      "ok": true,
+      "fetched_at": "2026-12-07T17:41:53.012157305Z",
+      "incidents_seen": 19,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-07T17:41:53.012157305Z",
+      "vendor": "stripe",
+      "ok": true,
+      "fetched_at": "2026-12-07T17:41:53.012157305Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-10-29T11:52:25.981929879Z",
+      "vendor": "yandexcloud",
+      "ok": false,
+      "error": "GET https://status.cloud.yandex.ru/api/incidents?lang=en\u0026page=4: status 403",
+      "fetched_at": "2026-12-07T17:41:53.012157305Z",
+      "incidents_seen": 0,
+      "parse_errors": 0
+    }
+  ],
+  "incidents": [
+    {
+      "canonical": {
+        "id": "ci-03931ad072241f3eacf2acc4",
+        "sources": [
+          {
+            "key": "openai/01M9771AXPCZWVY3RR7NRE11N6",
+            "path": "2026/W50/openai.json",
+            "url": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-03931ad072241f3eacf2acc4",
+      "vendor": "openai",
+      "title": "Elevated errors with ChatGPT conversations",
+      "url": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-07T02:58:56Z",
+      "resolved_at": "2026-12-07T17:33:52Z",
+      "duration_minutes": 874,
+      "ongoing": false,
+      "components": [],
+      "score": {
+        "value": 1311,
+        "duration_minutes": 874,
+        "components": 1,
+        "vendor_weight": 1.5
+      },
+      "above_threshold": true
+    },
+    {
+      "canonical": {
+        "id": "ci-db6477a21753da7942350873",
+        "sources": [
+          {
+            "key": "anthropic/ghh37vs48662",
+            "path": "2026/W50/anthropic.json",
+            "url": "https://stspg.io/cqvbn61lxbwh"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-db6477a21753da7942350873",
+      "vendor": "anthropic",
+      "title": "Elevated errors for multiple models",
+      "url": "https://stspg.io/cqvbn61lxbwh",
+      "impact": "critical",
+      "status": "resolved",
+      "started_at": "2026-12-07T07:30:15.938Z",
+      "resolved_at": "2026-12-07T08:21:35.527Z",
+      "duration_minutes": 51,
+      "ongoing": false,
+      "components": [
+        "Claude API (api.anthropic.com)",
+        "Claude Code",
+        "Claude Cowork",
+        "claude.ai"
+      ],
+      "score": {
+        "value": 306,
+        "duration_minutes": 51,
+        "components": 4,
+        "vendor_weight": 1.5
+      },
+      "above_threshold": true
+    },
+    {
+      "canonical": {
+        "id": "ci-ab88000ebc6e3048dbf02e32",
+        "sources": [
+          {
+            "key": "cloudflare/sx0zydi694sa",
+            "path": "2026/W50/cloudflare.json",
+            "url": "https://www.cloudflarestatus.com/incidents/sx0zydi694sa"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-ab88000ebc6e3048dbf02e32",
+      "vendor": "cloudflare",
+      "title": "Cloudflare Network Interconnect Performance Issues",
+      "url": "https://www.cloudflarestatus.com/incidents/sx0zydi694sa",
+      "impact": "minor",
+      "status": "investigating",
+      "started_at": "2026-12-07T16:12:55.371Z",
+      "ongoing": true,
+      "components": [
+        "Paris, France - (CDG)"
+      ],
+      "score": {
+        "value": 158.4,
+        "duration_minutes": 88,
+        "components": 1,
+        "vendor_weight": 1.8
+      },
+      "above_threshold": false
+    }
+  ]
+}

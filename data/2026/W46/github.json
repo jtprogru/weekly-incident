@@ -2351,7 +2351,7 @@
       {
         "native_id": "fc3bmd41qjp2",
         "status": "resolved",
-        "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+        "body": "On November 12, 2026, between 18:30 UTC and November 13, 00:05 UTC, customers using Microsoft email domains (including Outlook.com, Hotmail.com, Live.com, MSN.com, and Microsoft 365-hosted custom domains) experienced delayed or unreceived GitHub emails. This affected email-based sign-in device verification codes, new account sign-up confirmations, password resets, and notifications. During the incident, approximately 18% of sign-in verification attempts and 59% of sign-up verification steps were not completed, and delivery to other email providers was also delayed at one mail delivery location until 22:10 UTC (averaging up to 26 minutes for Gmail).\u003cbr /\u003e\u003cbr /\u003e\u003cbr /\u003eThe issue occurred when Microsoft's mail servers began throttling inbound connections from GitHub's primary mail servers. Undelivered Microsoft-bound messages accumulated in shared mail queues, temporarily saturating queue capacity at one mail delivery location before overflowing to our backup email provider, which was also rate-limited by Microsoft. Our engineers rerouted Microsoft-bound traffic to the backup provider to clear the shared queues for non-Microsoft domains, then progressively shifted traffic back as Microsoft's rate-limiting subsided and the backlog drained.\u003cbr /\u003e\u003cbr /\u003e\u003cbr /\u003eTo prevent recurrence and reduce customer impact during external provider throttling, we are isolating authentication and verification emails from bulk notification queues, adding automated circuit-breaking to shed low-priority traffic before shared queues saturate, and adding per-provider delivery latency alerting.",
         "created_at": "2026-11-12T21:43:56.551Z"
       }
     ],
@@ -2364,7 +2364,7 @@
       "incident_updates": [
         {
           "affected_components": null,
-          "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+          "body": "On November 12, 2026, between 18:30 UTC and November 13, 00:05 UTC, customers using Microsoft email domains (including Outlook.com, Hotmail.com, Live.com, MSN.com, and Microsoft 365-hosted custom domains) experienced delayed or unreceived GitHub emails. This affected email-based sign-in device verification codes, new account sign-up confirmations, password resets, and notifications. During the incident, approximately 18% of sign-in verification attempts and 59% of sign-up verification steps were not completed, and delivery to other email providers was also delayed at one mail delivery location until 22:10 UTC (averaging up to 26 minutes for Gmail).\u003cbr /\u003e\u003cbr /\u003e\u003cbr /\u003eThe issue occurred when Microsoft's mail servers began throttling inbound connections from GitHub's primary mail servers. Undelivered Microsoft-bound messages accumulated in shared mail queues, temporarily saturating queue capacity at one mail delivery location before overflowing to our backup email provider, which was also rate-limited by Microsoft. Our engineers rerouted Microsoft-bound traffic to the backup provider to clear the shared queues for non-Microsoft domains, then progressively shifted traffic back as Microsoft's rate-limiting subsided and the backlog drained.\u003cbr /\u003e\u003cbr /\u003e\u003cbr /\u003eTo prevent recurrence and reduce customer impact during external provider throttling, we are isolating authentication and verification emails from bulk notification queues, adding automated circuit-breaking to shed low-priority traffic before shared queues saturate, and adding per-provider delivery latency alerting.",
           "created_at": "2026-11-12T21:43:56.551Z",
           "custom_tweet": null,
           "deliver_notifications": true,
@@ -2373,7 +2373,7 @@
           "incident_id": "nwbjzl7nfrc2",
           "status": "resolved",
           "tweet_id": null,
-          "updated_at": "2026-11-12T21:43:56.551Z"
+          "updated_at": "2026-12-07T14:35:21.539Z"
         },
         {
           "affected_components": null,
@@ -2475,7 +2475,7 @@
       "shortlink": "https://stspg.io/lr8v4v8t7gs2",
       "started_at": "2026-11-12T19:36:45.556Z",
       "status": "resolved",
-      "updated_at": "2026-11-12T21:43:56.578Z"
+      "updated_at": "2026-12-07T14:35:21.545Z"
     }
   },
   {
