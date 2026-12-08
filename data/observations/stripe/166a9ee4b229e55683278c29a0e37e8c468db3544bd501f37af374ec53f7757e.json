@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "record": {
+    "key": "stripe/sh0mywz5tp0k",
+    "vendor": "stripe",
+    "native_id": "sh0mywz5tp0k",
+    "title": "Elevated PromptPay errors",
+    "url": "https://stspg.io/tdvs7ywxdsky",
+    "impact": "none",
+    "status": "resolved",
+    "started_at": "2026-12-08T05:24:37.778Z",
+    "resolved_at": "2026-12-08T09:27:07.987Z",
+    "duration_minutes": 242,
+    "components": [
+      "Acquirers and payment methods"
+    ],
+    "updates": [
+      {
+        "native_id": "mp6wv1jwtppx",
+        "status": "investigating",
+        "body": "As of 01:50 UTC on December 8, we’ve seen elevated errors on PromptPay payments. We’re continuing to investigate.",
+        "created_at": "2026-12-08T05:24:38.026Z"
+      },
+      {
+        "native_id": "bymzd0ms0rns",
+        "status": "identified",
+        "body": "Our upstream processing partner has confirmed an issue affecting PromptPay payments and is working on a fix. We’ll share further updates here as they become available.",
+        "created_at": "2026-12-08T07:43:20.659Z"
+      },
+      {
+        "native_id": "p3jj1xym4yx2",
+        "status": "resolved",
+        "body": "From 01:55 to 08:10 UTC on December 8th, we saw PromptPay payments through one processing partner expire instead of completing. This issue was external to Stripe and is now resolved.",
+        "created_at": "2026-12-08T09:27:07.987Z"
+      }
+    ],
+    "first_seen_at": "0001-01-01T00:00:00Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2023-05-25T21:28:17.189Z",
+          "description": "Banks, card networks, and local payments",
+          "group": false,
+          "group_id": null,
+          "id": "glvywj51z2g9",
+          "name": "Acquirers and payment methods",
+          "only_show_if_degraded": false,
+          "page_id": "d5zv7xbys5v3",
+          "position": 6,
+          "showcase": false,
+          "start_date": "2023-05-25",
+          "status": "operational",
+          "updated_at": "2026-12-08T09:27:07.938Z"
+        }
+      ],
+      "created_at": "2026-12-08T05:24:37.786Z",
+      "id": "sh0mywz5tp0k",
+      "impact": "none",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "glvywj51z2g9",
+              "name": "Acquirers and payment methods",
+              "new_status": "operational",
+              "old_status": "partial_outage"
+            }
+          ],
+          "body": "From 01:55 to 08:10 UTC on December 8th, we saw PromptPay payments through one processing partner expire instead of completing. This issue was external to Stripe and is now resolved.",
+          "created_at": "2026-12-08T09:27:07.987Z",
+          "custom_tweet": null,
+          "deliver_notifications": false,
+          "display_at": "2026-12-08T09:27:07.987Z",
+          "id": "p3jj1xym4yx2",
+          "incident_id": "sh0mywz5tp0k",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-08T09:27:07.987Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "glvywj51z2g9",
+              "name": "Acquirers and payment methods",
+              "new_status": "partial_outage",
+              "old_status": "partial_outage"
+            }
+          ],
+          "body": "Our upstream processing partner has confirmed an issue affecting PromptPay payments and is working on a fix. We’ll share further updates here as they become available.",
+          "created_at": "2026-12-08T07:43:20.659Z",
+          "custom_tweet": null,
+          "deliver_notifications": false,
+          "display_at": "2026-12-08T07:43:20.659Z",
+          "id": "bymzd0ms0rns",
+          "incident_id": "sh0mywz5tp0k",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-08T07:43:20.659Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "glvywj51z2g9",
+              "name": "Acquirers and payment methods",
+              "new_status": "partial_outage",
+              "old_status": "operational"
+            }
+          ],
+          "body": "As of 01:50 UTC on December 8, we’ve seen elevated errors on PromptPay payments. We’re continuing to investigate.",
+          "created_at": "2026-12-08T05:24:38.026Z",
+          "custom_tweet": null,
+          "deliver_notifications": false,
+          "display_at": "2026-12-08T05:24:38.026Z",
+          "id": "mp6wv1jwtppx",
+          "incident_id": "sh0mywz5tp0k",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-08T05:24:38.026Z"
+        }
+      ],
+      "monitoring_at": null,
+      "name": "Elevated PromptPay errors",
+      "page_id": "d5zv7xbys5v3",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-08T09:27:07.987Z",
+      "shortlink": "https://stspg.io/tdvs7ywxdsky",
+      "started_at": "2026-12-08T05:24:37.778Z",
+      "status": "resolved",
+      "updated_at": "2026-12-08T09:27:08.014Z"
+    }
+  }
+}

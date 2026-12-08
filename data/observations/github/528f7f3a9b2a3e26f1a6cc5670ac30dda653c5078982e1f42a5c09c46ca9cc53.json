@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "record": {
+    "key": "github/0fj57jwq889s",
+    "vendor": "github",
+    "native_id": "0fj57jwq889s",
+    "title": "Incident with Actions",
+    "url": "https://stspg.io/16fzv2z31r0q",
+    "impact": "minor",
+    "status": "resolved",
+    "started_at": "2026-11-29T03:22:08.204Z",
+    "resolved_at": "2026-11-29T03:48:17.022Z",
+    "duration_minutes": 26,
+    "components": [
+      "Actions"
+    ],
+    "updates": [
+      {
+        "native_id": "spm5ntnph00c",
+        "status": "investigating",
+        "body": "We are investigating reports of degraded performance for Actions",
+        "created_at": "2026-11-29T03:22:08.325Z"
+      },
+      {
+        "native_id": "qkl86jj7df24",
+        "status": "investigating",
+        "body": "We are currently investigating issues with Actions. Users may see delayed jobs or job failures. We will provide further updates as we investigate.",
+        "created_at": "2026-11-29T03:24:36.827Z"
+      },
+      {
+        "native_id": "zfrs8rs4zj3h",
+        "status": "monitoring",
+        "body": "The degradation affecting Actions has been mitigated. We are monitoring to ensure stability.",
+        "created_at": "2026-11-29T03:42:13.591Z"
+      },
+      {
+        "native_id": "n47g0lnry70f",
+        "status": "resolved",
+        "body": "On November 29, 2026, between 03:01 UTC and 03:32 UTC, GitHub Actions was degraded. During this time, 5% of workflow runs failed to start within 5 minutes and 2% of workflow runs failed with an infrastructure error. \u003cbr /\u003e\u003cbr /\u003eA node within one of our Redis clusters responsible for orchestrating workflow runs became unresponsive, causing failures to in-flight workflow runs. Recovery began after failing over the node, which allowed workflow runs to resume around 3:32 UTC. We are working with our service provider to investigate what caused this node to become unresponsive and identify how to prevent this failure scenario from reoccurring.  \u003cbr /\u003e\u003cbr /\u003eWe are working on long term improvements to move data required for in-flight workflow runs to more durable storage to improve our resiliency and speed to failover when a cache node becomes unavailable.",
+        "created_at": "2026-11-29T03:48:17.022Z"
+      }
+    ],
+    "first_seen_at": "0001-01-01T00:00:00Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2019-11-13T18:02:19.432Z",
+          "description": "Workflows, Compute and Orchestration for GitHub Actions",
+          "group": false,
+          "group_id": null,
+          "id": "br0l2tvcx85d",
+          "name": "Actions",
+          "only_show_if_degraded": false,
+          "page_id": "kctbh9vrtdwd",
+          "position": 7,
+          "showcase": true,
+          "start_date": null,
+          "status": "operational",
+          "updated_at": "2026-12-07T19:56:00.465Z"
+        }
+      ],
+      "created_at": "2026-11-29T03:22:08.213Z",
+      "id": "0fj57jwq889s",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "On November 29, 2026, between 03:01 UTC and 03:32 UTC, GitHub Actions was degraded. During this time, 5% of workflow runs failed to start within 5 minutes and 2% of workflow runs failed with an infrastructure error. \u003cbr /\u003e\u003cbr /\u003eA node within one of our Redis clusters responsible for orchestrating workflow runs became unresponsive, causing failures to in-flight workflow runs. Recovery began after failing over the node, which allowed workflow runs to resume around 3:32 UTC. We are working with our service provider to investigate what caused this node to become unresponsive and identify how to prevent this failure scenario from reoccurring.  \u003cbr /\u003e\u003cbr /\u003eWe are working on long term improvements to move data required for in-flight workflow runs to more durable storage to improve our resiliency and speed to failover when a cache node becomes unavailable.",
+          "created_at": "2026-11-29T03:48:17.022Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-11-29T03:48:17.022Z",
+          "id": "n47g0lnry70f",
+          "incident_id": "0fj57jwq889s",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-03T14:50:00.269Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "The degradation affecting Actions has been mitigated. We are monitoring to ensure stability.",
+          "created_at": "2026-11-29T03:42:13.591Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-11-29T03:42:13.591Z",
+          "id": "zfrs8rs4zj3h",
+          "incident_id": "0fj57jwq889s",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-11-29T03:42:13.591Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "We are currently investigating issues with Actions. Users may see delayed jobs or job failures. We will provide further updates as we investigate.",
+          "created_at": "2026-11-29T03:24:36.827Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-11-29T03:24:36.827Z",
+          "id": "qkl86jj7df24",
+          "incident_id": "0fj57jwq889s",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-11-29T03:24:36.827Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are investigating reports of degraded performance for Actions",
+          "created_at": "2026-11-29T03:22:08.325Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-11-29T03:22:08.325Z",
+          "id": "spm5ntnph00c",
+          "incident_id": "0fj57jwq889s",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-11-29T03:22:08.325Z"
+        }
+      ],
+      "monitoring_at": "2026-11-29T03:42:13.591Z",
+      "name": "Incident with Actions",
+      "page_id": "kctbh9vrtdwd",
+      "reminder_intervals": null,
+      "resolved_at": "2026-11-29T03:48:17.022Z",
+      "shortlink": "https://stspg.io/16fzv2z31r0q",
+      "started_at": "2026-11-29T03:22:08.204Z",
+      "status": "resolved",
+      "updated_at": "2026-12-03T14:50:00.276Z"
+    }
+  }
+}
