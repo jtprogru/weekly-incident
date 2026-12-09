@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "record": {
+    "key": "grafana/c7twjhwr6tw6",
+    "vendor": "grafana",
+    "native_id": "c7twjhwr6tw6",
+    "title": "PostgreSQL Datasources Failing",
+    "url": "https://stspg.io/007ykps5jv08",
+    "impact": "major",
+    "status": "resolved",
+    "started_at": "2026-12-08T20:15:27.475Z",
+    "resolved_at": "2026-12-08T21:44:32.599Z",
+    "duration_minutes": 89,
+    "components": [
+      "Integrations"
+    ],
+    "updates": [
+      {
+        "native_id": "cg7mk25ld84k",
+        "status": "investigating",
+        "body": "We are currently investigating an issue which is causing the PostgreSQL datasource to fail with an sslkey error. We will provide an update as we have more to share. \n\nNext update by 21:15 UTC",
+        "created_at": "2026-12-08T20:15:27.598Z"
+      },
+      {
+        "native_id": "bghzhc8rltcf",
+        "status": "monitoring",
+        "body": "We are in the process of rolling out a fix for this issue.\n\nNext update by: 22:15 UTC",
+        "created_at": "2026-12-08T20:56:09.522Z"
+      },
+      {
+        "native_id": "d94qd1bgs12d",
+        "status": "monitoring",
+        "body": "The fix has been rolled out, and we observe no additional errors. We will continue to monitor.",
+        "created_at": "2026-12-08T21:11:46.861Z"
+      },
+      {
+        "native_id": "6qzz15zh8vd8",
+        "status": "resolved",
+        "body": "Postgres data sources failed with 'unable to read sslkey' errors. The fix was successfully rolled out, and we have not seen any additional errors.\n\nThis incident is resolved.",
+        "created_at": "2026-12-08T21:44:32.599Z"
+      }
+    ],
+    "first_seen_at": "0001-01-01T00:00:00Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2020-12-15T19:09:53.931Z",
+          "description": "Former Grafana Cloud: Integrations, Grafana Cloud: AWS Logs, Grafana Cloud: AWS Metrics",
+          "group": false,
+          "group_id": null,
+          "id": "z5ysrlvblv9t",
+          "name": "Integrations",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 14,
+          "showcase": false,
+          "start_date": "2020-12-15",
+          "status": "operational",
+          "updated_at": "2026-12-08T21:44:32.532Z"
+        }
+      ],
+      "created_at": "2026-12-08T20:15:27.483Z",
+      "id": "c7twjhwr6tw6",
+      "impact": "major",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "z5ysrlvblv9t",
+              "name": "Integrations",
+              "new_status": "operational",
+              "old_status": "partial_outage"
+            }
+          ],
+          "body": "Postgres data sources failed with 'unable to read sslkey' errors. The fix was successfully rolled out, and we have not seen any additional errors.\n\nThis incident is resolved.",
+          "created_at": "2026-12-08T21:44:32.599Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-08T21:44:32.599Z",
+          "id": "6qzz15zh8vd8",
+          "incident_id": "c7twjhwr6tw6",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-08T21:44:32.599Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "z5ysrlvblv9t",
+              "name": "Integrations",
+              "new_status": "partial_outage",
+              "old_status": "partial_outage"
+            }
+          ],
+          "body": "The fix has been rolled out, and we observe no additional errors. We will continue to monitor.",
+          "created_at": "2026-12-08T21:11:46.861Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-08T21:11:46.861Z",
+          "id": "d94qd1bgs12d",
+          "incident_id": "c7twjhwr6tw6",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-08T21:11:46.861Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "z5ysrlvblv9t",
+              "name": "Integrations",
+              "new_status": "partial_outage",
+              "old_status": "partial_outage"
+            }
+          ],
+          "body": "We are in the process of rolling out a fix for this issue.\n\nNext update by: 22:15 UTC",
+          "created_at": "2026-12-08T20:56:09.522Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-08T20:56:09.522Z",
+          "id": "bghzhc8rltcf",
+          "incident_id": "c7twjhwr6tw6",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-08T20:56:09.522Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "z5ysrlvblv9t",
+              "name": "Integrations",
+              "new_status": "partial_outage",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are currently investigating an issue which is causing the PostgreSQL datasource to fail with an sslkey error. We will provide an update as we have more to share. \n\nNext update by 21:15 UTC",
+          "created_at": "2026-12-08T20:15:27.598Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-08T20:15:27.598Z",
+          "id": "cg7mk25ld84k",
+          "incident_id": "c7twjhwr6tw6",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-08T20:15:27.598Z"
+        }
+      ],
+      "monitoring_at": "2026-12-08T20:56:09.522Z",
+      "name": "PostgreSQL Datasources Failing",
+      "page_id": "6r99zhljywjf",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-08T21:44:32.599Z",
+      "shortlink": "https://stspg.io/007ykps5jv08",
+      "started_at": "2026-12-08T20:15:27.475Z",
+      "status": "resolved",
+      "updated_at": "2026-12-08T21:44:32.627Z"
+    }
+  }
+}
