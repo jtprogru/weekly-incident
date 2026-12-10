@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "record": {
+    "key": "grafana/06jxr7gq7rn6",
+    "vendor": "grafana",
+    "native_id": "06jxr7gq7rn6",
+    "title": "Grafana Cloud: AWS IoT SiteWise data source queries failing",
+    "url": "https://stspg.io/3rs00n75072h",
+    "impact": "minor",
+    "status": "resolved",
+    "started_at": "2026-12-09T20:47:15.117Z",
+    "resolved_at": "2026-12-09T22:33:54.566Z",
+    "duration_minutes": 106,
+    "components": [
+      "AWS US East (OH) - prod-us-east-0",
+      "AWS US East (VA) - prod-us-east-3"
+    ],
+    "updates": [
+      {
+        "native_id": "03v6wqxhvnly",
+        "status": "investigating",
+        "body": "We are investigating an issue where queries using the AWS IoT SiteWise data source are failing for some Grafana Cloud customers. Affected queries return a connection error. Other data sources are not affected.\n\nThe issue began around 20:09 UTC, after a configuration change that was deployed to production.",
+        "created_at": "2026-12-09T20:47:15.348Z"
+      },
+      {
+        "native_id": "m8khj9m1cfyp",
+        "status": "monitoring",
+        "body": "A fix has been implemented and we are monitoring the results.",
+        "created_at": "2026-12-09T22:02:56.905Z"
+      },
+      {
+        "native_id": "x081ckqbl48f",
+        "status": "resolved",
+        "body": "This incident has been resolved.",
+        "created_at": "2026-12-09T22:33:54.566Z"
+      }
+    ],
+    "first_seen_at": "0001-01-01T00:00:00Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2023-03-21T21:16:23.932Z",
+          "description": null,
+          "group": false,
+          "group_id": "y8nfqvv7w562",
+          "id": "hbqgpzmf8h9k",
+          "name": "AWS US East (OH) - prod-us-east-0",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 24,
+          "showcase": false,
+          "start_date": "2023-03-21",
+          "status": "operational",
+          "updated_at": "2026-12-09T22:33:54.473Z"
+        },
+        {
+          "created_at": "2026-08-26T20:17:07.534Z",
+          "description": null,
+          "group": false,
+          "group_id": "y8nfqvv7w562",
+          "id": "hy0247hvwzry",
+          "name": "AWS US East (VA) - prod-us-east-3",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 28,
+          "showcase": false,
+          "start_date": "2026-08-26",
+          "status": "operational",
+          "updated_at": "2026-12-09T22:33:54.500Z"
+        }
+      ],
+      "created_at": "2026-12-09T20:47:15.131Z",
+      "id": "06jxr7gq7rn6",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "hbqgpzmf8h9k",
+              "name": "Grafana - AWS US East (OH) - prod-us-east-0",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "hy0247hvwzry",
+              "name": "Grafana - AWS US East (VA) - prod-us-east-3",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "This incident has been resolved.",
+          "created_at": "2026-12-09T22:33:54.566Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-09T22:33:54.566Z",
+          "id": "x081ckqbl48f",
+          "incident_id": "06jxr7gq7rn6",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-09T22:33:54.566Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hbqgpzmf8h9k",
+              "name": "Grafana - AWS US East (OH) - prod-us-east-0",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "hy0247hvwzry",
+              "name": "Grafana - AWS US East (VA) - prod-us-east-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "created_at": "2026-12-09T22:02:56.905Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-09T22:02:56.905Z",
+          "id": "m8khj9m1cfyp",
+          "incident_id": "06jxr7gq7rn6",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-09T22:02:56.905Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hbqgpzmf8h9k",
+              "name": "Grafana - AWS US East (OH) - prod-us-east-0",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            },
+            {
+              "code": "hy0247hvwzry",
+              "name": "Grafana - AWS US East (VA) - prod-us-east-3",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are investigating an issue where queries using the AWS IoT SiteWise data source are failing for some Grafana Cloud customers. Affected queries return a connection error. Other data sources are not affected.\n\nThe issue began around 20:09 UTC, after a configuration change that was deployed to production.",
+          "created_at": "2026-12-09T20:47:15.348Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-09T20:47:15.348Z",
+          "id": "03v6wqxhvnly",
+          "incident_id": "06jxr7gq7rn6",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-09T20:47:15.348Z"
+        }
+      ],
+      "monitoring_at": "2026-12-09T22:02:56.905Z",
+      "name": "Grafana Cloud: AWS IoT SiteWise data source queries failing",
+      "page_id": "6r99zhljywjf",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-09T22:33:54.566Z",
+      "shortlink": "https://stspg.io/3rs00n75072h",
+      "started_at": "2026-12-09T20:47:15.117Z",
+      "status": "resolved",
+      "updated_at": "2026-12-09T22:33:54.601Z"
+    }
+  }
+}

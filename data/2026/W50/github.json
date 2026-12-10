@@ -74,7 +74,7 @@
           "showcase": true,
           "start_date": null,
           "status": "operational",
-          "updated_at": "2026-12-07T19:56:00.465Z"
+          "updated_at": "2026-12-10T17:28:16.168Z"
         },
         {
           "created_at": "2017-01-31T20:04:33.923Z",
@@ -276,6 +276,615 @@
       "started_at": "2026-12-07T19:29:21.272Z",
       "status": "resolved",
       "updated_at": "2026-12-07T20:09:21.995Z"
+    }
+  },
+  {
+    "key": "github/b88q5hs9vljn",
+    "vendor": "github",
+    "native_id": "b88q5hs9vljn",
+    "title": "Incident with Multiple GitHub Services",
+    "url": "https://stspg.io/hq5y3z9g58bs",
+    "impact": "none",
+    "status": "resolved",
+    "started_at": "2026-12-10T16:44:29.426Z",
+    "resolved_at": "2026-12-10T16:00:00Z",
+    "duration_minutes": 0,
+    "components": [],
+    "updates": [
+      {
+        "native_id": "x7ddd2z4v79m",
+        "status": "resolved",
+        "body": "Between 15:47-15:50 UTC, user may have experienced errors across many of our services including GitHub.com, Actions, APIs. A detailed root cause analysis will be shared as soon as it is available.",
+        "created_at": "2026-12-10T16:44:29.486Z"
+      }
+    ],
+    "first_seen_at": "2026-12-10T21:30:12.388848494Z",
+    "raw": {
+      "components": [],
+      "created_at": "2026-12-10T16:00:00.000Z",
+      "id": "b88q5hs9vljn",
+      "impact": "none",
+      "incident_updates": [
+        {
+          "affected_components": null,
+          "body": "Between 15:47-15:50 UTC, user may have experienced errors across many of our services including GitHub.com, Actions, APIs. A detailed root cause analysis will be shared as soon as it is available.",
+          "created_at": "2026-12-10T16:44:29.486Z",
+          "custom_tweet": null,
+          "deliver_notifications": false,
+          "display_at": "2026-12-10T16:00:00.000Z",
+          "id": "x7ddd2z4v79m",
+          "incident_id": "b88q5hs9vljn",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T16:44:29.486Z"
+        }
+      ],
+      "monitoring_at": null,
+      "name": "Incident with Multiple GitHub Services",
+      "page_id": "kctbh9vrtdwd",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-10T16:00:00.000Z",
+      "shortlink": "https://stspg.io/hq5y3z9g58bs",
+      "started_at": "2026-12-10T16:44:29.426Z",
+      "status": "resolved",
+      "updated_at": "2026-12-10T16:44:29.495Z"
+    }
+  },
+  {
+    "key": "github/07jlls0lbzmr",
+    "vendor": "github",
+    "native_id": "07jlls0lbzmr",
+    "title": "Disruption with some GitHub services",
+    "url": "https://stspg.io/63dlnl09zxzw",
+    "impact": "critical",
+    "status": "resolved",
+    "started_at": "2026-12-10T17:16:56.528Z",
+    "resolved_at": "2026-12-10T17:32:26.784Z",
+    "duration_minutes": 15,
+    "components": [
+      "Issues",
+      "Pull Requests",
+      "Actions"
+    ],
+    "updates": [
+      {
+        "native_id": "mpk01wz4nxk1",
+        "status": "investigating",
+        "body": "We are investigating reports of impacted performance for some GitHub services.",
+        "created_at": "2026-12-10T17:16:56.592Z"
+      },
+      {
+        "native_id": "2hrnc3tq3yzz",
+        "status": "investigating",
+        "body": "Pull Requests is experiencing degraded availability. We are continuing to investigate.",
+        "created_at": "2026-12-10T17:19:09.862Z"
+      },
+      {
+        "native_id": "6ng4tjz5jvkk",
+        "status": "investigating",
+        "body": "Issues is experiencing degraded availability. We are continuing to investigate.",
+        "created_at": "2026-12-10T17:20:05.566Z"
+      },
+      {
+        "native_id": "pz1mpyjbd5gl",
+        "status": "investigating",
+        "body": "Actions is experiencing degraded performance. We are continuing to investigate.",
+        "created_at": "2026-12-10T17:23:41.577Z"
+      },
+      {
+        "native_id": "j1vy3lxlmn61",
+        "status": "investigating",
+        "body": "Issues is experiencing degraded performance. We are continuing to investigate.",
+        "created_at": "2026-12-10T17:26:34.403Z"
+      },
+      {
+        "native_id": "9sr39gdz1sf6",
+        "status": "monitoring",
+        "body": "The degradation affecting Actions, Issues and Pull Requests has been mitigated. We are monitoring to ensure stability.",
+        "created_at": "2026-12-10T17:28:16.221Z"
+      },
+      {
+        "native_id": "781pt99r3lfx",
+        "status": "monitoring",
+        "body": "A database failover resolved the issue, the issue is resolved. The RCA will contain more details.",
+        "created_at": "2026-12-10T17:31:41.627Z"
+      },
+      {
+        "native_id": "g0jdlwt23287",
+        "status": "resolved",
+        "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+        "created_at": "2026-12-10T17:32:26.784Z"
+      }
+    ],
+    "first_seen_at": "2026-12-10T21:30:12.388848494Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2017-01-31T20:01:46.638Z",
+          "description": "Requests for Issues on GitHub.com",
+          "group": false,
+          "group_id": null,
+          "id": "kr09ddfgbfsf",
+          "name": "Issues",
+          "only_show_if_degraded": false,
+          "page_id": "kctbh9vrtdwd",
+          "position": 5,
+          "showcase": true,
+          "start_date": null,
+          "status": "operational",
+          "updated_at": "2026-12-10T17:28:16.098Z"
+        },
+        {
+          "created_at": "2020-09-02T15:39:06.329Z",
+          "description": "Requests for Pull Requests on GitHub.com",
+          "group": false,
+          "group_id": null,
+          "id": "hhtssxt0f5v2",
+          "name": "Pull Requests",
+          "only_show_if_degraded": false,
+          "page_id": "kctbh9vrtdwd",
+          "position": 6,
+          "showcase": true,
+          "start_date": null,
+          "status": "operational",
+          "updated_at": "2026-12-10T17:28:16.135Z"
+        },
+        {
+          "created_at": "2019-11-13T18:02:19.432Z",
+          "description": "Workflows, Compute and Orchestration for GitHub Actions",
+          "group": false,
+          "group_id": null,
+          "id": "br0l2tvcx85d",
+          "name": "Actions",
+          "only_show_if_degraded": false,
+          "page_id": "kctbh9vrtdwd",
+          "position": 7,
+          "showcase": true,
+          "start_date": null,
+          "status": "operational",
+          "updated_at": "2026-12-10T17:28:16.168Z"
+        }
+      ],
+      "created_at": "2026-12-10T17:16:56.537Z",
+      "id": "07jlls0lbzmr",
+      "impact": "critical",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "kr09ddfgbfsf",
+              "name": "Issues",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "hhtssxt0f5v2",
+              "name": "Pull Requests",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+          "created_at": "2026-12-10T17:32:26.784Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T17:32:26.784Z",
+          "id": "g0jdlwt23287",
+          "incident_id": "07jlls0lbzmr",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T17:32:26.784Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "kr09ddfgbfsf",
+              "name": "Issues",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "hhtssxt0f5v2",
+              "name": "Pull Requests",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "A database failover resolved the issue, the issue is resolved. The RCA will contain more details.",
+          "created_at": "2026-12-10T17:31:41.627Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T17:31:41.627Z",
+          "id": "781pt99r3lfx",
+          "incident_id": "07jlls0lbzmr",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T17:31:41.627Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "kr09ddfgbfsf",
+              "name": "Issues",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "hhtssxt0f5v2",
+              "name": "Pull Requests",
+              "new_status": "operational",
+              "old_status": "major_outage"
+            }
+          ],
+          "body": "The degradation affecting Actions, Issues and Pull Requests has been mitigated. We are monitoring to ensure stability.",
+          "created_at": "2026-12-10T17:28:16.221Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T17:28:16.221Z",
+          "id": "9sr39gdz1sf6",
+          "incident_id": "07jlls0lbzmr",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T17:28:16.221Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "kr09ddfgbfsf",
+              "name": "Issues",
+              "new_status": "degraded_performance",
+              "old_status": "major_outage"
+            },
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "hhtssxt0f5v2",
+              "name": "Pull Requests",
+              "new_status": "major_outage",
+              "old_status": "major_outage"
+            }
+          ],
+          "body": "Issues is experiencing degraded performance. We are continuing to investigate.",
+          "created_at": "2026-12-10T17:26:34.403Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T17:26:34.403Z",
+          "id": "j1vy3lxlmn61",
+          "incident_id": "07jlls0lbzmr",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T17:26:34.403Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "kr09ddfgbfsf",
+              "name": "Issues",
+              "new_status": "major_outage",
+              "old_status": "major_outage"
+            },
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            },
+            {
+              "code": "hhtssxt0f5v2",
+              "name": "Pull Requests",
+              "new_status": "major_outage",
+              "old_status": "major_outage"
+            }
+          ],
+          "body": "Actions is experiencing degraded performance. We are continuing to investigate.",
+          "created_at": "2026-12-10T17:23:41.577Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T17:23:41.577Z",
+          "id": "pz1mpyjbd5gl",
+          "incident_id": "07jlls0lbzmr",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T17:23:41.577Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "kr09ddfgbfsf",
+              "name": "Issues",
+              "new_status": "major_outage",
+              "old_status": "operational"
+            },
+            {
+              "code": "hhtssxt0f5v2",
+              "name": "Pull Requests",
+              "new_status": "major_outage",
+              "old_status": "major_outage"
+            }
+          ],
+          "body": "Issues is experiencing degraded availability. We are continuing to investigate.",
+          "created_at": "2026-12-10T17:20:05.566Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T17:20:05.566Z",
+          "id": "6ng4tjz5jvkk",
+          "incident_id": "07jlls0lbzmr",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T17:20:05.566Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hhtssxt0f5v2",
+              "name": "Pull Requests",
+              "new_status": "major_outage",
+              "old_status": "operational"
+            }
+          ],
+          "body": "Pull Requests is experiencing degraded availability. We are continuing to investigate.",
+          "created_at": "2026-12-10T17:19:09.862Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T17:19:09.862Z",
+          "id": "2hrnc3tq3yzz",
+          "incident_id": "07jlls0lbzmr",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T17:19:09.862Z"
+        },
+        {
+          "affected_components": null,
+          "body": "We are investigating reports of impacted performance for some GitHub services.",
+          "created_at": "2026-12-10T17:16:56.592Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T17:16:56.592Z",
+          "id": "mpk01wz4nxk1",
+          "incident_id": "07jlls0lbzmr",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T17:16:56.592Z"
+        }
+      ],
+      "monitoring_at": "2026-12-10T17:28:16.221Z",
+      "name": "Disruption with some GitHub services",
+      "page_id": "kctbh9vrtdwd",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-10T17:32:26.784Z",
+      "shortlink": "https://stspg.io/63dlnl09zxzw",
+      "started_at": "2026-12-10T17:16:56.528Z",
+      "status": "resolved",
+      "updated_at": "2026-12-10T17:32:26.810Z"
+    }
+  },
+  {
+    "key": "github/t1q0vzcsl87y",
+    "vendor": "github",
+    "native_id": "t1q0vzcsl87y",
+    "title": "Incident with Copilot",
+    "url": "https://stspg.io/1c77lncpsvrs",
+    "impact": "minor",
+    "status": "resolved",
+    "started_at": "2026-12-10T18:01:50.831Z",
+    "resolved_at": "2026-12-10T19:00:35.538Z",
+    "duration_minutes": 58,
+    "components": [
+      "Copilot"
+    ],
+    "updates": [
+      {
+        "native_id": "cm2zvtvhjvf8",
+        "status": "investigating",
+        "body": "We are investigating reports of degraded performance for Copilot",
+        "created_at": "2026-12-10T18:01:50.944Z"
+      },
+      {
+        "native_id": "wq51cfykhy86",
+        "status": "investigating",
+        "body": "Copilot is experiencing issues with models not appearing. Customers restarting their client may help or wait 30 minutes.",
+        "created_at": "2026-12-10T18:08:02.954Z"
+      },
+      {
+        "native_id": "h2tpxww8sxqj",
+        "status": "investigating",
+        "body": "Server-side changes for GitHub Copilot are complete, and service metrics are showing signs of recovery. If you’re still seeing issues, fully restart your editor, CLI or Copilot app and try again.",
+        "created_at": "2026-12-10T18:35:42.497Z"
+      },
+      {
+        "native_id": "n08cpzwfwttt",
+        "status": "investigating",
+        "body": "This issue is resolved. If you’re still seeing issues, fully restart your editor, CLI or Copilot app and try again.",
+        "created_at": "2026-12-10T19:00:17.422Z"
+      },
+      {
+        "native_id": "9sj61jhgqjkl",
+        "status": "monitoring",
+        "body": "Copilot is operating normally.",
+        "created_at": "2026-12-10T19:00:32.185Z"
+      },
+      {
+        "native_id": "7hm041dftxft",
+        "status": "resolved",
+        "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+        "created_at": "2026-12-10T19:00:35.538Z"
+      }
+    ],
+    "first_seen_at": "2026-12-10T21:30:12.388848494Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2022-06-21T16:04:33.017Z",
+          "description": null,
+          "group": false,
+          "group_id": null,
+          "id": "pjmpxvq2cmr2",
+          "name": "Copilot",
+          "only_show_if_degraded": false,
+          "page_id": "kctbh9vrtdwd",
+          "position": 10,
+          "showcase": true,
+          "start_date": "2022-06-21",
+          "status": "operational",
+          "updated_at": "2026-12-10T19:00:32.123Z"
+        }
+      ],
+      "created_at": "2026-12-10T18:01:50.840Z",
+      "id": "t1q0vzcsl87y",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "pjmpxvq2cmr2",
+              "name": "Copilot",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+          "created_at": "2026-12-10T19:00:35.538Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T19:00:35.538Z",
+          "id": "7hm041dftxft",
+          "incident_id": "t1q0vzcsl87y",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T19:00:35.538Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "pjmpxvq2cmr2",
+              "name": "Copilot",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Copilot is operating normally.",
+          "created_at": "2026-12-10T19:00:32.185Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T19:00:32.185Z",
+          "id": "9sj61jhgqjkl",
+          "incident_id": "t1q0vzcsl87y",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T19:00:32.185Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "pjmpxvq2cmr2",
+              "name": "Copilot",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "This issue is resolved. If you’re still seeing issues, fully restart your editor, CLI or Copilot app and try again.",
+          "created_at": "2026-12-10T19:00:17.422Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T19:00:17.422Z",
+          "id": "n08cpzwfwttt",
+          "incident_id": "t1q0vzcsl87y",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T19:00:17.422Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "pjmpxvq2cmr2",
+              "name": "Copilot",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Server-side changes for GitHub Copilot are complete, and service metrics are showing signs of recovery. If you’re still seeing issues, fully restart your editor, CLI or Copilot app and try again.",
+          "created_at": "2026-12-10T18:35:42.497Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T18:35:42.497Z",
+          "id": "h2tpxww8sxqj",
+          "incident_id": "t1q0vzcsl87y",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T18:35:42.497Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "pjmpxvq2cmr2",
+              "name": "Copilot",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Copilot is experiencing issues with models not appearing. Customers restarting their client may help or wait 30 minutes.",
+          "created_at": "2026-12-10T18:08:02.954Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T18:08:02.954Z",
+          "id": "wq51cfykhy86",
+          "incident_id": "t1q0vzcsl87y",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T18:08:02.954Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "pjmpxvq2cmr2",
+              "name": "Copilot",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are investigating reports of degraded performance for Copilot",
+          "created_at": "2026-12-10T18:01:50.944Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T18:01:50.944Z",
+          "id": "cm2zvtvhjvf8",
+          "incident_id": "t1q0vzcsl87y",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T18:01:50.944Z"
+        }
+      ],
+      "monitoring_at": "2026-12-10T19:00:32.185Z",
+      "name": "Incident with Copilot",
+      "page_id": "kctbh9vrtdwd",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-10T19:00:35.538Z",
+      "shortlink": "https://stspg.io/1c77lncpsvrs",
+      "started_at": "2026-12-10T18:01:50.831Z",
+      "status": "resolved",
+      "updated_at": "2026-12-10T19:00:35.565Z"
     }
   }
 ]

@@ -256,5 +256,434 @@
       "status": "resolved",
       "updated_at": "2026-12-08T21:44:32.627Z"
     }
+  },
+  {
+    "key": "grafana/06jxr7gq7rn6",
+    "vendor": "grafana",
+    "native_id": "06jxr7gq7rn6",
+    "title": "Grafana Cloud: AWS IoT SiteWise data source queries failing",
+    "url": "https://stspg.io/3rs00n75072h",
+    "impact": "minor",
+    "status": "resolved",
+    "started_at": "2026-12-09T20:47:15.117Z",
+    "resolved_at": "2026-12-09T22:33:54.566Z",
+    "duration_minutes": 106,
+    "components": [
+      "AWS US East (OH) - prod-us-east-0",
+      "AWS US East (VA) - prod-us-east-3"
+    ],
+    "updates": [
+      {
+        "native_id": "03v6wqxhvnly",
+        "status": "investigating",
+        "body": "We are investigating an issue where queries using the AWS IoT SiteWise data source are failing for some Grafana Cloud customers. Affected queries return a connection error. Other data sources are not affected.\n\nThe issue began around 20:09 UTC, after a configuration change that was deployed to production.",
+        "created_at": "2026-12-09T20:47:15.348Z"
+      },
+      {
+        "native_id": "m8khj9m1cfyp",
+        "status": "monitoring",
+        "body": "A fix has been implemented and we are monitoring the results.",
+        "created_at": "2026-12-09T22:02:56.905Z"
+      },
+      {
+        "native_id": "x081ckqbl48f",
+        "status": "resolved",
+        "body": "This incident has been resolved.",
+        "created_at": "2026-12-09T22:33:54.566Z"
+      }
+    ],
+    "first_seen_at": "2026-12-10T21:30:12.388848494Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2023-03-21T21:16:23.932Z",
+          "description": null,
+          "group": false,
+          "group_id": "y8nfqvv7w562",
+          "id": "hbqgpzmf8h9k",
+          "name": "AWS US East (OH) - prod-us-east-0",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 24,
+          "showcase": false,
+          "start_date": "2023-03-21",
+          "status": "operational",
+          "updated_at": "2026-12-09T22:33:54.473Z"
+        },
+        {
+          "created_at": "2026-08-26T20:17:07.534Z",
+          "description": null,
+          "group": false,
+          "group_id": "y8nfqvv7w562",
+          "id": "hy0247hvwzry",
+          "name": "AWS US East (VA) - prod-us-east-3",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 28,
+          "showcase": false,
+          "start_date": "2026-08-26",
+          "status": "operational",
+          "updated_at": "2026-12-09T22:33:54.500Z"
+        }
+      ],
+      "created_at": "2026-12-09T20:47:15.131Z",
+      "id": "06jxr7gq7rn6",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "hbqgpzmf8h9k",
+              "name": "Grafana - AWS US East (OH) - prod-us-east-0",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "hy0247hvwzry",
+              "name": "Grafana - AWS US East (VA) - prod-us-east-3",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "This incident has been resolved.",
+          "created_at": "2026-12-09T22:33:54.566Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-09T22:33:54.566Z",
+          "id": "x081ckqbl48f",
+          "incident_id": "06jxr7gq7rn6",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-09T22:33:54.566Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hbqgpzmf8h9k",
+              "name": "Grafana - AWS US East (OH) - prod-us-east-0",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "hy0247hvwzry",
+              "name": "Grafana - AWS US East (VA) - prod-us-east-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "created_at": "2026-12-09T22:02:56.905Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-09T22:02:56.905Z",
+          "id": "m8khj9m1cfyp",
+          "incident_id": "06jxr7gq7rn6",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-09T22:02:56.905Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hbqgpzmf8h9k",
+              "name": "Grafana - AWS US East (OH) - prod-us-east-0",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            },
+            {
+              "code": "hy0247hvwzry",
+              "name": "Grafana - AWS US East (VA) - prod-us-east-3",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are investigating an issue where queries using the AWS IoT SiteWise data source are failing for some Grafana Cloud customers. Affected queries return a connection error. Other data sources are not affected.\n\nThe issue began around 20:09 UTC, after a configuration change that was deployed to production.",
+          "created_at": "2026-12-09T20:47:15.348Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-09T20:47:15.348Z",
+          "id": "03v6wqxhvnly",
+          "incident_id": "06jxr7gq7rn6",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-09T20:47:15.348Z"
+        }
+      ],
+      "monitoring_at": "2026-12-09T22:02:56.905Z",
+      "name": "Grafana Cloud: AWS IoT SiteWise data source queries failing",
+      "page_id": "6r99zhljywjf",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-09T22:33:54.566Z",
+      "shortlink": "https://stspg.io/3rs00n75072h",
+      "started_at": "2026-12-09T20:47:15.117Z",
+      "status": "resolved",
+      "updated_at": "2026-12-09T22:33:54.601Z"
+    }
+  },
+  {
+    "key": "grafana/yf563tv5g5z4",
+    "vendor": "grafana",
+    "native_id": "yf563tv5g5z4",
+    "title": "Synthetic Monitoring – checks using secrets failing (AWS US East, VA)",
+    "url": "https://stspg.io/k4jf9d57r3dm",
+    "impact": "minor",
+    "status": "resolved",
+    "started_at": "2026-12-10T11:17:26.584Z",
+    "resolved_at": "2026-12-10T11:50:11.86Z",
+    "duration_minutes": 32,
+    "components": [
+      "AWS US East - prod-us-east-3: API",
+      "AWS US East - prod-us-east-3: Public Probes"
+    ],
+    "updates": [
+      {
+        "native_id": "cxp4ydfd4t5f",
+        "status": "identified",
+        "body": "Since December 9th, Synthetic Monitoring checks that use secrets (authentication credentials) may fail for stacks created on a newer cluster in the US East (VA) region. Private probes and public probes can both be affected, while checks that don't use secrets are not. \nOur engineering team has identified the cause and a fix is being deployed.",
+        "created_at": "2026-12-10T11:17:26.759Z"
+      },
+      {
+        "native_id": "l0bqmxgntxrt",
+        "status": "monitoring",
+        "body": "A fix has been implemented and we are monitoring the results.",
+        "created_at": "2026-12-10T11:49:31.313Z"
+      },
+      {
+        "native_id": "2w0zn6wdbw4k",
+        "status": "resolved",
+        "body": "The incident has been resolved",
+        "created_at": "2026-12-10T11:50:11.86Z"
+      }
+    ],
+    "first_seen_at": "2026-12-10T21:30:12.388848494Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2025-11-17T19:13:09.423Z",
+          "description": null,
+          "group": false,
+          "group_id": "1xrw1n278h8y",
+          "id": "q6rgjfs9prs5",
+          "name": "AWS US East - prod-us-east-3: API",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 19,
+          "showcase": false,
+          "start_date": "2025-11-17",
+          "status": "operational",
+          "updated_at": "2026-12-10T11:50:11.780Z"
+        },
+        {
+          "created_at": "2025-11-17T19:13:42.149Z",
+          "description": null,
+          "group": false,
+          "group_id": "1xrw1n278h8y",
+          "id": "cjgks1bz26rw",
+          "name": "AWS US East - prod-us-east-3: Public Probes",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 20,
+          "showcase": false,
+          "start_date": "2025-11-17",
+          "status": "operational",
+          "updated_at": "2026-12-10T11:50:11.806Z"
+        }
+      ],
+      "created_at": "2026-12-10T11:17:26.597Z",
+      "id": "yf563tv5g5z4",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "q6rgjfs9prs5",
+              "name": "Synthetic Monitoring - AWS US East - prod-us-east-3: API",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "cjgks1bz26rw",
+              "name": "Synthetic Monitoring - AWS US East - prod-us-east-3: Public Probes",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "The incident has been resolved",
+          "created_at": "2026-12-10T11:50:11.860Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T11:50:11.860Z",
+          "id": "2w0zn6wdbw4k",
+          "incident_id": "yf563tv5g5z4",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T11:50:11.860Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "q6rgjfs9prs5",
+              "name": "Synthetic Monitoring - AWS US East - prod-us-east-3: API",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "cjgks1bz26rw",
+              "name": "Synthetic Monitoring - AWS US East - prod-us-east-3: Public Probes",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "created_at": "2026-12-10T11:49:31.313Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T11:49:31.313Z",
+          "id": "l0bqmxgntxrt",
+          "incident_id": "yf563tv5g5z4",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T11:49:31.313Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "q6rgjfs9prs5",
+              "name": "Synthetic Monitoring - AWS US East - prod-us-east-3: API",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            },
+            {
+              "code": "cjgks1bz26rw",
+              "name": "Synthetic Monitoring - AWS US East - prod-us-east-3: Public Probes",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "Since December 9th, Synthetic Monitoring checks that use secrets (authentication credentials) may fail for stacks created on a newer cluster in the US East (VA) region. Private probes and public probes can both be affected, while checks that don't use secrets are not. \nOur engineering team has identified the cause and a fix is being deployed.",
+          "created_at": "2026-12-10T11:17:26.759Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T11:17:26.759Z",
+          "id": "cxp4ydfd4t5f",
+          "incident_id": "yf563tv5g5z4",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T11:17:26.759Z"
+        }
+      ],
+      "monitoring_at": "2026-12-10T11:49:31.313Z",
+      "name": "Synthetic Monitoring – checks using secrets failing (AWS US East, VA)",
+      "page_id": "6r99zhljywjf",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-10T11:50:11.860Z",
+      "shortlink": "https://stspg.io/k4jf9d57r3dm",
+      "started_at": "2026-12-10T11:17:26.584Z",
+      "status": "resolved",
+      "updated_at": "2026-12-10T11:50:11.885Z"
+    }
+  },
+  {
+    "key": "grafana/jvvhb5wshsn7",
+    "vendor": "grafana",
+    "native_id": "jvvhb5wshsn7",
+    "title": "Metrics read path outage affecting cortex-dedicated-14",
+    "url": "https://stspg.io/4nstywvyqhcw",
+    "impact": "major",
+    "status": "resolved",
+    "started_at": "2026-12-10T20:47:13.432Z",
+    "resolved_at": "2026-12-10T21:14:58.394Z",
+    "duration_minutes": 27,
+    "components": [
+      "GCP US Central - prod-us-central-5: Querying"
+    ],
+    "updates": [
+      {
+        "native_id": "mdvvcs1b4r65",
+        "status": "investigating",
+        "body": "We are currently investigating this issue.",
+        "created_at": "2026-12-10T20:47:13.571Z"
+      },
+      {
+        "native_id": "jlbnq86zf3jb",
+        "status": "resolved",
+        "body": "This incident has been resolved.",
+        "created_at": "2026-12-10T21:14:58.394Z"
+      }
+    ],
+    "first_seen_at": "2026-12-10T21:30:12.388848494Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2025-08-07T05:27:53.431Z",
+          "description": null,
+          "group": false,
+          "group_id": "lw2vgyyz3mxd",
+          "id": "cp7lzhn0jrgw",
+          "name": "GCP US Central - prod-us-central-5: Querying",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 46,
+          "showcase": false,
+          "start_date": "2025-08-07",
+          "status": "operational",
+          "updated_at": "2026-12-10T21:14:58.345Z"
+        }
+      ],
+      "created_at": "2026-12-10T20:47:13.443Z",
+      "id": "jvvhb5wshsn7",
+      "impact": "major",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "cp7lzhn0jrgw",
+              "name": "Metrics - GCP US Central - prod-us-central-5: Querying",
+              "new_status": "operational",
+              "old_status": "partial_outage"
+            }
+          ],
+          "body": "This incident has been resolved.",
+          "created_at": "2026-12-10T21:14:58.394Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T21:14:58.394Z",
+          "id": "jlbnq86zf3jb",
+          "incident_id": "jvvhb5wshsn7",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T21:14:58.394Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "cp7lzhn0jrgw",
+              "name": "Metrics - GCP US Central - prod-us-central-5: Querying",
+              "new_status": "partial_outage",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are currently investigating this issue.",
+          "created_at": "2026-12-10T20:47:13.571Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T20:47:13.571Z",
+          "id": "mdvvcs1b4r65",
+          "incident_id": "jvvhb5wshsn7",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T20:47:13.571Z"
+        }
+      ],
+      "monitoring_at": null,
+      "name": "Metrics read path outage affecting cortex-dedicated-14",
+      "page_id": "6r99zhljywjf",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-10T21:14:58.394Z",
+      "shortlink": "https://stspg.io/4nstywvyqhcw",
+      "started_at": "2026-12-10T20:47:13.432Z",
+      "status": "resolved",
+      "updated_at": "2026-12-10T21:14:58.416Z"
+    }
   }
 ]

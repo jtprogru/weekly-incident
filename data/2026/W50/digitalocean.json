@@ -1,0 +1,413 @@
+[
+  {
+    "key": "digitalocean/35b72d67n9qw",
+    "vendor": "digitalocean",
+    "native_id": "35b72d67n9qw",
+    "title": "AMS3 Network Connectivity",
+    "url": "https://stspg.io/yzqznjf8kv5b",
+    "impact": "minor",
+    "status": "resolved",
+    "started_at": "2026-12-10T09:21:41.535Z",
+    "resolved_at": "2026-12-10T15:57:16.283Z",
+    "duration_minutes": 395,
+    "components": [
+      "Amsterdam",
+      "AMS3",
+      "AMS3",
+      "AMS3",
+      "AMS3",
+      "AMS3",
+      "AMS3"
+    ],
+    "updates": [
+      {
+        "native_id": "t380ccy1ffmw",
+        "status": "investigating",
+        "body": "As of 07:35 UTC, our Engineering team is investigating reports of networking connectivity issues in our AMS3 regions. Users may have experienced packet loss/latency, timeouts, and related issues with Droplet-based services in these region, including Droplets, Managed Kubernetes, and Managed Database. We will share an update once we have further information.",
+        "created_at": "2026-12-10T09:21:41.665Z"
+      },
+      {
+        "native_id": "zcgzktz7hy9k",
+        "status": "identified",
+        "body": "Our Engineering team has identified contributing factors affecting the network connectivity of Droplets, Managed Kubernetes, Managed Databases, DNS, and Load Balancers in the AMS3 region. The team is actively working to implement a fix.\n\nDuring this time, customers may continue to experience service unavailability, packet loss, and connectivity issues affecting their Droplets, DNS services, and load-balanced applications.\n\nWe will share another update as soon as more information becomes available.",
+        "created_at": "2026-12-10T10:19:09.624Z"
+      },
+      {
+        "native_id": "mmvm35cf0bfb",
+        "status": "monitoring",
+        "body": "Our Engineering team has implemented mitigations for the connectivity issues affecting Droplets, DNS, and Load Balancer in the AMS3 region. Customers should now be able to access their virtual machines, experience normal DNS resolution, and reach load-balanced applications.\n\nWe are currently monitoring the situation to ensure that the service has returned to normal operation and remains stable. We appreciate your patience and will provide an update once the issue is fully confirmed as resolved.",
+        "created_at": "2026-12-10T10:45:06.269Z"
+      },
+      {
+        "native_id": "2344jscrn03x",
+        "status": "identified",
+        "body": "Our Engineering team has identified contributing factors affecting the network connectivity degradation in AMS3 and is actively working on a fix.\n\nFollowing our earlier mitigation, we have observed further impact. At this time, users with Droplets, Managed Kubernetes, App Platform, Load Balancers, VPC Networking, Managed Databases, and Block Storage Volumes in the AMS3 region may continue to experience packet loss, increased latency, and timeouts.\n\nWe have also received customer reports of failures connecting to Managed Databases over VPC, extending the known impact beyond NAT Gateways. \n\nWe will share another update as soon as more information becomes available.",
+        "created_at": "2026-12-10T12:13:18.525Z"
+      },
+      {
+        "native_id": "kl18txk5q085",
+        "status": "monitoring",
+        "body": "Our Engineering team has mitigated the network connectivity degradation in AMS3 and is monitoring the situation.\n\nAt this time, customers using Droplets, Managed Kubernetes, App Platform, Load Balancers, VPC Networking, Managed Databases, and Block Storage Volumes in AMS3 should no longer experience packet loss, increased latency, or timeouts.\n\nWe will post an update once the issue is fully resolved.",
+        "created_at": "2026-12-10T14:23:17.711Z"
+      },
+      {
+        "native_id": "m5tnhww5jl2y",
+        "status": "resolved",
+        "body": "As of approximately 14:05 UTC on December 10, 2026, network connectivity in the AMS3 region has returned to normal operation.\n\nFrom approximately 07:35 UTC to 14:05 UTC, customers with Droplets, Managed Kubernetes, App Platform, Load Balancers, VPC Networking, Managed Databases, and Block Storage Volumes in AMS3 may have experienced packet loss, increased latency, and connection timeouts, including failures connecting to Managed Databases over VPC. Our Engineering team has confirmed that services are operating normally and have been stable since mitigation.\n\nIf you continue to experience unexpected behavior, please open a support ticket so our team can investigate further.",
+        "created_at": "2026-12-10T15:57:16.283Z"
+      }
+    ],
+    "first_seen_at": "2026-12-10T21:30:12.388848494Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2023-02-18T01:32:31.336Z",
+          "description": null,
+          "group": false,
+          "group_id": "jjs48vwjlqjr",
+          "id": "65brl8m428rn",
+          "name": "Amsterdam",
+          "only_show_if_degraded": false,
+          "page_id": "w4cz49tckxhp",
+          "position": 2,
+          "showcase": false,
+          "start_date": "2023-02-18",
+          "status": "operational",
+          "updated_at": "2026-12-10T14:23:17.511Z"
+        },
+        {
+          "created_at": "2023-02-22T17:31:21.395Z",
+          "description": null,
+          "group": false,
+          "group_id": "gb3gs5vj7js2",
+          "id": "xmrt3s9p9lw7",
+          "name": "AMS3",
+          "only_show_if_degraded": false,
+          "page_id": "w4cz49tckxhp",
+          "position": 2,
+          "showcase": false,
+          "start_date": "2023-02-22",
+          "status": "operational",
+          "updated_at": "2026-12-10T14:23:17.540Z"
+        },
+        {
+          "created_at": "2023-02-22T19:29:08.637Z",
+          "description": null,
+          "group": false,
+          "group_id": "kl8qv98c9brp",
+          "id": "msbt8b9p1p0q",
+          "name": "AMS3",
+          "only_show_if_degraded": false,
+          "page_id": "w4cz49tckxhp",
+          "position": 2,
+          "showcase": false,
+          "start_date": "2023-02-22",
+          "status": "operational",
+          "updated_at": "2026-12-10T14:23:17.565Z"
+        },
+        {
+          "created_at": "2023-02-21T17:28:20.576Z",
+          "description": null,
+          "group": false,
+          "group_id": "4rgs7bbljl8d",
+          "id": "9q2dq7jc5bk9",
+          "name": "AMS3",
+          "only_show_if_degraded": false,
+          "page_id": "w4cz49tckxhp",
+          "position": 3,
+          "showcase": false,
+          "start_date": "2023-02-21",
+          "status": "operational",
+          "updated_at": "2026-12-10T14:23:17.589Z"
+        },
+        {
+          "created_at": "2023-02-22T17:35:31.941Z",
+          "description": null,
+          "group": false,
+          "group_id": "jg6pzd84p7bn",
+          "id": "k3lz9cdfxr5h",
+          "name": "AMS3",
+          "only_show_if_degraded": false,
+          "page_id": "w4cz49tckxhp",
+          "position": 3,
+          "showcase": false,
+          "start_date": "2023-02-22",
+          "status": "operational",
+          "updated_at": "2026-12-10T14:23:17.612Z"
+        },
+        {
+          "created_at": "2023-02-22T19:29:08.607Z",
+          "description": null,
+          "group": false,
+          "group_id": "sjlhrm4vf4pr",
+          "id": "4q7lkrddxdnn",
+          "name": "AMS3",
+          "only_show_if_degraded": false,
+          "page_id": "w4cz49tckxhp",
+          "position": 3,
+          "showcase": false,
+          "start_date": "2023-02-22",
+          "status": "operational",
+          "updated_at": "2026-12-10T14:23:17.637Z"
+        },
+        {
+          "created_at": "2023-02-22T19:29:08.901Z",
+          "description": null,
+          "group": false,
+          "group_id": "0m9zj5r96xhd",
+          "id": "v5b8dj1kl3rh",
+          "name": "AMS3",
+          "only_show_if_degraded": false,
+          "page_id": "w4cz49tckxhp",
+          "position": 3,
+          "showcase": false,
+          "start_date": "2023-02-22",
+          "status": "operational",
+          "updated_at": "2026-12-10T14:23:17.660Z"
+        }
+      ],
+      "created_at": "2026-12-10T09:21:41.546Z",
+      "id": "35b72d67n9qw",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "65brl8m428rn",
+              "name": "App Platform - Amsterdam",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "9q2dq7jc5bk9",
+              "name": "Droplets - AMS3",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "xmrt3s9p9lw7",
+              "name": "Kubernetes - AMS3",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "k3lz9cdfxr5h",
+              "name": "Load Balancers - AMS3",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "4q7lkrddxdnn",
+              "name": "Networking - AMS3",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "msbt8b9p1p0q",
+              "name": "Managed Databases - AMS3",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "v5b8dj1kl3rh",
+              "name": "VPC - AMS3",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "As of approximately 14:05 UTC on December 10, 2026, network connectivity in the AMS3 region has returned to normal operation.\n\nFrom approximately 07:35 UTC to 14:05 UTC, customers with Droplets, Managed Kubernetes, App Platform, Load Balancers, VPC Networking, Managed Databases, and Block Storage Volumes in AMS3 may have experienced packet loss, increased latency, and connection timeouts, including failures connecting to Managed Databases over VPC. Our Engineering team has confirmed that services are operating normally and have been stable since mitigation.\n\nIf you continue to experience unexpected behavior, please open a support ticket so our team can investigate further.",
+          "created_at": "2026-12-10T15:57:16.283Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T15:57:16.283Z",
+          "id": "m5tnhww5jl2y",
+          "incident_id": "35b72d67n9qw",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T15:57:16.283Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "65brl8m428rn",
+              "name": "App Platform - Amsterdam",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "9q2dq7jc5bk9",
+              "name": "Droplets - AMS3",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "xmrt3s9p9lw7",
+              "name": "Kubernetes - AMS3",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "k3lz9cdfxr5h",
+              "name": "Load Balancers - AMS3",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "4q7lkrddxdnn",
+              "name": "Networking - AMS3",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "msbt8b9p1p0q",
+              "name": "Managed Databases - AMS3",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "v5b8dj1kl3rh",
+              "name": "VPC - AMS3",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Our Engineering team has mitigated the network connectivity degradation in AMS3 and is monitoring the situation.\n\nAt this time, customers using Droplets, Managed Kubernetes, App Platform, Load Balancers, VPC Networking, Managed Databases, and Block Storage Volumes in AMS3 should no longer experience packet loss, increased latency, or timeouts.\n\nWe will post an update once the issue is fully resolved.",
+          "created_at": "2026-12-10T14:23:17.711Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T14:23:17.711Z",
+          "id": "kl18txk5q085",
+          "incident_id": "35b72d67n9qw",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T14:23:17.711Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "65brl8m428rn",
+              "name": "App Platform - Amsterdam",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            },
+            {
+              "code": "9q2dq7jc5bk9",
+              "name": "Droplets - AMS3",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            },
+            {
+              "code": "xmrt3s9p9lw7",
+              "name": "Kubernetes - AMS3",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            },
+            {
+              "code": "k3lz9cdfxr5h",
+              "name": "Load Balancers - AMS3",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            },
+            {
+              "code": "4q7lkrddxdnn",
+              "name": "Networking - AMS3",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            },
+            {
+              "code": "msbt8b9p1p0q",
+              "name": "Managed Databases - AMS3",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            },
+            {
+              "code": "v5b8dj1kl3rh",
+              "name": "VPC - AMS3",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "Our Engineering team has identified contributing factors affecting the network connectivity degradation in AMS3 and is actively working on a fix.\n\nFollowing our earlier mitigation, we have observed further impact. At this time, users with Droplets, Managed Kubernetes, App Platform, Load Balancers, VPC Networking, Managed Databases, and Block Storage Volumes in the AMS3 region may continue to experience packet loss, increased latency, and timeouts.\n\nWe have also received customer reports of failures connecting to Managed Databases over VPC, extending the known impact beyond NAT Gateways. \n\nWe will share another update as soon as more information becomes available.",
+          "created_at": "2026-12-10T12:13:18.525Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T12:13:18.525Z",
+          "id": "2344jscrn03x",
+          "incident_id": "35b72d67n9qw",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T12:13:18.525Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "4q7lkrddxdnn",
+              "name": "Networking - AMS3",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Our Engineering team has implemented mitigations for the connectivity issues affecting Droplets, DNS, and Load Balancer in the AMS3 region. Customers should now be able to access their virtual machines, experience normal DNS resolution, and reach load-balanced applications.\n\nWe are currently monitoring the situation to ensure that the service has returned to normal operation and remains stable. We appreciate your patience and will provide an update once the issue is fully confirmed as resolved.",
+          "created_at": "2026-12-10T10:45:06.269Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T10:45:06.269Z",
+          "id": "mmvm35cf0bfb",
+          "incident_id": "35b72d67n9qw",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T10:45:06.269Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "4q7lkrddxdnn",
+              "name": "Networking - AMS3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Our Engineering team has identified contributing factors affecting the network connectivity of Droplets, Managed Kubernetes, Managed Databases, DNS, and Load Balancers in the AMS3 region. The team is actively working to implement a fix.\n\nDuring this time, customers may continue to experience service unavailability, packet loss, and connectivity issues affecting their Droplets, DNS services, and load-balanced applications.\n\nWe will share another update as soon as more information becomes available.",
+          "created_at": "2026-12-10T10:19:09.624Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T10:19:09.624Z",
+          "id": "zcgzktz7hy9k",
+          "incident_id": "35b72d67n9qw",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T10:19:09.624Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "4q7lkrddxdnn",
+              "name": "Networking - AMS3",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "As of 07:35 UTC, our Engineering team is investigating reports of networking connectivity issues in our AMS3 regions. Users may have experienced packet loss/latency, timeouts, and related issues with Droplet-based services in these region, including Droplets, Managed Kubernetes, and Managed Database. We will share an update once we have further information.",
+          "created_at": "2026-12-10T09:21:41.665Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T09:21:41.665Z",
+          "id": "t380ccy1ffmw",
+          "incident_id": "35b72d67n9qw",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T09:21:41.665Z"
+        }
+      ],
+      "monitoring_at": "2026-12-10T10:45:06.269Z",
+      "name": "AMS3 Network Connectivity",
+      "page_id": "w4cz49tckxhp",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-10T15:57:16.283Z",
+      "shortlink": "https://stspg.io/yzqznjf8kv5b",
+      "started_at": "2026-12-10T09:21:41.535Z",
+      "status": "resolved",
+      "updated_at": "2026-12-10T15:57:16.309Z"
+    }
+  }
+]
