@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "record": {
+    "key": "github/t1q0vzcsl87y",
+    "vendor": "github",
+    "native_id": "t1q0vzcsl87y",
+    "title": "Incident with Copilot",
+    "url": "https://stspg.io/1c77lncpsvrs",
+    "impact": "minor",
+    "status": "resolved",
+    "started_at": "2026-12-10T18:01:50.831Z",
+    "resolved_at": "2026-12-10T19:00:35.538Z",
+    "duration_minutes": 58,
+    "components": [
+      "Copilot"
+    ],
+    "updates": [
+      {
+        "native_id": "cm2zvtvhjvf8",
+        "status": "investigating",
+        "body": "We are investigating reports of degraded performance for Copilot",
+        "created_at": "2026-12-10T18:01:50.944Z"
+      },
+      {
+        "native_id": "wq51cfykhy86",
+        "status": "investigating",
+        "body": "Copilot is experiencing issues with models not appearing. Customers restarting their client may help or wait 30 minutes.",
+        "created_at": "2026-12-10T18:08:02.954Z"
+      },
+      {
+        "native_id": "h2tpxww8sxqj",
+        "status": "investigating",
+        "body": "Server-side changes for GitHub Copilot are complete, and service metrics are showing signs of recovery. If you’re still seeing issues, fully restart your editor, CLI or Copilot app and try again.",
+        "created_at": "2026-12-10T18:35:42.497Z"
+      },
+      {
+        "native_id": "n08cpzwfwttt",
+        "status": "investigating",
+        "body": "This issue is resolved. If you’re still seeing issues, fully restart your editor, CLI or Copilot app and try again.",
+        "created_at": "2026-12-10T19:00:17.422Z"
+      },
+      {
+        "native_id": "9sj61jhgqjkl",
+        "status": "monitoring",
+        "body": "Copilot is operating normally.",
+        "created_at": "2026-12-10T19:00:32.185Z"
+      },
+      {
+        "native_id": "7hm041dftxft",
+        "status": "resolved",
+        "body": "On December 10, 2026, beginning at 16:50 UTC, some GitHub Copilot users could not see or select models normally available in their editors, Copilot CLI, and Copilot apps. A problem loading the settings that determine model availability caused Copilot to show incomplete model lists. Between 16:50 and 18:04 UTC, the Copilot API error rate averaged 0.62% and peaked at 1.75%. Copilot editors and apps depend on successful Copilot API calls to get their model list and failure to do so will result in retrieving an incomplete model list. \u003cbr /\u003e\u003cbr /\u003eWe redirected affected traffic and changed how Copilot retrieves these settings, restoring the settings service by 18:04 UTC. Some editors and apps continued showing saved, incomplete model lists for up to 30 minutes afterward at 18:34 UTC because the Copilot API cached incomplete model lists. Restarting the affected editor or app helped models reappear sooner. \u003cbr /\u003e\u003cbr /\u003eWe are changing how Copilot apps and editors refresh available models so missing models reappear sooner after service is restored. We are also exploring ways to keep the last successfully loaded model list available for longer, reducing disruption when settings are temporarily unavailable. We continue to investigate the underlying cause and identify changes to prevent similar disruptions.",
+        "created_at": "2026-12-10T19:00:35.538Z"
+      }
+    ],
+    "first_seen_at": "0001-01-01T00:00:00Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2022-06-21T16:04:33.017Z",
+          "description": null,
+          "group": false,
+          "group_id": null,
+          "id": "pjmpxvq2cmr2",
+          "name": "Copilot",
+          "only_show_if_degraded": false,
+          "page_id": "kctbh9vrtdwd",
+          "position": 10,
+          "showcase": true,
+          "start_date": "2022-06-21",
+          "status": "operational",
+          "updated_at": "2026-12-10T19:00:32.123Z"
+        }
+      ],
+      "created_at": "2026-12-10T18:01:50.840Z",
+      "id": "t1q0vzcsl87y",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "pjmpxvq2cmr2",
+              "name": "Copilot",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "On December 10, 2026, beginning at 16:50 UTC, some GitHub Copilot users could not see or select models normally available in their editors, Copilot CLI, and Copilot apps. A problem loading the settings that determine model availability caused Copilot to show incomplete model lists. Between 16:50 and 18:04 UTC, the Copilot API error rate averaged 0.62% and peaked at 1.75%. Copilot editors and apps depend on successful Copilot API calls to get their model list and failure to do so will result in retrieving an incomplete model list. \u003cbr /\u003e\u003cbr /\u003eWe redirected affected traffic and changed how Copilot retrieves these settings, restoring the settings service by 18:04 UTC. Some editors and apps continued showing saved, incomplete model lists for up to 30 minutes afterward at 18:34 UTC because the Copilot API cached incomplete model lists. Restarting the affected editor or app helped models reappear sooner. \u003cbr /\u003e\u003cbr /\u003eWe are changing how Copilot apps and editors refresh available models so missing models reappear sooner after service is restored. We are also exploring ways to keep the last successfully loaded model list available for longer, reducing disruption when settings are temporarily unavailable. We continue to investigate the underlying cause and identify changes to prevent similar disruptions.",
+          "created_at": "2026-12-10T19:00:35.538Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T19:00:35.538Z",
+          "id": "7hm041dftxft",
+          "incident_id": "t1q0vzcsl87y",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-11T19:07:08.730Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "pjmpxvq2cmr2",
+              "name": "Copilot",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Copilot is operating normally.",
+          "created_at": "2026-12-10T19:00:32.185Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T19:00:32.185Z",
+          "id": "9sj61jhgqjkl",
+          "incident_id": "t1q0vzcsl87y",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T19:00:32.185Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "pjmpxvq2cmr2",
+              "name": "Copilot",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "This issue is resolved. If you’re still seeing issues, fully restart your editor, CLI or Copilot app and try again.",
+          "created_at": "2026-12-10T19:00:17.422Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T19:00:17.422Z",
+          "id": "n08cpzwfwttt",
+          "incident_id": "t1q0vzcsl87y",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T19:00:17.422Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "pjmpxvq2cmr2",
+              "name": "Copilot",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Server-side changes for GitHub Copilot are complete, and service metrics are showing signs of recovery. If you’re still seeing issues, fully restart your editor, CLI or Copilot app and try again.",
+          "created_at": "2026-12-10T18:35:42.497Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T18:35:42.497Z",
+          "id": "h2tpxww8sxqj",
+          "incident_id": "t1q0vzcsl87y",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T18:35:42.497Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "pjmpxvq2cmr2",
+              "name": "Copilot",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Copilot is experiencing issues with models not appearing. Customers restarting their client may help or wait 30 minutes.",
+          "created_at": "2026-12-10T18:08:02.954Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T18:08:02.954Z",
+          "id": "wq51cfykhy86",
+          "incident_id": "t1q0vzcsl87y",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T18:08:02.954Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "pjmpxvq2cmr2",
+              "name": "Copilot",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are investigating reports of degraded performance for Copilot",
+          "created_at": "2026-12-10T18:01:50.944Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T18:01:50.944Z",
+          "id": "cm2zvtvhjvf8",
+          "incident_id": "t1q0vzcsl87y",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T18:01:50.944Z"
+        }
+      ],
+      "monitoring_at": "2026-12-10T19:00:32.185Z",
+      "name": "Incident with Copilot",
+      "page_id": "kctbh9vrtdwd",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-10T19:00:35.538Z",
+      "shortlink": "https://stspg.io/1c77lncpsvrs",
+      "started_at": "2026-12-10T18:01:50.831Z",
+      "status": "resolved",
+      "updated_at": "2026-12-11T19:07:08.735Z"
+    }
+  }
+}

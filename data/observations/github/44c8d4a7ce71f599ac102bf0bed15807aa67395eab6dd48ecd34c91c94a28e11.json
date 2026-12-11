@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "record": {
+    "key": "github/07jlls0lbzmr",
+    "vendor": "github",
+    "native_id": "07jlls0lbzmr",
+    "title": "Disruption with some GitHub services",
+    "url": "https://stspg.io/63dlnl09zxzw",
+    "impact": "critical",
+    "status": "resolved",
+    "started_at": "2026-12-10T17:16:56.528Z",
+    "resolved_at": "2026-12-10T17:32:26.784Z",
+    "duration_minutes": 15,
+    "components": [
+      "Issues",
+      "Pull Requests",
+      "Actions"
+    ],
+    "updates": [
+      {
+        "native_id": "mpk01wz4nxk1",
+        "status": "investigating",
+        "body": "We are investigating reports of impacted performance for some GitHub services.",
+        "created_at": "2026-12-10T17:16:56.592Z"
+      },
+      {
+        "native_id": "2hrnc3tq3yzz",
+        "status": "investigating",
+        "body": "Pull Requests is experiencing degraded availability. We are continuing to investigate.",
+        "created_at": "2026-12-10T17:19:09.862Z"
+      },
+      {
+        "native_id": "6ng4tjz5jvkk",
+        "status": "investigating",
+        "body": "Issues is experiencing degraded availability. We are continuing to investigate.",
+        "created_at": "2026-12-10T17:20:05.566Z"
+      },
+      {
+        "native_id": "pz1mpyjbd5gl",
+        "status": "investigating",
+        "body": "Actions is experiencing degraded performance. We are continuing to investigate.",
+        "created_at": "2026-12-10T17:23:41.577Z"
+      },
+      {
+        "native_id": "j1vy3lxlmn61",
+        "status": "investigating",
+        "body": "Issues is experiencing degraded performance. We are continuing to investigate.",
+        "created_at": "2026-12-10T17:26:34.403Z"
+      },
+      {
+        "native_id": "9sr39gdz1sf6",
+        "status": "monitoring",
+        "body": "The degradation affecting Actions, Issues and Pull Requests has been mitigated. We are monitoring to ensure stability.",
+        "created_at": "2026-12-10T17:28:16.221Z"
+      },
+      {
+        "native_id": "781pt99r3lfx",
+        "status": "monitoring",
+        "body": "A database failover resolved the issue, the issue is resolved. The RCA will contain more details.",
+        "created_at": "2026-12-10T17:31:41.627Z"
+      },
+      {
+        "native_id": "g0jdlwt23287",
+        "status": "resolved",
+        "body": "On December 10, 2026, between 17:04 and 17:17 UTC, some requests to GitHub.com and the GitHub API failed. During this time, nearly all attempts to submit pull request reviews and comments on GitHub.com failed, and about half of Git LFS API requests and OAuth token requests failed. 5.8% of pull request API requests, 4.3% of GitHub Actions API requests and 0.2% of Issues requests returned errors. Overall, 1.7% of requests to GitHub.com returned errors. Git operations were not affected.\u003cbr /\u003e\u003cbr /\u003eAn update to tools on our database servers was redeployed several times in a short period. Because of a specific difference in how our database servers in one cloud region are configured, each redeploy of a tools package briefly slowed their operating system disks. On one database cluster in this region, each slowdown caused the proxy that manages its database connections to back up. At the same time, that proxy was handling many more new connections than usual. An internal service that provides Copilot settings had lost access to its cache and slowed down, so requests to GitHub.com that call it hit our request timeout, which restarts the worker process handling the request. As those processes came back, they reconnected to our databases, and a routine deployment rolling out at the same time added more connections. The proxy backed up three times within five minutes. It recovered the first two times but not the third. We mitigated the incident by failing over that database cluster at 17:17 UTC.\u003cbr /\u003e\u003cbr /\u003eWe are fixing how tools are deployed to our database servers so that repeated deployments no longer slow their disks, and we are investigating why the Copilot settings service lost access to its cache. We are also reviewing how deployments and autoscaling add new database connections while our systems are recovering from an incident like this one.",
+        "created_at": "2026-12-10T17:32:26.784Z"
+      }
+    ],
+    "first_seen_at": "0001-01-01T00:00:00Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2017-01-31T20:01:46.638Z",
+          "description": "Requests for Issues on GitHub.com",
+          "group": false,
+          "group_id": null,
+          "id": "kr09ddfgbfsf",
+          "name": "Issues",
+          "only_show_if_degraded": false,
+          "page_id": "kctbh9vrtdwd",
+          "position": 5,
+          "showcase": true,
+          "start_date": null,
+          "status": "operational",
+          "updated_at": "2026-12-10T17:28:16.098Z"
+        },
+        {
+          "created_at": "2020-09-02T15:39:06.329Z",
+          "description": "Requests for Pull Requests on GitHub.com",
+          "group": false,
+          "group_id": null,
+          "id": "hhtssxt0f5v2",
+          "name": "Pull Requests",
+          "only_show_if_degraded": false,
+          "page_id": "kctbh9vrtdwd",
+          "position": 6,
+          "showcase": true,
+          "start_date": null,
+          "status": "operational",
+          "updated_at": "2026-12-10T17:28:16.135Z"
+        },
+        {
+          "created_at": "2019-11-13T18:02:19.432Z",
+          "description": "Workflows, Compute and Orchestration for GitHub Actions",
+          "group": false,
+          "group_id": null,
+          "id": "br0l2tvcx85d",
+          "name": "Actions",
+          "only_show_if_degraded": false,
+          "page_id": "kctbh9vrtdwd",
+          "position": 7,
+          "showcase": true,
+          "start_date": null,
+          "status": "operational",
+          "updated_at": "2026-12-10T17:28:16.168Z"
+        }
+      ],
+      "created_at": "2026-12-10T17:16:56.537Z",
+      "id": "07jlls0lbzmr",
+      "impact": "critical",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "kr09ddfgbfsf",
+              "name": "Issues",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "hhtssxt0f5v2",
+              "name": "Pull Requests",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "On December 10, 2026, between 17:04 and 17:17 UTC, some requests to GitHub.com and the GitHub API failed. During this time, nearly all attempts to submit pull request reviews and comments on GitHub.com failed, and about half of Git LFS API requests and OAuth token requests failed. 5.8% of pull request API requests, 4.3% of GitHub Actions API requests and 0.2% of Issues requests returned errors. Overall, 1.7% of requests to GitHub.com returned errors. Git operations were not affected.\u003cbr /\u003e\u003cbr /\u003eAn update to tools on our database servers was redeployed several times in a short period. Because of a specific difference in how our database servers in one cloud region are configured, each redeploy of a tools package briefly slowed their operating system disks. On one database cluster in this region, each slowdown caused the proxy that manages its database connections to back up. At the same time, that proxy was handling many more new connections than usual. An internal service that provides Copilot settings had lost access to its cache and slowed down, so requests to GitHub.com that call it hit our request timeout, which restarts the worker process handling the request. As those processes came back, they reconnected to our databases, and a routine deployment rolling out at the same time added more connections. The proxy backed up three times within five minutes. It recovered the first two times but not the third. We mitigated the incident by failing over that database cluster at 17:17 UTC.\u003cbr /\u003e\u003cbr /\u003eWe are fixing how tools are deployed to our database servers so that repeated deployments no longer slow their disks, and we are investigating why the Copilot settings service lost access to its cache. We are also reviewing how deployments and autoscaling add new database connections while our systems are recovering from an incident like this one.",
+          "created_at": "2026-12-10T17:32:26.784Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T17:32:26.784Z",
+          "id": "g0jdlwt23287",
+          "incident_id": "07jlls0lbzmr",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-11T21:08:25.341Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "kr09ddfgbfsf",
+              "name": "Issues",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "hhtssxt0f5v2",
+              "name": "Pull Requests",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "A database failover resolved the issue, the issue is resolved. The RCA will contain more details.",
+          "created_at": "2026-12-10T17:31:41.627Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T17:31:41.627Z",
+          "id": "781pt99r3lfx",
+          "incident_id": "07jlls0lbzmr",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T17:31:41.627Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "kr09ddfgbfsf",
+              "name": "Issues",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "hhtssxt0f5v2",
+              "name": "Pull Requests",
+              "new_status": "operational",
+              "old_status": "major_outage"
+            }
+          ],
+          "body": "The degradation affecting Actions, Issues and Pull Requests has been mitigated. We are monitoring to ensure stability.",
+          "created_at": "2026-12-10T17:28:16.221Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T17:28:16.221Z",
+          "id": "9sr39gdz1sf6",
+          "incident_id": "07jlls0lbzmr",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T17:28:16.221Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "kr09ddfgbfsf",
+              "name": "Issues",
+              "new_status": "degraded_performance",
+              "old_status": "major_outage"
+            },
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "hhtssxt0f5v2",
+              "name": "Pull Requests",
+              "new_status": "major_outage",
+              "old_status": "major_outage"
+            }
+          ],
+          "body": "Issues is experiencing degraded performance. We are continuing to investigate.",
+          "created_at": "2026-12-10T17:26:34.403Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T17:26:34.403Z",
+          "id": "j1vy3lxlmn61",
+          "incident_id": "07jlls0lbzmr",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T17:26:34.403Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "kr09ddfgbfsf",
+              "name": "Issues",
+              "new_status": "major_outage",
+              "old_status": "major_outage"
+            },
+            {
+              "code": "br0l2tvcx85d",
+              "name": "Actions",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            },
+            {
+              "code": "hhtssxt0f5v2",
+              "name": "Pull Requests",
+              "new_status": "major_outage",
+              "old_status": "major_outage"
+            }
+          ],
+          "body": "Actions is experiencing degraded performance. We are continuing to investigate.",
+          "created_at": "2026-12-10T17:23:41.577Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T17:23:41.577Z",
+          "id": "pz1mpyjbd5gl",
+          "incident_id": "07jlls0lbzmr",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T17:23:41.577Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "kr09ddfgbfsf",
+              "name": "Issues",
+              "new_status": "major_outage",
+              "old_status": "operational"
+            },
+            {
+              "code": "hhtssxt0f5v2",
+              "name": "Pull Requests",
+              "new_status": "major_outage",
+              "old_status": "major_outage"
+            }
+          ],
+          "body": "Issues is experiencing degraded availability. We are continuing to investigate.",
+          "created_at": "2026-12-10T17:20:05.566Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T17:20:05.566Z",
+          "id": "6ng4tjz5jvkk",
+          "incident_id": "07jlls0lbzmr",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T17:20:05.566Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hhtssxt0f5v2",
+              "name": "Pull Requests",
+              "new_status": "major_outage",
+              "old_status": "operational"
+            }
+          ],
+          "body": "Pull Requests is experiencing degraded availability. We are continuing to investigate.",
+          "created_at": "2026-12-10T17:19:09.862Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T17:19:09.862Z",
+          "id": "2hrnc3tq3yzz",
+          "incident_id": "07jlls0lbzmr",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T17:19:09.862Z"
+        },
+        {
+          "affected_components": null,
+          "body": "We are investigating reports of impacted performance for some GitHub services.",
+          "created_at": "2026-12-10T17:16:56.592Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-10T17:16:56.592Z",
+          "id": "mpk01wz4nxk1",
+          "incident_id": "07jlls0lbzmr",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-10T17:16:56.592Z"
+        }
+      ],
+      "monitoring_at": "2026-12-10T17:28:16.221Z",
+      "name": "Disruption with some GitHub services",
+      "page_id": "kctbh9vrtdwd",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-10T17:32:26.784Z",
+      "shortlink": "https://stspg.io/63dlnl09zxzw",
+      "started_at": "2026-12-10T17:16:56.528Z",
+      "status": "resolved",
+      "updated_at": "2026-12-11T21:08:25.346Z"
+    }
+  }
+}

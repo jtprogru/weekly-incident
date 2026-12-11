@@ -392,7 +392,7 @@
       {
         "native_id": "g0jdlwt23287",
         "status": "resolved",
-        "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+        "body": "On December 10, 2026, between 17:04 and 17:17 UTC, some requests to GitHub.com and the GitHub API failed. During this time, nearly all attempts to submit pull request reviews and comments on GitHub.com failed, and about half of Git LFS API requests and OAuth token requests failed. 5.8% of pull request API requests, 4.3% of GitHub Actions API requests and 0.2% of Issues requests returned errors. Overall, 1.7% of requests to GitHub.com returned errors. Git operations were not affected.\u003cbr /\u003e\u003cbr /\u003eAn update to tools on our database servers was redeployed several times in a short period. Because of a specific difference in how our database servers in one cloud region are configured, each redeploy of a tools package briefly slowed their operating system disks. On one database cluster in this region, each slowdown caused the proxy that manages its database connections to back up. At the same time, that proxy was handling many more new connections than usual. An internal service that provides Copilot settings had lost access to its cache and slowed down, so requests to GitHub.com that call it hit our request timeout, which restarts the worker process handling the request. As those processes came back, they reconnected to our databases, and a routine deployment rolling out at the same time added more connections. The proxy backed up three times within five minutes. It recovered the first two times but not the third. We mitigated the incident by failing over that database cluster at 17:17 UTC.\u003cbr /\u003e\u003cbr /\u003eWe are fixing how tools are deployed to our database servers so that repeated deployments no longer slow their disks, and we are investigating why the Copilot settings service lost access to its cache. We are also reviewing how deployments and autoscaling add new database connections while our systems are recovering from an incident like this one.",
         "created_at": "2026-12-10T17:32:26.784Z"
       }
     ],
@@ -470,7 +470,7 @@
               "old_status": "operational"
             }
           ],
-          "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+          "body": "On December 10, 2026, between 17:04 and 17:17 UTC, some requests to GitHub.com and the GitHub API failed. During this time, nearly all attempts to submit pull request reviews and comments on GitHub.com failed, and about half of Git LFS API requests and OAuth token requests failed. 5.8% of pull request API requests, 4.3% of GitHub Actions API requests and 0.2% of Issues requests returned errors. Overall, 1.7% of requests to GitHub.com returned errors. Git operations were not affected.\u003cbr /\u003e\u003cbr /\u003eAn update to tools on our database servers was redeployed several times in a short period. Because of a specific difference in how our database servers in one cloud region are configured, each redeploy of a tools package briefly slowed their operating system disks. On one database cluster in this region, each slowdown caused the proxy that manages its database connections to back up. At the same time, that proxy was handling many more new connections than usual. An internal service that provides Copilot settings had lost access to its cache and slowed down, so requests to GitHub.com that call it hit our request timeout, which restarts the worker process handling the request. As those processes came back, they reconnected to our databases, and a routine deployment rolling out at the same time added more connections. The proxy backed up three times within five minutes. It recovered the first two times but not the third. We mitigated the incident by failing over that database cluster at 17:17 UTC.\u003cbr /\u003e\u003cbr /\u003eWe are fixing how tools are deployed to our database servers so that repeated deployments no longer slow their disks, and we are investigating why the Copilot settings service lost access to its cache. We are also reviewing how deployments and autoscaling add new database connections while our systems are recovering from an incident like this one.",
           "created_at": "2026-12-10T17:32:26.784Z",
           "custom_tweet": null,
           "deliver_notifications": true,
@@ -479,7 +479,7 @@
           "incident_id": "07jlls0lbzmr",
           "status": "resolved",
           "tweet_id": null,
-          "updated_at": "2026-12-10T17:32:26.784Z"
+          "updated_at": "2026-12-11T21:08:25.341Z"
         },
         {
           "affected_components": [
@@ -677,7 +677,7 @@
       "shortlink": "https://stspg.io/63dlnl09zxzw",
       "started_at": "2026-12-10T17:16:56.528Z",
       "status": "resolved",
-      "updated_at": "2026-12-10T17:32:26.810Z"
+      "updated_at": "2026-12-11T21:08:25.346Z"
     }
   },
   {
@@ -728,7 +728,7 @@
       {
         "native_id": "7hm041dftxft",
         "status": "resolved",
-        "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+        "body": "On December 10, 2026, beginning at 16:50 UTC, some GitHub Copilot users could not see or select models normally available in their editors, Copilot CLI, and Copilot apps. A problem loading the settings that determine model availability caused Copilot to show incomplete model lists. Between 16:50 and 18:04 UTC, the Copilot API error rate averaged 0.62% and peaked at 1.75%. Copilot editors and apps depend on successful Copilot API calls to get their model list and failure to do so will result in retrieving an incomplete model list. \u003cbr /\u003e\u003cbr /\u003eWe redirected affected traffic and changed how Copilot retrieves these settings, restoring the settings service by 18:04 UTC. Some editors and apps continued showing saved, incomplete model lists for up to 30 minutes afterward at 18:34 UTC because the Copilot API cached incomplete model lists. Restarting the affected editor or app helped models reappear sooner. \u003cbr /\u003e\u003cbr /\u003eWe are changing how Copilot apps and editors refresh available models so missing models reappear sooner after service is restored. We are also exploring ways to keep the last successfully loaded model list available for longer, reducing disruption when settings are temporarily unavailable. We continue to investigate the underlying cause and identify changes to prevent similar disruptions.",
         "created_at": "2026-12-10T19:00:35.538Z"
       }
     ],
@@ -764,7 +764,7 @@
               "old_status": "operational"
             }
           ],
-          "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+          "body": "On December 10, 2026, beginning at 16:50 UTC, some GitHub Copilot users could not see or select models normally available in their editors, Copilot CLI, and Copilot apps. A problem loading the settings that determine model availability caused Copilot to show incomplete model lists. Between 16:50 and 18:04 UTC, the Copilot API error rate averaged 0.62% and peaked at 1.75%. Copilot editors and apps depend on successful Copilot API calls to get their model list and failure to do so will result in retrieving an incomplete model list. \u003cbr /\u003e\u003cbr /\u003eWe redirected affected traffic and changed how Copilot retrieves these settings, restoring the settings service by 18:04 UTC. Some editors and apps continued showing saved, incomplete model lists for up to 30 minutes afterward at 18:34 UTC because the Copilot API cached incomplete model lists. Restarting the affected editor or app helped models reappear sooner. \u003cbr /\u003e\u003cbr /\u003eWe are changing how Copilot apps and editors refresh available models so missing models reappear sooner after service is restored. We are also exploring ways to keep the last successfully loaded model list available for longer, reducing disruption when settings are temporarily unavailable. We continue to investigate the underlying cause and identify changes to prevent similar disruptions.",
           "created_at": "2026-12-10T19:00:35.538Z",
           "custom_tweet": null,
           "deliver_notifications": true,
@@ -773,7 +773,7 @@
           "incident_id": "t1q0vzcsl87y",
           "status": "resolved",
           "tweet_id": null,
-          "updated_at": "2026-12-10T19:00:35.538Z"
+          "updated_at": "2026-12-11T19:07:08.730Z"
         },
         {
           "affected_components": [
@@ -884,7 +884,7 @@
       "shortlink": "https://stspg.io/1c77lncpsvrs",
       "started_at": "2026-12-10T18:01:50.831Z",
       "status": "resolved",
-      "updated_at": "2026-12-10T19:00:35.565Z"
+      "updated_at": "2026-12-11T19:07:08.735Z"
     }
   }
 ]
