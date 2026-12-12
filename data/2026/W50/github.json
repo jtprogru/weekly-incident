@@ -54,7 +54,7 @@
       {
         "native_id": "jmhf005qh915",
         "status": "resolved",
-        "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+        "body": "On December 7, 2026, from 19:11 to 19:59 UTC, GitHub Actions and GitHub Pages experienced degraded performance on github.com. Most new Actions workflow runs could not be queued until 19:33 UTC. Between 19:11 and 19:55 UTC, 13.82% of recorded workflow runs were delayed and 0.06% failed with infrastructure errors. GitHub Pages deployment volume fell by about 96% between 19:12 and 19:33 UTC, but existing sites remained available. \u003cbr /\u003e\u003cbr /\u003eA database routing component that Actions uses to create workflow runs stalled and left database transactions open. Each new workflow run writes to more than one database partition. As a result, a brief lock on one partition caused database connections across all partitions to fill up. Automatic retries kept those connections in use after the original problem cleared. We restored service by temporarily slowing the processing of incoming workflow events, then gradually increasing the rate as the backlog cleared. We’ve since shortened database transaction timeouts and changed how Actions handles failed writes to reduce load during similar disruptions.",
         "created_at": "2026-12-07T20:09:21.968Z"
       }
     ],
@@ -111,7 +111,7 @@
               "old_status": "operational"
             }
           ],
-          "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+          "body": "On December 7, 2026, from 19:11 to 19:59 UTC, GitHub Actions and GitHub Pages experienced degraded performance on github.com. Most new Actions workflow runs could not be queued until 19:33 UTC. Between 19:11 and 19:55 UTC, 13.82% of recorded workflow runs were delayed and 0.06% failed with infrastructure errors. GitHub Pages deployment volume fell by about 96% between 19:12 and 19:33 UTC, but existing sites remained available. \u003cbr /\u003e\u003cbr /\u003eA database routing component that Actions uses to create workflow runs stalled and left database transactions open. Each new workflow run writes to more than one database partition. As a result, a brief lock on one partition caused database connections across all partitions to fill up. Automatic retries kept those connections in use after the original problem cleared. We restored service by temporarily slowing the processing of incoming workflow events, then gradually increasing the rate as the backlog cleared. We’ve since shortened database transaction timeouts and changed how Actions handles failed writes to reduce load during similar disruptions.",
           "created_at": "2026-12-07T20:09:21.968Z",
           "custom_tweet": null,
           "deliver_notifications": true,
@@ -120,7 +120,7 @@
           "incident_id": "53t083fsgv4t",
           "status": "resolved",
           "tweet_id": null,
-          "updated_at": "2026-12-07T20:09:21.968Z"
+          "updated_at": "2026-12-12T01:22:26.011Z"
         },
         {
           "affected_components": [
@@ -275,7 +275,7 @@
       "shortlink": "https://stspg.io/cnznxb68y8n8",
       "started_at": "2026-12-07T19:29:21.272Z",
       "status": "resolved",
-      "updated_at": "2026-12-07T20:09:21.995Z"
+      "updated_at": "2026-12-12T01:22:26.017Z"
     }
   },
   {

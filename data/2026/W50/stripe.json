@@ -49,7 +49,7 @@
           "showcase": false,
           "start_date": "2023-05-25",
           "status": "operational",
-          "updated_at": "2026-12-08T09:27:07.938Z"
+          "updated_at": "2026-12-12T13:32:34.204Z"
         }
       ],
       "created_at": "2026-12-08T05:24:37.786Z",
@@ -126,6 +126,137 @@
       "started_at": "2026-12-08T05:24:37.778Z",
       "status": "resolved",
       "updated_at": "2026-12-08T09:27:08.014Z"
+    }
+  },
+  {
+    "key": "stripe/3ds5p0c4l5ww",
+    "vendor": "stripe",
+    "native_id": "3ds5p0c4l5ww",
+    "title": "Elevated MobilePay errors",
+    "url": "https://stspg.io/n76mnqd65zk7",
+    "impact": "none",
+    "status": "resolved",
+    "started_at": "2026-12-12T12:23:49.909Z",
+    "resolved_at": "2026-12-12T13:32:34.247Z",
+    "duration_minutes": 68,
+    "components": [
+      "Global payments",
+      "Acquirers and payment methods"
+    ],
+    "updates": [
+      {
+        "native_id": "dtvxf949yv06",
+        "status": "investigating",
+        "body": "We're currently investigating elevated error rates and response times with payments. We'll post an update soon.",
+        "created_at": "2026-12-12T12:23:50.035Z"
+      },
+      {
+        "native_id": "mry2gq82w5g6",
+        "status": "resolved",
+        "body": "Between 11:57 and 13:19 UTC on 12th December 2026, we observed elevated error rates for MobilePay payments. This issue is now resolved.",
+        "created_at": "2026-12-12T13:32:34.247Z"
+      }
+    ],
+    "first_seen_at": "2026-12-12T21:09:36.746106227Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2023-05-25T21:26:58.953Z",
+          "description": "Checkout, Elements, Connect, Payment Links, Terminal, 3DS, and more",
+          "group": false,
+          "group_id": null,
+          "id": "qcs5gg7rz4ps",
+          "name": "Global payments",
+          "only_show_if_degraded": false,
+          "page_id": "d5zv7xbys5v3",
+          "position": 2,
+          "showcase": false,
+          "start_date": "2023-05-25",
+          "status": "operational",
+          "updated_at": "2026-12-12T13:32:34.181Z"
+        },
+        {
+          "created_at": "2023-05-25T21:28:17.189Z",
+          "description": "Banks, card networks, and local payments",
+          "group": false,
+          "group_id": null,
+          "id": "glvywj51z2g9",
+          "name": "Acquirers and payment methods",
+          "only_show_if_degraded": false,
+          "page_id": "d5zv7xbys5v3",
+          "position": 6,
+          "showcase": false,
+          "start_date": "2023-05-25",
+          "status": "operational",
+          "updated_at": "2026-12-12T13:32:34.204Z"
+        }
+      ],
+      "created_at": "2026-12-12T12:23:49.918Z",
+      "id": "3ds5p0c4l5ww",
+      "impact": "none",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "qcs5gg7rz4ps",
+              "name": "Global payments",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "glvywj51z2g9",
+              "name": "Acquirers and payment methods",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Between 11:57 and 13:19 UTC on 12th December 2026, we observed elevated error rates for MobilePay payments. This issue is now resolved.",
+          "created_at": "2026-12-12T13:32:34.247Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-12T13:32:34.247Z",
+          "id": "mry2gq82w5g6",
+          "incident_id": "3ds5p0c4l5ww",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-12T13:32:34.247Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "qcs5gg7rz4ps",
+              "name": "Global payments",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            },
+            {
+              "code": "glvywj51z2g9",
+              "name": "Acquirers and payment methods",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We're currently investigating elevated error rates and response times with payments. We'll post an update soon.",
+          "created_at": "2026-12-12T12:23:50.035Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-12T12:23:50.035Z",
+          "id": "dtvxf949yv06",
+          "incident_id": "3ds5p0c4l5ww",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-12T12:23:50.035Z"
+        }
+      ],
+      "monitoring_at": null,
+      "name": "Elevated MobilePay errors",
+      "page_id": "d5zv7xbys5v3",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-12T13:32:34.247Z",
+      "shortlink": "https://stspg.io/n76mnqd65zk7",
+      "started_at": "2026-12-12T12:23:49.909Z",
+      "status": "resolved",
+      "updated_at": "2026-12-12T13:32:34.273Z"
     }
   }
 ]
