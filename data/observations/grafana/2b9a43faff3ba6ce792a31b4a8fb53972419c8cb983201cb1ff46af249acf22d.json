@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "record": {
+    "key": "grafana/y590sp3g4kd4",
+    "vendor": "grafana",
+    "native_id": "y590sp3g4kd4",
+    "title": "Degraded ingestion performance on Azure US Central (us-central-7)",
+    "url": "https://stspg.io/v8822wqjwgn8",
+    "impact": "minor",
+    "status": "resolved",
+    "started_at": "2026-12-13T12:12:01.909Z",
+    "resolved_at": "2026-12-13T13:19:12.556Z",
+    "duration_minutes": 67,
+    "components": [
+      "Azure US Central - us-central7"
+    ],
+    "updates": [
+      {
+        "native_id": "b14kx6vmlcfw",
+        "status": "investigating",
+        "body": "Since 11:15 UTC on 13th December, we are seeing some requests to push logs to Grafana Cloud Logs cluster in Azure US central that are slow or failing. Our engineering team is working on resolving the issue.",
+        "created_at": "2026-12-13T12:12:02.044Z"
+      },
+      {
+        "native_id": "7b5dhrh8qpw8",
+        "status": "monitoring",
+        "body": "As of 11:51 UTC the incident was mitigated and no longer actively occurring, meaning that systems' performance is back to normal. We're still monitoring systems' health closely before resolving this incident.",
+        "created_at": "2026-12-13T12:33:03.28Z"
+      },
+      {
+        "native_id": "pkxl3vhbxmyg",
+        "status": "resolved",
+        "body": "There was no sign of an issue since the last status update. This incident has been resolved.",
+        "created_at": "2026-12-13T13:19:12.556Z"
+      }
+    ],
+    "first_seen_at": "0001-01-01T00:00:00Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2025-11-03T12:28:11.807Z",
+          "description": "Loki - prod-us-central-7",
+          "group": false,
+          "group_id": "r8qj089qzgy1",
+          "id": "2gj2jt684k11",
+          "name": "Azure US Central - us-central7",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 19,
+          "showcase": false,
+          "start_date": "2025-11-03",
+          "status": "operational",
+          "updated_at": "2026-12-13T12:33:03.223Z"
+        }
+      ],
+      "created_at": "2026-12-13T12:12:01.920Z",
+      "id": "y590sp3g4kd4",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "2gj2jt684k11",
+              "name": "Logs - Azure US Central - us-central7",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "There was no sign of an issue since the last status update. This incident has been resolved.",
+          "created_at": "2026-12-13T13:19:12.556Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-13T13:19:12.556Z",
+          "id": "pkxl3vhbxmyg",
+          "incident_id": "y590sp3g4kd4",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-13T13:19:12.556Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "2gj2jt684k11",
+              "name": "Logs - Azure US Central - us-central7",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "As of 11:51 UTC the incident was mitigated and no longer actively occurring, meaning that systems' performance is back to normal. We're still monitoring systems' health closely before resolving this incident.",
+          "created_at": "2026-12-13T12:33:03.280Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-13T12:33:03.280Z",
+          "id": "7b5dhrh8qpw8",
+          "incident_id": "y590sp3g4kd4",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-13T12:33:03.280Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "2gj2jt684k11",
+              "name": "Logs - Azure US Central - us-central7",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "Since 11:15 UTC on 13th December, we are seeing some requests to push logs to Grafana Cloud Logs cluster in Azure US central that are slow or failing. Our engineering team is working on resolving the issue.",
+          "created_at": "2026-12-13T12:12:02.044Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-13T12:12:02.044Z",
+          "id": "b14kx6vmlcfw",
+          "incident_id": "y590sp3g4kd4",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-13T12:12:02.044Z"
+        }
+      ],
+      "monitoring_at": "2026-12-13T12:33:03.280Z",
+      "name": "Degraded ingestion performance on Azure US Central (us-central-7)",
+      "page_id": "6r99zhljywjf",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-13T13:19:12.556Z",
+      "shortlink": "https://stspg.io/v8822wqjwgn8",
+      "started_at": "2026-12-13T12:12:01.909Z",
+      "status": "resolved",
+      "updated_at": "2026-12-13T13:19:12.580Z"
+    }
+  }
+}
