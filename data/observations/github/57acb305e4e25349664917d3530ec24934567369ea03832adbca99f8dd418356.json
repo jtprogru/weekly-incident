@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "record": {
+    "key": "github/3frb6d8ttxj6",
+    "vendor": "github",
+    "native_id": "3frb6d8ttxj6",
+    "title": "Incident with Webhooks",
+    "url": "https://stspg.io/33nzwkgs8tkx",
+    "impact": "minor",
+    "status": "resolved",
+    "started_at": "2026-12-13T19:13:26.11Z",
+    "resolved_at": "2026-12-13T21:00:32.457Z",
+    "duration_minutes": 107,
+    "components": [
+      "Webhooks"
+    ],
+    "updates": [
+      {
+        "native_id": "m5c00tl38gyb",
+        "status": "investigating",
+        "body": "We are investigating reports of degraded performance for Webhooks",
+        "created_at": "2026-12-13T19:13:26.301Z"
+      },
+      {
+        "native_id": "ygrkycvc2j09",
+        "status": "monitoring",
+        "body": "The degradation affecting Webhooks has been mitigated. We are monitoring to ensure stability.",
+        "created_at": "2026-12-13T19:30:35.093Z"
+      },
+      {
+        "native_id": "qvv2xmxly0y6",
+        "status": "monitoring",
+        "body": "We have performed a system failover which has mitigated the degradation affecting Webhooks, and are monitoring for any residual impact or regressions.",
+        "created_at": "2026-12-13T19:47:00.821Z"
+      },
+      {
+        "native_id": "0p8fzytsdbbb",
+        "status": "resolved",
+        "body": "On December 13, 2026, from 17:25 through 19:23 UTC, some requests to the webhooks REST API were slow or failed. About 0.54% of requests to the webhooks REST API failed during this period, with a peak one-minute failure rate of 1.65%. Webhook delivery itself was not affected. The requests were slowed by degraded read performance in one region of our cloud database provider. We mitigated the impact by moving reads to a healthy region. We are working to improve our regional failure detection and failover process to reduce time to mitigation.",
+        "created_at": "2026-12-13T21:00:32.457Z"
+      }
+    ],
+    "first_seen_at": "0001-01-01T00:00:00Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2019-11-13T18:00:24.256Z",
+          "description": "Real time HTTP callbacks of user-generated and system events",
+          "group": false,
+          "group_id": null,
+          "id": "4230lsnqdsld",
+          "name": "Webhooks",
+          "only_show_if_degraded": false,
+          "page_id": "kctbh9vrtdwd",
+          "position": 2,
+          "showcase": true,
+          "start_date": null,
+          "status": "operational",
+          "updated_at": "2026-12-13T19:30:35.050Z"
+        }
+      ],
+      "created_at": "2026-12-13T19:13:26.121Z",
+      "id": "3frb6d8ttxj6",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "4230lsnqdsld",
+              "name": "Webhooks",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "On December 13, 2026, from 17:25 through 19:23 UTC, some requests to the webhooks REST API were slow or failed. About 0.54% of requests to the webhooks REST API failed during this period, with a peak one-minute failure rate of 1.65%. Webhook delivery itself was not affected. The requests were slowed by degraded read performance in one region of our cloud database provider. We mitigated the impact by moving reads to a healthy region. We are working to improve our regional failure detection and failover process to reduce time to mitigation.",
+          "created_at": "2026-12-13T21:00:32.457Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-13T21:00:32.457Z",
+          "id": "0p8fzytsdbbb",
+          "incident_id": "3frb6d8ttxj6",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-14T21:37:28.100Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "4230lsnqdsld",
+              "name": "Webhooks",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We have performed a system failover which has mitigated the degradation affecting Webhooks, and are monitoring for any residual impact or regressions.",
+          "created_at": "2026-12-13T19:47:00.821Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-13T19:47:00.821Z",
+          "id": "qvv2xmxly0y6",
+          "incident_id": "3frb6d8ttxj6",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-13T19:47:30.593Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "4230lsnqdsld",
+              "name": "Webhooks",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "The degradation affecting Webhooks has been mitigated. We are monitoring to ensure stability.",
+          "created_at": "2026-12-13T19:30:35.093Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-13T19:30:35.093Z",
+          "id": "ygrkycvc2j09",
+          "incident_id": "3frb6d8ttxj6",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-13T19:30:35.093Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "4230lsnqdsld",
+              "name": "Webhooks",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are investigating reports of degraded performance for Webhooks",
+          "created_at": "2026-12-13T19:13:26.301Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-13T19:13:26.301Z",
+          "id": "m5c00tl38gyb",
+          "incident_id": "3frb6d8ttxj6",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-13T19:13:26.301Z"
+        }
+      ],
+      "monitoring_at": "2026-12-13T19:30:35.093Z",
+      "name": "Incident with Webhooks",
+      "page_id": "kctbh9vrtdwd",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-13T21:00:32.457Z",
+      "shortlink": "https://stspg.io/33nzwkgs8tkx",
+      "started_at": "2026-12-13T19:13:26.110Z",
+      "status": "resolved",
+      "updated_at": "2026-12-14T21:37:28.104Z"
+    }
+  }
+}

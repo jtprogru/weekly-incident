@@ -1,0 +1,79 @@
+[
+  {
+    "key": "circleci/dj9zlvg7bp2t",
+    "vendor": "circleci",
+    "native_id": "dj9zlvg7bp2t",
+    "title": "Error creating pipelines due to bad deployment",
+    "url": "https://stspg.io/x8vsfg507467",
+    "impact": "none",
+    "status": "resolved",
+    "started_at": "2026-12-14T14:08:24Z",
+    "resolved_at": "2026-12-14T14:08:24Z",
+    "duration_minutes": 0,
+    "components": [
+      "Pipelines \u0026 Workflows"
+    ],
+    "updates": [
+      {
+        "native_id": "j2n30xd45xz6",
+        "status": "resolved",
+        "body": "For 26 minutes (between 12:54 UTC and 13:20 UTC) about 6.5% of pipelines failed to create due to a bad deploy.\n\nThis caused pipelines trigger via Webhook to create an error pipeline instead of the expected pipeline, with the error message “Error creating a pipeline”. Pipelines triggered via a Schedule or API trigger would have resulted in no pipeline.\n\nThis was caused by a bad deploy, which has since rolled back. If you encountered this error message in your pipelines, we recommend that you trigger a new pipeline and not try rerunning them.",
+        "created_at": "2026-12-14T14:08:24.083Z"
+      }
+    ],
+    "first_seen_at": "2026-12-14T23:41:55.287001659Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2017-07-10T21:13:25.145Z",
+          "description": null,
+          "group": false,
+          "group_id": null,
+          "id": "zxxnbynf4dkm",
+          "name": "Pipelines \u0026 Workflows",
+          "only_show_if_degraded": false,
+          "page_id": "6w4r0ttlx5ft",
+          "position": 5,
+          "showcase": true,
+          "start_date": null,
+          "status": "operational",
+          "updated_at": "2026-12-04T15:22:19.789Z"
+        }
+      ],
+      "created_at": "2026-12-14T14:08:24.000Z",
+      "id": "dj9zlvg7bp2t",
+      "impact": "none",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "zxxnbynf4dkm",
+              "name": "Pipelines \u0026 Workflows",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "For 26 minutes (between 12:54 UTC and 13:20 UTC) about 6.5% of pipelines failed to create due to a bad deploy.\n\nThis caused pipelines trigger via Webhook to create an error pipeline instead of the expected pipeline, with the error message “Error creating a pipeline”. Pipelines triggered via a Schedule or API trigger would have resulted in no pipeline.\n\nThis was caused by a bad deploy, which has since rolled back. If you encountered this error message in your pipelines, we recommend that you trigger a new pipeline and not try rerunning them.",
+          "created_at": "2026-12-14T14:08:24.083Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-14T14:08:24.000Z",
+          "id": "j2n30xd45xz6",
+          "incident_id": "dj9zlvg7bp2t",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-14T19:23:33.990Z"
+        }
+      ],
+      "monitoring_at": null,
+      "name": "Error creating pipelines due to bad deployment",
+      "page_id": "6w4r0ttlx5ft",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-14T14:08:24.000Z",
+      "shortlink": "https://stspg.io/x8vsfg507467",
+      "started_at": "2026-12-14T14:08:24.000Z",
+      "status": "resolved",
+      "updated_at": "2026-12-14T19:23:34.192Z"
+    }
+  }
+]
