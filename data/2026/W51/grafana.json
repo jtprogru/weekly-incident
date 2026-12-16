@@ -135,8 +135,10 @@
     "title": "Frontend Observability degraded performance in prod-eu-west-3",
     "url": "https://stspg.io/g7r7hx8lmdyf",
     "impact": "major",
-    "status": "identified",
+    "status": "resolved",
     "started_at": "2026-12-14T12:51:11.102Z",
+    "resolved_at": "2026-12-16T07:27:25.707Z",
+    "duration_minutes": 2556,
     "components": [
       "Azure Netherlands - prod-eu-west-3",
       "Azure Netherlands - prod-eu-west-3"
@@ -237,6 +239,12 @@
         "status": "identified",
         "body": "We are continuing to work on the recurring DNS issue with our upstream cloud provider in the prod-eu-west-3 region. Some Machine Learning prediction queries in the region may still take longer than usual to complete. Frontend Observability is not affected. We will provide another update as more information becomes available.",
         "created_at": "2026-12-15T19:39:10.681Z"
+      },
+      {
+        "native_id": "1mm7tnzb76fz",
+        "status": "resolved",
+        "body": "This incident has been resolved. A DNS issue with our upstream cloud provider caused intermittent increased latency for Frontend Observability and Machine Learning prediction queries in the prod-eu-west-3 region, starting at approximately 10:55 UTC on 14 December, with a brief recurrence affecting Machine Learning on 15 December. Frontend Observability telemetry data ingestion was not affected. The provider has mitigated the issue and latency has returned to normal for both services.",
+        "created_at": "2026-12-16T07:27:25.707Z"
       }
     ],
     "first_seen_at": "2026-12-14T23:41:55.287001659Z",
@@ -254,8 +262,8 @@
           "position": 17,
           "showcase": false,
           "start_date": "2023-09-20",
-          "status": "degraded_performance",
-          "updated_at": "2026-12-14T15:14:49.788Z"
+          "status": "operational",
+          "updated_at": "2026-12-16T07:27:25.628Z"
         },
         {
           "created_at": "2023-09-20T18:42:11.445Z",
@@ -277,6 +285,32 @@
       "id": "w9h3jrs2vmy7",
       "impact": "major",
       "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "hv6bm42lcbjt",
+              "name": "AI and Machine Learning - Azure Netherlands - prod-eu-west-3",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "This incident has been resolved. A DNS issue with our upstream cloud provider caused intermittent increased latency for Frontend Observability and Machine Learning prediction queries in the prod-eu-west-3 region, starting at approximately 10:55 UTC on 14 December, with a brief recurrence affecting Machine Learning on 15 December. Frontend Observability telemetry data ingestion was not affected. The provider has mitigated the issue and latency has returned to normal for both services.",
+          "created_at": "2026-12-16T07:27:25.707Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-16T07:27:25.707Z",
+          "id": "1mm7tnzb76fz",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-16T07:27:25.707Z"
+        },
         {
           "affected_components": [
             {
@@ -674,11 +708,11 @@
       "name": "Frontend Observability degraded performance in prod-eu-west-3",
       "page_id": "6r99zhljywjf",
       "reminder_intervals": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-16T07:27:25.707Z",
       "shortlink": "https://stspg.io/g7r7hx8lmdyf",
       "started_at": "2026-12-14T12:51:11.102Z",
-      "status": "identified",
-      "updated_at": "2026-12-15T19:39:10.684Z"
+      "status": "resolved",
+      "updated_at": "2026-12-16T07:27:25.734Z"
     }
   },
   {
