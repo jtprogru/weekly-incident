@@ -135,7 +135,7 @@
     "title": "Frontend Observability degraded performance in prod-eu-west-3",
     "url": "https://stspg.io/g7r7hx8lmdyf",
     "impact": "major",
-    "status": "monitoring",
+    "status": "identified",
     "started_at": "2026-12-14T12:51:11.102Z",
     "components": [
       "Azure Netherlands - prod-eu-west-3",
@@ -201,6 +201,42 @@
         "status": "monitoring",
         "body": "Our upstream cloud provider has reported signs of recovery from the DNS issue in their West Europe region. Since 16:10 UTC, DNS resolution errors in our affected cluster have returned to normal levels. We are monitoring to confirm that latency in Frontend Observability and AI and Machine Learning prediction queries has fully returned to normal.",
         "created_at": "2026-12-14T21:45:02.972Z"
+      },
+      {
+        "native_id": "p38lty22llgf",
+        "status": "monitoring",
+        "body": "We are still monitoring to confirm that latency in Frontend Observability and AI and Machine Learning prediction queries has fully returned to normal.",
+        "created_at": "2026-12-15T03:08:25.139Z"
+      },
+      {
+        "native_id": "793dlg4hh2sg",
+        "status": "monitoring",
+        "body": "We are continuing to monitor Frontend Observability and AI and Machine Learning prediction queries in the prod-eu-west-3 region following the resolution of the DNS issue with our upstream cloud provider. We will provide another update once we have confirmed that latency has fully returned to normal.",
+        "created_at": "2026-12-15T08:33:17.318Z"
+      },
+      {
+        "native_id": "k3260dxdwfcs",
+        "status": "monitoring",
+        "body": "Frontend Observability in the prod-eu-west-3 region has fully recovered, and latency has been back to normal since 16:10 UTC on 14 December. Some Machine Learning prediction queries in the region may still experience intermittent increased latency. Our engineering teams are verifying this and we will provide another update as more information becomes available.",
+        "created_at": "2026-12-15T09:52:27.871Z"
+      },
+      {
+        "native_id": "6yr6zv4b4x51",
+        "status": "identified",
+        "body": "We have observed a recurrence of the DNS issue with our upstream cloud provider in the prod-eu-west-3 region. Since approximately 10:50 UTC, some Machine Learning prediction queries in the region may take longer than usual to complete. Our engineering teams are working on this with the provider. We will provide another update as more information becomes available.",
+        "created_at": "2026-12-15T11:27:05.663Z"
+      },
+      {
+        "native_id": "0n0g7tz1v9xg",
+        "status": "identified",
+        "body": "We are continuing to work on the recurring DNS issue with our upstream cloud provider in the prod-eu-west-3 region. Some Machine Learning prediction queries in the region may still take longer than usual to complete. Frontend Observability is not affected. We will provide another update as more information becomes available.",
+        "created_at": "2026-12-15T17:19:07.947Z"
+      },
+      {
+        "native_id": "5wktdfg7mhss",
+        "status": "identified",
+        "body": "We are continuing to work on the recurring DNS issue with our upstream cloud provider in the prod-eu-west-3 region. Some Machine Learning prediction queries in the region may still take longer than usual to complete. Frontend Observability is not affected. We will provide another update as more information becomes available.",
+        "created_at": "2026-12-15T19:39:10.681Z"
       }
     ],
     "first_seen_at": "2026-12-14T23:41:55.287001659Z",
@@ -233,14 +269,170 @@
           "position": 18,
           "showcase": false,
           "start_date": "2023-09-20",
-          "status": "degraded_performance",
-          "updated_at": "2026-12-14T12:51:11.160Z"
+          "status": "operational",
+          "updated_at": "2026-12-15T09:52:27.782Z"
         }
       ],
       "created_at": "2026-12-14T12:51:11.112Z",
       "id": "w9h3jrs2vmy7",
       "impact": "major",
       "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "hv6bm42lcbjt",
+              "name": "AI and Machine Learning - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are continuing to work on the recurring DNS issue with our upstream cloud provider in the prod-eu-west-3 region. Some Machine Learning prediction queries in the region may still take longer than usual to complete. Frontend Observability is not affected. We will provide another update as more information becomes available.",
+          "created_at": "2026-12-15T19:39:10.681Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-15T19:39:10.681Z",
+          "id": "5wktdfg7mhss",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-15T19:39:10.681Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hv6bm42lcbjt",
+              "name": "AI and Machine Learning - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are continuing to work on the recurring DNS issue with our upstream cloud provider in the prod-eu-west-3 region. Some Machine Learning prediction queries in the region may still take longer than usual to complete. Frontend Observability is not affected. We will provide another update as more information becomes available.",
+          "created_at": "2026-12-15T17:19:07.947Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-15T17:19:07.947Z",
+          "id": "0n0g7tz1v9xg",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-15T17:19:07.947Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hv6bm42lcbjt",
+              "name": "AI and Machine Learning - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We have observed a recurrence of the DNS issue with our upstream cloud provider in the prod-eu-west-3 region. Since approximately 10:50 UTC, some Machine Learning prediction queries in the region may take longer than usual to complete. Our engineering teams are working on this with the provider. We will provide another update as more information becomes available.",
+          "created_at": "2026-12-15T11:27:05.663Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-15T11:27:05.663Z",
+          "id": "6yr6zv4b4x51",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-15T11:27:05.663Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hv6bm42lcbjt",
+              "name": "AI and Machine Learning - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Frontend Observability in the prod-eu-west-3 region has fully recovered, and latency has been back to normal since 16:10 UTC on 14 December. Some Machine Learning prediction queries in the region may still experience intermittent increased latency. Our engineering teams are verifying this and we will provide another update as more information becomes available.",
+          "created_at": "2026-12-15T09:52:27.871Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-15T09:52:27.871Z",
+          "id": "k3260dxdwfcs",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-15T09:52:27.871Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hv6bm42lcbjt",
+              "name": "AI and Machine Learning - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "We are continuing to monitor Frontend Observability and AI and Machine Learning prediction queries in the prod-eu-west-3 region following the resolution of the DNS issue with our upstream cloud provider. We will provide another update once we have confirmed that latency has fully returned to normal.",
+          "created_at": "2026-12-15T08:33:17.318Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-15T08:33:17.318Z",
+          "id": "793dlg4hh2sg",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-15T08:33:17.318Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hv6bm42lcbjt",
+              "name": "AI and Machine Learning - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "We are still monitoring to confirm that latency in Frontend Observability and AI and Machine Learning prediction queries has fully returned to normal.",
+          "created_at": "2026-12-15T03:08:25.139Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-15T03:08:25.139Z",
+          "id": "p38lty22llgf",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-15T03:08:25.139Z"
+        },
         {
           "affected_components": [
             {
@@ -485,8 +677,8 @@
       "resolved_at": null,
       "shortlink": "https://stspg.io/g7r7hx8lmdyf",
       "started_at": "2026-12-14T12:51:11.102Z",
-      "status": "monitoring",
-      "updated_at": "2026-12-14T21:45:02.975Z"
+      "status": "identified",
+      "updated_at": "2026-12-15T19:39:10.684Z"
     }
   },
   {
@@ -496,8 +688,10 @@
     "title": "Cost Managment and Billing Dashboards Loading Indefinitely",
     "url": "https://stspg.io/pf4rqfvt1hq5",
     "impact": "major",
-    "status": "monitoring",
+    "status": "resolved",
     "started_at": "2026-12-14T16:03:41.484Z",
+    "resolved_at": "2026-12-15T04:39:25.247Z",
+    "duration_minutes": 755,
     "components": [
       "Cost Management and Billing"
     ],
@@ -543,6 +737,18 @@
         "status": "monitoring",
         "body": "We are continuing to monitor the release.",
         "created_at": "2026-12-14T21:44:48.74Z"
+      },
+      {
+        "native_id": "lk4hztt7q3hf",
+        "status": "monitoring",
+        "body": "We are continuing to monitor the release.",
+        "created_at": "2026-12-15T03:08:02.303Z"
+      },
+      {
+        "native_id": "fxzr23mnkr0t",
+        "status": "resolved",
+        "body": "This incident has been resolved.",
+        "created_at": "2026-12-15T04:39:25.247Z"
       }
     ],
     "first_seen_at": "2026-12-14T23:41:55.287001659Z",
@@ -560,14 +766,54 @@
           "position": 15,
           "showcase": false,
           "start_date": "2021-05-11",
-          "status": "degraded_performance",
-          "updated_at": "2026-12-14T16:03:41.540Z"
+          "status": "operational",
+          "updated_at": "2026-12-15T04:39:25.184Z"
         }
       ],
       "created_at": "2026-12-14T16:03:41.492Z",
       "id": "ph01pgnhrfr6",
       "impact": "major",
       "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "0s4n2mv9hwv9",
+              "name": "Cost Management and Billing",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "This incident has been resolved.",
+          "created_at": "2026-12-15T04:39:25.247Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-15T04:39:25.247Z",
+          "id": "fxzr23mnkr0t",
+          "incident_id": "ph01pgnhrfr6",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-15T04:39:25.247Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "0s4n2mv9hwv9",
+              "name": "Cost Management and Billing",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "We are continuing to monitor the release.",
+          "created_at": "2026-12-15T03:08:02.303Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-15T03:08:02.303Z",
+          "id": "lk4hztt7q3hf",
+          "incident_id": "ph01pgnhrfr6",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-15T03:08:02.303Z"
+        },
         {
           "affected_components": [
             {
@@ -713,11 +959,140 @@
       "name": "Cost Managment and Billing Dashboards Loading Indefinitely",
       "page_id": "6r99zhljywjf",
       "reminder_intervals": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-15T04:39:25.247Z",
       "shortlink": "https://stspg.io/pf4rqfvt1hq5",
       "started_at": "2026-12-14T16:03:41.484Z",
-      "status": "monitoring",
-      "updated_at": "2026-12-14T21:44:48.743Z"
+      "status": "resolved",
+      "updated_at": "2026-12-15T04:39:25.271Z"
+    }
+  },
+  {
+    "key": "grafana/jr33rrrlc2kr",
+    "vendor": "grafana",
+    "native_id": "jr33rrrlc2kr",
+    "title": "Issues Accessing Grafana prod-eu-west-0",
+    "url": "https://stspg.io/33qjlxx66t6x",
+    "impact": "critical",
+    "status": "resolved",
+    "started_at": "2026-12-15T17:16:26.489Z",
+    "resolved_at": "2026-12-15T18:08:02.421Z",
+    "duration_minutes": 51,
+    "components": [
+      "GCP Belgium - prod-eu-west-0"
+    ],
+    "updates": [
+      {
+        "native_id": "5wlbrjt21ldy",
+        "status": "investigating",
+        "body": "We are currently investigating an issue causing access issues for Grafana users in the impacted region.\n\nNext update by 18:30 UTC",
+        "created_at": "2026-12-15T17:16:26.632Z"
+      },
+      {
+        "native_id": "tz7x7gqw4ycl",
+        "status": "monitoring",
+        "body": "The underlying issue has been resolved, and we are beginning to see recovery. We will continue to monitor.\n\nNext update by 18:30 UTC",
+        "created_at": "2026-12-15T17:17:49.623Z"
+      },
+      {
+        "native_id": "qkw9ybtpd6yj",
+        "status": "resolved",
+        "body": "This incident has been resolved. A deployment change caused the Auth API to go down in prod-eu-west-0. A fix was implemented shortly after.",
+        "created_at": "2026-12-15T18:08:02.421Z"
+      }
+    ],
+    "first_seen_at": "2026-12-16T01:40:13.510015165Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2023-03-01T23:31:21.570Z",
+          "description": null,
+          "group": false,
+          "group_id": "y8nfqvv7w562",
+          "id": "c66zgq8xld33",
+          "name": "GCP Belgium - prod-eu-west-0",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 35,
+          "showcase": false,
+          "start_date": "2023-03-01",
+          "status": "operational",
+          "updated_at": "2026-12-15T18:08:02.365Z"
+        }
+      ],
+      "created_at": "2026-12-15T17:16:26.502Z",
+      "id": "jr33rrrlc2kr",
+      "impact": "critical",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "c66zgq8xld33",
+              "name": "Grafana - GCP Belgium - prod-eu-west-0",
+              "new_status": "operational",
+              "old_status": "under_maintenance"
+            }
+          ],
+          "body": "This incident has been resolved. A deployment change caused the Auth API to go down in prod-eu-west-0. A fix was implemented shortly after.",
+          "created_at": "2026-12-15T18:08:02.421Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-15T18:08:02.421Z",
+          "id": "qkw9ybtpd6yj",
+          "incident_id": "jr33rrrlc2kr",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-15T18:08:02.421Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "c66zgq8xld33",
+              "name": "Grafana - GCP Belgium - prod-eu-west-0",
+              "new_status": "major_outage",
+              "old_status": "major_outage"
+            }
+          ],
+          "body": "The underlying issue has been resolved, and we are beginning to see recovery. We will continue to monitor.\n\nNext update by 18:30 UTC",
+          "created_at": "2026-12-15T17:17:49.623Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-15T17:17:49.623Z",
+          "id": "tz7x7gqw4ycl",
+          "incident_id": "jr33rrrlc2kr",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-15T17:17:49.623Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "c66zgq8xld33",
+              "name": "Grafana - GCP Belgium - prod-eu-west-0",
+              "new_status": "major_outage",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are currently investigating an issue causing access issues for Grafana users in the impacted region.\n\nNext update by 18:30 UTC",
+          "created_at": "2026-12-15T17:16:26.632Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-15T17:16:26.632Z",
+          "id": "5wlbrjt21ldy",
+          "incident_id": "jr33rrrlc2kr",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-15T17:16:26.632Z"
+        }
+      ],
+      "monitoring_at": "2026-12-15T17:17:49.623Z",
+      "name": "Issues Accessing Grafana prod-eu-west-0",
+      "page_id": "6r99zhljywjf",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-15T18:08:02.421Z",
+      "shortlink": "https://stspg.io/33qjlxx66t6x",
+      "started_at": "2026-12-15T17:16:26.489Z",
+      "status": "resolved",
+      "updated_at": "2026-12-15T18:08:02.445Z"
     }
   }
 ]

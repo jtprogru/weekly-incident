@@ -1,0 +1,556 @@
+{
+  "schema_version": 1,
+  "record": {
+    "key": "grafana/w9h3jrs2vmy7",
+    "vendor": "grafana",
+    "native_id": "w9h3jrs2vmy7",
+    "title": "Frontend Observability degraded performance in prod-eu-west-3",
+    "url": "https://stspg.io/g7r7hx8lmdyf",
+    "impact": "major",
+    "status": "identified",
+    "started_at": "2026-12-14T12:51:11.102Z",
+    "components": [
+      "Azure Netherlands - prod-eu-west-3",
+      "Azure Netherlands - prod-eu-west-3"
+    ],
+    "updates": [
+      {
+        "native_id": "rxhyh9cy3ygz",
+        "status": "investigating",
+        "body": "We are investigating intermittent increased latency affecting Frontend Observability in the prod-eu-west-3 region, starting at approximately 10:55 UTC. Users may experience slower responses when using Frontend Observability. Our engineering team is actively working to identify the cause. We will provide an update as more information becomes available.",
+        "created_at": "2026-12-14T12:51:11.229Z"
+      },
+      {
+        "native_id": "q3fr02mwchh4",
+        "status": "investigating",
+        "body": "We are continuing to investigate intermittent increased latency affecting Frontend Observability in the prod-eu-west-3 region. Some requests may take several seconds longer than usual to complete. Our engineering and infrastructure teams are actively working on this issue. We will provide another update as more information becomes available.",
+        "created_at": "2026-12-14T13:33:55.12Z"
+      },
+      {
+        "native_id": "b7mbjlpq0vb6",
+        "status": "investigating",
+        "body": "We are continuing to investigate intermittent increased latency affecting Frontend Observability in the prod-eu-west-3 region. Our engineering and infrastructure teams are actively working to identify the cause. We will provide another update as more information becomes available.",
+        "created_at": "2026-12-14T14:07:18.214Z"
+      },
+      {
+        "native_id": "lkc63cfrrvx7",
+        "status": "identified",
+        "body": "We have identified that the increased latency affecting Frontend Observability in the prod-eu-west-3 region is caused by a DNS issue with our upstream cloud provider. We have engaged the provider and are actively monitoring the situation. Some requests in the Frontend Observability app may be slower than usual. Telemetry data ingestion is not affected. We will provide another update as more information becomes available.",
+        "created_at": "2026-12-14T14:36:21.536Z"
+      },
+      {
+        "native_id": "chj9hvpljf2q",
+        "status": "identified",
+        "body": "We have identified that a DNS issue with our upstream cloud provider is causing increased latency in the prod-eu-west-3 region. Frontend Observability users may experience slower responses in the app, and Machine Learning prediction queries may take longer than usual to complete. Telemetry data ingestion for Frontend Observability is not affected. We have engaged the provider and are actively monitoring the situation. We will provide another update as more information becomes available.",
+        "created_at": "2026-12-14T15:14:49.943Z"
+      },
+      {
+        "native_id": "gjqzzjl541gz",
+        "status": "identified",
+        "body": "Our upstream cloud provider has confirmed an ongoing DNS issue in the prod-eu-west-3 region and is working on a mitigation. Frontend Observability users may continue to experience slower responses in the app, and Machine Learning prediction queries may take longer than usual to complete. Telemetry data ingestion for Frontend Observability is not affected. We are in contact with the provider and will provide another update as more information becomes available.",
+        "created_at": "2026-12-14T16:23:12.194Z"
+      },
+      {
+        "native_id": "8w84ztsv560x",
+        "status": "identified",
+        "body": "Our upstream cloud provider has confirmed an ongoing DNS issue in the prod-eu-west-3 region and is working on a mitigation. Frontend Observability users may continue to experience slower responses in the app, and Machine Learning prediction queries may take longer than usual to complete. Telemetry data ingestion for Frontend Observability is not affected. We are in contact with the provider and will provide another update as more information becomes available.",
+        "created_at": "2026-12-14T17:26:12.779Z"
+      },
+      {
+        "native_id": "3v82gys4fn0z",
+        "status": "monitoring",
+        "body": "Our upstream cloud provider has reported signs of recovery from the DNS issue in their West Europe region. Since 16:10 UTC, DNS resolution errors in our affected cluster have returned to normal levels. We are monitoring to confirm that latency in Frontend Observability and AI and Machine Learning prediction queries has fully returned to normal.",
+        "created_at": "2026-12-14T19:16:27.236Z"
+      },
+      {
+        "native_id": "qbzzmr4400sf",
+        "status": "monitoring",
+        "body": "Our upstream cloud provider has reported signs of recovery from the DNS issue in their West Europe region. Since 16:10 UTC, DNS resolution errors in our affected cluster have returned to normal levels. We are monitoring to confirm that latency in Frontend Observability and AI and Machine Learning prediction queries has fully returned to normal.",
+        "created_at": "2026-12-14T20:50:41.845Z"
+      },
+      {
+        "native_id": "9glvszvng5jg",
+        "status": "monitoring",
+        "body": "Our upstream cloud provider has reported signs of recovery from the DNS issue in their West Europe region. Since 16:10 UTC, DNS resolution errors in our affected cluster have returned to normal levels. We are monitoring to confirm that latency in Frontend Observability and AI and Machine Learning prediction queries has fully returned to normal.",
+        "created_at": "2026-12-14T21:45:02.972Z"
+      },
+      {
+        "native_id": "p38lty22llgf",
+        "status": "monitoring",
+        "body": "We are still monitoring to confirm that latency in Frontend Observability and AI and Machine Learning prediction queries has fully returned to normal.",
+        "created_at": "2026-12-15T03:08:25.139Z"
+      },
+      {
+        "native_id": "793dlg4hh2sg",
+        "status": "monitoring",
+        "body": "We are continuing to monitor Frontend Observability and AI and Machine Learning prediction queries in the prod-eu-west-3 region following the resolution of the DNS issue with our upstream cloud provider. We will provide another update once we have confirmed that latency has fully returned to normal.",
+        "created_at": "2026-12-15T08:33:17.318Z"
+      },
+      {
+        "native_id": "k3260dxdwfcs",
+        "status": "monitoring",
+        "body": "Frontend Observability in the prod-eu-west-3 region has fully recovered, and latency has been back to normal since 16:10 UTC on 14 December. Some Machine Learning prediction queries in the region may still experience intermittent increased latency. Our engineering teams are verifying this and we will provide another update as more information becomes available.",
+        "created_at": "2026-12-15T09:52:27.871Z"
+      },
+      {
+        "native_id": "6yr6zv4b4x51",
+        "status": "identified",
+        "body": "We have observed a recurrence of the DNS issue with our upstream cloud provider in the prod-eu-west-3 region. Since approximately 10:50 UTC, some Machine Learning prediction queries in the region may take longer than usual to complete. Our engineering teams are working on this with the provider. We will provide another update as more information becomes available.",
+        "created_at": "2026-12-15T11:27:05.663Z"
+      },
+      {
+        "native_id": "0n0g7tz1v9xg",
+        "status": "identified",
+        "body": "We are continuing to work on the recurring DNS issue with our upstream cloud provider in the prod-eu-west-3 region. Some Machine Learning prediction queries in the region may still take longer than usual to complete. Frontend Observability is not affected. We will provide another update as more information becomes available.",
+        "created_at": "2026-12-15T17:19:07.947Z"
+      },
+      {
+        "native_id": "5wktdfg7mhss",
+        "status": "identified",
+        "body": "We are continuing to work on the recurring DNS issue with our upstream cloud provider in the prod-eu-west-3 region. Some Machine Learning prediction queries in the region may still take longer than usual to complete. Frontend Observability is not affected. We will provide another update as more information becomes available.",
+        "created_at": "2026-12-15T19:39:10.681Z"
+      }
+    ],
+    "first_seen_at": "0001-01-01T00:00:00Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2023-09-20T16:02:25.535Z",
+          "description": null,
+          "group": false,
+          "group_id": "pz0dnrfzd4b3",
+          "id": "hv6bm42lcbjt",
+          "name": "Azure Netherlands - prod-eu-west-3",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 17,
+          "showcase": false,
+          "start_date": "2023-09-20",
+          "status": "degraded_performance",
+          "updated_at": "2026-12-14T15:14:49.788Z"
+        },
+        {
+          "created_at": "2023-09-20T18:42:11.445Z",
+          "description": null,
+          "group": false,
+          "group_id": "mq3m31k94l26",
+          "id": "00r5jb2jl7pt",
+          "name": "Azure Netherlands - prod-eu-west-3",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 18,
+          "showcase": false,
+          "start_date": "2023-09-20",
+          "status": "operational",
+          "updated_at": "2026-12-15T09:52:27.782Z"
+        }
+      ],
+      "created_at": "2026-12-14T12:51:11.112Z",
+      "id": "w9h3jrs2vmy7",
+      "impact": "major",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "hv6bm42lcbjt",
+              "name": "AI and Machine Learning - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are continuing to work on the recurring DNS issue with our upstream cloud provider in the prod-eu-west-3 region. Some Machine Learning prediction queries in the region may still take longer than usual to complete. Frontend Observability is not affected. We will provide another update as more information becomes available.",
+          "created_at": "2026-12-15T19:39:10.681Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-15T19:39:10.681Z",
+          "id": "5wktdfg7mhss",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-15T19:39:10.681Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hv6bm42lcbjt",
+              "name": "AI and Machine Learning - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are continuing to work on the recurring DNS issue with our upstream cloud provider in the prod-eu-west-3 region. Some Machine Learning prediction queries in the region may still take longer than usual to complete. Frontend Observability is not affected. We will provide another update as more information becomes available.",
+          "created_at": "2026-12-15T17:19:07.947Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-15T17:19:07.947Z",
+          "id": "0n0g7tz1v9xg",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-15T17:19:07.947Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hv6bm42lcbjt",
+              "name": "AI and Machine Learning - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We have observed a recurrence of the DNS issue with our upstream cloud provider in the prod-eu-west-3 region. Since approximately 10:50 UTC, some Machine Learning prediction queries in the region may take longer than usual to complete. Our engineering teams are working on this with the provider. We will provide another update as more information becomes available.",
+          "created_at": "2026-12-15T11:27:05.663Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-15T11:27:05.663Z",
+          "id": "6yr6zv4b4x51",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-15T11:27:05.663Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hv6bm42lcbjt",
+              "name": "AI and Machine Learning - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Frontend Observability in the prod-eu-west-3 region has fully recovered, and latency has been back to normal since 16:10 UTC on 14 December. Some Machine Learning prediction queries in the region may still experience intermittent increased latency. Our engineering teams are verifying this and we will provide another update as more information becomes available.",
+          "created_at": "2026-12-15T09:52:27.871Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-15T09:52:27.871Z",
+          "id": "k3260dxdwfcs",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-15T09:52:27.871Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hv6bm42lcbjt",
+              "name": "AI and Machine Learning - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "We are continuing to monitor Frontend Observability and AI and Machine Learning prediction queries in the prod-eu-west-3 region following the resolution of the DNS issue with our upstream cloud provider. We will provide another update once we have confirmed that latency has fully returned to normal.",
+          "created_at": "2026-12-15T08:33:17.318Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-15T08:33:17.318Z",
+          "id": "793dlg4hh2sg",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-15T08:33:17.318Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hv6bm42lcbjt",
+              "name": "AI and Machine Learning - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "We are still monitoring to confirm that latency in Frontend Observability and AI and Machine Learning prediction queries has fully returned to normal.",
+          "created_at": "2026-12-15T03:08:25.139Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-15T03:08:25.139Z",
+          "id": "p38lty22llgf",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-15T03:08:25.139Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hv6bm42lcbjt",
+              "name": "AI and Machine Learning - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Our upstream cloud provider has reported signs of recovery from the DNS issue in their West Europe region. Since 16:10 UTC, DNS resolution errors in our affected cluster have returned to normal levels. We are monitoring to confirm that latency in Frontend Observability and AI and Machine Learning prediction queries has fully returned to normal.",
+          "created_at": "2026-12-14T21:45:02.972Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-14T21:45:02.972Z",
+          "id": "9glvszvng5jg",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-14T21:45:02.972Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hv6bm42lcbjt",
+              "name": "AI and Machine Learning - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Our upstream cloud provider has reported signs of recovery from the DNS issue in their West Europe region. Since 16:10 UTC, DNS resolution errors in our affected cluster have returned to normal levels. We are monitoring to confirm that latency in Frontend Observability and AI and Machine Learning prediction queries has fully returned to normal.",
+          "created_at": "2026-12-14T20:50:41.845Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-14T20:50:41.845Z",
+          "id": "qbzzmr4400sf",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-14T20:50:41.845Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hv6bm42lcbjt",
+              "name": "AI and Machine Learning - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Our upstream cloud provider has reported signs of recovery from the DNS issue in their West Europe region. Since 16:10 UTC, DNS resolution errors in our affected cluster have returned to normal levels. We are monitoring to confirm that latency in Frontend Observability and AI and Machine Learning prediction queries has fully returned to normal.",
+          "created_at": "2026-12-14T19:16:27.236Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-14T19:16:27.236Z",
+          "id": "3v82gys4fn0z",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-14T19:16:27.236Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hv6bm42lcbjt",
+              "name": "AI and Machine Learning - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Our upstream cloud provider has confirmed an ongoing DNS issue in the prod-eu-west-3 region and is working on a mitigation. Frontend Observability users may continue to experience slower responses in the app, and Machine Learning prediction queries may take longer than usual to complete. Telemetry data ingestion for Frontend Observability is not affected. We are in contact with the provider and will provide another update as more information becomes available.",
+          "created_at": "2026-12-14T17:26:12.779Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-14T17:26:12.779Z",
+          "id": "8w84ztsv560x",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-14T17:26:12.779Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hv6bm42lcbjt",
+              "name": "AI and Machine Learning - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Our upstream cloud provider has confirmed an ongoing DNS issue in the prod-eu-west-3 region and is working on a mitigation. Frontend Observability users may continue to experience slower responses in the app, and Machine Learning prediction queries may take longer than usual to complete. Telemetry data ingestion for Frontend Observability is not affected. We are in contact with the provider and will provide another update as more information becomes available.",
+          "created_at": "2026-12-14T16:23:12.194Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-14T16:23:12.194Z",
+          "id": "gjqzzjl541gz",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-14T16:23:12.194Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hv6bm42lcbjt",
+              "name": "AI and Machine Learning - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            },
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "We have identified that a DNS issue with our upstream cloud provider is causing increased latency in the prod-eu-west-3 region. Frontend Observability users may experience slower responses in the app, and Machine Learning prediction queries may take longer than usual to complete. Telemetry data ingestion for Frontend Observability is not affected. We have engaged the provider and are actively monitoring the situation. We will provide another update as more information becomes available.",
+          "created_at": "2026-12-14T15:14:49.943Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-14T15:14:49.943Z",
+          "id": "chj9hvpljf2q",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-14T15:14:49.943Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "We have identified that the increased latency affecting Frontend Observability in the prod-eu-west-3 region is caused by a DNS issue with our upstream cloud provider. We have engaged the provider and are actively monitoring the situation. Some requests in the Frontend Observability app may be slower than usual. Telemetry data ingestion is not affected. We will provide another update as more information becomes available.",
+          "created_at": "2026-12-14T14:36:21.536Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-14T14:36:21.536Z",
+          "id": "lkc63cfrrvx7",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-14T14:36:21.536Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "We are continuing to investigate intermittent increased latency affecting Frontend Observability in the prod-eu-west-3 region. Our engineering and infrastructure teams are actively working to identify the cause. We will provide another update as more information becomes available.",
+          "created_at": "2026-12-14T14:07:18.214Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-14T14:07:18.214Z",
+          "id": "b7mbjlpq0vb6",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-14T14:07:18.214Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "We are continuing to investigate intermittent increased latency affecting Frontend Observability in the prod-eu-west-3 region. Some requests may take several seconds longer than usual to complete. Our engineering and infrastructure teams are actively working on this issue. We will provide another update as more information becomes available.",
+          "created_at": "2026-12-14T13:33:55.120Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-14T13:33:55.120Z",
+          "id": "q3fr02mwchh4",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-14T13:33:55.120Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "00r5jb2jl7pt",
+              "name": "Frontend Observability - Azure Netherlands - prod-eu-west-3",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are investigating intermittent increased latency affecting Frontend Observability in the prod-eu-west-3 region, starting at approximately 10:55 UTC. Users may experience slower responses when using Frontend Observability. Our engineering team is actively working to identify the cause. We will provide an update as more information becomes available.",
+          "created_at": "2026-12-14T12:51:11.229Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-14T12:51:11.229Z",
+          "id": "rxhyh9cy3ygz",
+          "incident_id": "w9h3jrs2vmy7",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-14T12:51:11.229Z"
+        }
+      ],
+      "monitoring_at": "2026-12-14T19:16:27.236Z",
+      "name": "Frontend Observability degraded performance in prod-eu-west-3",
+      "page_id": "6r99zhljywjf",
+      "reminder_intervals": null,
+      "resolved_at": null,
+      "shortlink": "https://stspg.io/g7r7hx8lmdyf",
+      "started_at": "2026-12-14T12:51:11.102Z",
+      "status": "identified",
+      "updated_at": "2026-12-15T19:39:10.684Z"
+    }
+  }
+}
