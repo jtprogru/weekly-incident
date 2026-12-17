@@ -398,7 +398,7 @@
           "showcase": false,
           "start_date": "2022-07-05",
           "status": "operational",
-          "updated_at": "2026-12-16T09:29:30.092Z"
+          "updated_at": "2026-12-16T19:45:38.782Z"
         }
       ],
       "created_at": "2026-12-16T08:09:20.991Z",
@@ -463,8 +463,10 @@
     "title": "Magic Transit packet loss in São Paulo",
     "url": "https://www.cloudflarestatus.com/incidents/228mnyxy3xlo",
     "impact": "minor",
-    "status": "identified",
+    "status": "resolved",
     "started_at": "2026-12-16T16:20:39.338Z",
+    "resolved_at": "2026-12-16T18:12:19.119Z",
+    "duration_minutes": 111,
     "components": [],
     "updates": [
       {
@@ -472,6 +474,18 @@
         "status": "identified",
         "body": "Cloudflare has identified an issue affecting Magic Transit customers with Advanced TCP Protection enabled whose traffic is served from our São Paulo, Brazil (GRU) data centers. Since approximately 10:20 UTC on December 16, affected customers may see intermittent packet loss, TCP connection timeouts and increased latency for traffic passing through this location. Traffic in other locations is not affected.",
         "created_at": "2026-12-16T16:20:39.338Z"
+      },
+      {
+        "native_id": "ulkgh607x279",
+        "status": "monitoring",
+        "body": "A fix has been implemented and we are monitoring the results.",
+        "created_at": "2026-12-16T16:51:10.759Z"
+      },
+      {
+        "native_id": "b7vep63wnn2s",
+        "status": "resolved",
+        "body": "This incident has been resolved.",
+        "created_at": "2026-12-16T18:12:19.119Z"
       }
     ],
     "first_seen_at": "2026-12-16T16:23:33.98682894Z",
@@ -481,6 +495,32 @@
       "id": "228mnyxy3xlo",
       "impact": "minor",
       "incident_updates": [
+        {
+          "affected_components": null,
+          "body": "This incident has been resolved.",
+          "created_at": "2026-12-16T18:12:19.119Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-16T18:12:19.119Z",
+          "id": "b7vep63wnn2s",
+          "incident_id": "228mnyxy3xlo",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-16T18:12:19.119Z"
+        },
+        {
+          "affected_components": null,
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "created_at": "2026-12-16T16:51:10.759Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-16T16:51:10.759Z",
+          "id": "ulkgh607x279",
+          "incident_id": "228mnyxy3xlo",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-16T16:51:10.759Z"
+        },
         {
           "affected_components": null,
           "body": "Cloudflare has identified an issue affecting Magic Transit customers with Advanced TCP Protection enabled whose traffic is served from our São Paulo, Brazil (GRU) data centers. Since approximately 10:20 UTC on December 16, affected customers may see intermittent packet loss, TCP connection timeouts and increased latency for traffic passing through this location. Traffic in other locations is not affected.",
@@ -499,11 +539,107 @@
       "name": "Magic Transit packet loss in São Paulo",
       "page_id": "yh6f0r4529hb",
       "reminder_intervals": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-16T18:12:19.119Z",
       "shortlink": "https://www.cloudflarestatus.com/incidents/228mnyxy3xlo",
       "started_at": "2026-12-16T16:20:39.338Z",
-      "status": "identified",
-      "updated_at": "2026-12-16T16:21:20.414Z"
+      "status": "resolved",
+      "updated_at": "2026-12-16T18:12:19.119Z"
+    }
+  },
+  {
+    "key": "cloudflare/p99730j8ttvg",
+    "vendor": "cloudflare",
+    "native_id": "p99730j8ttvg",
+    "title": "Elevated write errors for R2 Object Storage",
+    "url": "https://www.cloudflarestatus.com/incidents/p99730j8ttvg",
+    "impact": "minor",
+    "status": "resolved",
+    "started_at": "2026-12-16T18:10:34.483Z",
+    "resolved_at": "2026-12-16T19:45:38.782Z",
+    "duration_minutes": 95,
+    "components": [
+      "R2"
+    ],
+    "updates": [
+      {
+        "native_id": "l6r7csm91rg0",
+        "status": "monitoring",
+        "body": "Some customers experienced intermittent errors when uploading objects to R2 in the San Jose and Phoenix storage regions. Write error rates have returned to normal, and we are monitoring for recurrence.",
+        "created_at": "2026-12-16T18:10:34.483Z"
+      },
+      {
+        "native_id": "cqtop960mjz9",
+        "status": "resolved",
+        "body": "This incident has been resolved.",
+        "created_at": "2026-12-16T19:45:38.782Z"
+      }
+    ],
+    "first_seen_at": "2026-12-17T11:59:05.300309773Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2022-07-05T10:55:24.000Z",
+          "description": "High-performance storage for files and objects with zero egress charges",
+          "group": false,
+          "group_id": "1km35smx8p41",
+          "id": "hb7g5sq2zz0h",
+          "name": "R2",
+          "only_show_if_degraded": false,
+          "page_id": "yh6f0r4529hb",
+          "position": 14,
+          "showcase": false,
+          "start_date": "2022-07-05",
+          "status": "operational",
+          "updated_at": "2026-12-16T19:45:38.782Z"
+        }
+      ],
+      "created_at": "2026-12-16T18:10:34.483Z",
+      "id": "p99730j8ttvg",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": null,
+          "body": "This incident has been resolved.",
+          "created_at": "2026-12-16T19:45:38.782Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-16T19:45:38.782Z",
+          "id": "cqtop960mjz9",
+          "incident_id": "p99730j8ttvg",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-16T19:45:38.782Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hb7g5sq2zz0h",
+              "name": "Developer Services - R2",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "Some customers experienced intermittent errors when uploading objects to R2 in the San Jose and Phoenix storage regions. Write error rates have returned to normal, and we are monitoring for recurrence.",
+          "created_at": "2026-12-16T18:10:34.483Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-16T18:10:34.483Z",
+          "id": "l6r7csm91rg0",
+          "incident_id": "p99730j8ttvg",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-16T18:10:34.483Z"
+        }
+      ],
+      "monitoring_at": null,
+      "name": "Elevated write errors for R2 Object Storage",
+      "page_id": "yh6f0r4529hb",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-16T19:45:38.782Z",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/p99730j8ttvg",
+      "started_at": "2026-12-16T18:10:34.483Z",
+      "status": "resolved",
+      "updated_at": "2026-12-16T19:45:38.782Z"
     }
   }
 ]
