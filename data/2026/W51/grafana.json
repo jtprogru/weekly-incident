@@ -1309,5 +1309,188 @@
       "status": "resolved",
       "updated_at": "2026-12-17T22:04:49.706Z"
     }
+  },
+  {
+    "key": "grafana/7chzvv1cmqcm",
+    "vendor": "grafana",
+    "native_id": "7chzvv1cmqcm",
+    "title": "Delayed Product Activation for Newly Created Stacks in prod-eu-west-4",
+    "url": "https://stspg.io/bt1mzt6nlzlb",
+    "impact": "minor",
+    "status": "resolved",
+    "started_at": "2026-12-18T16:28:46.48Z",
+    "resolved_at": "2026-12-18T20:31:45.055Z",
+    "duration_minutes": 242,
+    "components": [
+      "AWS Germany - prod-eu-west-4",
+      "AWS UK - prod-gb-south-1"
+    ],
+    "updates": [
+      {
+        "native_id": "6wnsjfnm2mgw",
+        "status": "investigating",
+        "body": "We are investigating an issue affecting newly created Grafana Cloud stacks in prod-eu-west-4. Customers creating a new stack in this region may be unable to use some products, including Cloud App Platform apps, until activation completes, which may take longer than usual. Existing stacks are not known to be affected. \n\nNext update by 17:30 UTC.",
+        "created_at": "2026-12-18T16:28:46.588Z"
+      },
+      {
+        "native_id": "xztlz2qx47qs",
+        "status": "identified",
+        "body": "We have identified the likely cause of delayed product activation for newly created Grafana Cloud stacks in prod-eu-west-4 and have applied a mitigation. Some newly created stacks may still wait longer than usual before products such as Cloud App Platform apps become available. Existing stacks are not known to be affected. Our teams are working on a longer-term fix. \n\nNext update by 19:30 UTC.",
+        "created_at": "2026-12-18T17:31:56.687Z"
+      },
+      {
+        "native_id": "bx1h3ggdb070",
+        "status": "identified",
+        "body": "A mitigation has been applied and delayed product activation for newly created Grafana Cloud stacks in prod-eu-west-4 has recovered. prod-gb-south-1 is also impacted, and we are working on applying the same mitigation now.\n\nWe are monitoring to confirm new stacks activate normally. Existing stacks are not known to be affected. \n\nNext update by 21:30 UTC.",
+        "created_at": "2026-12-18T19:16:21.481Z"
+      },
+      {
+        "native_id": "fk8dnjhkbr0j",
+        "status": "resolved",
+        "body": "Between 16:28 UTC and 20:08 UTC on 18 December, newly created Grafana Cloud stacks in the impacted regions experienced delayed product activation. Some products, such as Cloud App Platform apps, took longer than usual to become available. The issue has been mitigated and service is fully restored.\n\nThank you for your patience.",
+        "created_at": "2026-12-18T20:31:45.055Z"
+      }
+    ],
+    "first_seen_at": "2026-12-19T11:08:07.82800081Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2023-03-01T23:38:04.573Z",
+          "description": null,
+          "group": false,
+          "group_id": "y8nfqvv7w562",
+          "id": "wdcnfc3drb8s",
+          "name": "AWS Germany - prod-eu-west-4",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 8,
+          "showcase": false,
+          "start_date": "2023-03-01",
+          "status": "operational",
+          "updated_at": "2026-12-18T19:16:21.374Z"
+        },
+        {
+          "created_at": "2026-01-07T09:51:16.615Z",
+          "description": null,
+          "group": false,
+          "group_id": "y8nfqvv7w562",
+          "id": "lxb7122px698",
+          "name": "AWS UK - prod-gb-south-1",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 23,
+          "showcase": false,
+          "start_date": "2026-01-07",
+          "status": "operational",
+          "updated_at": "2026-12-18T20:31:45.001Z"
+        }
+      ],
+      "created_at": "2026-12-18T16:28:46.488Z",
+      "id": "7chzvv1cmqcm",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "wdcnfc3drb8s",
+              "name": "Grafana - AWS Germany - prod-eu-west-4",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "lxb7122px698",
+              "name": "Grafana - AWS UK - prod-gb-south-1",
+              "new_status": "operational",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "Between 16:28 UTC and 20:08 UTC on 18 December, newly created Grafana Cloud stacks in the impacted regions experienced delayed product activation. Some products, such as Cloud App Platform apps, took longer than usual to become available. The issue has been mitigated and service is fully restored.\n\nThank you for your patience.",
+          "created_at": "2026-12-18T20:31:45.055Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-18T20:31:45.055Z",
+          "id": "fk8dnjhkbr0j",
+          "incident_id": "7chzvv1cmqcm",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-18T20:31:45.055Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "wdcnfc3drb8s",
+              "name": "Grafana - AWS Germany - prod-eu-west-4",
+              "new_status": "operational",
+              "old_status": "partial_outage"
+            },
+            {
+              "code": "lxb7122px698",
+              "name": "Grafana - AWS UK - prod-gb-south-1",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "A mitigation has been applied and delayed product activation for newly created Grafana Cloud stacks in prod-eu-west-4 has recovered. prod-gb-south-1 is also impacted, and we are working on applying the same mitigation now.\n\nWe are monitoring to confirm new stacks activate normally. Existing stacks are not known to be affected. \n\nNext update by 21:30 UTC.",
+          "created_at": "2026-12-18T19:16:21.481Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-18T19:16:21.481Z",
+          "id": "bx1h3ggdb070",
+          "incident_id": "7chzvv1cmqcm",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-18T19:16:21.481Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "wdcnfc3drb8s",
+              "name": "Grafana - AWS Germany - prod-eu-west-4",
+              "new_status": "partial_outage",
+              "old_status": "partial_outage"
+            }
+          ],
+          "body": "We have identified the likely cause of delayed product activation for newly created Grafana Cloud stacks in prod-eu-west-4 and have applied a mitigation. Some newly created stacks may still wait longer than usual before products such as Cloud App Platform apps become available. Existing stacks are not known to be affected. Our teams are working on a longer-term fix. \n\nNext update by 19:30 UTC.",
+          "created_at": "2026-12-18T17:31:56.687Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-18T17:31:56.687Z",
+          "id": "xztlz2qx47qs",
+          "incident_id": "7chzvv1cmqcm",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-18T17:31:56.687Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "wdcnfc3drb8s",
+              "name": "Grafana - AWS Germany - prod-eu-west-4",
+              "new_status": "partial_outage",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are investigating an issue affecting newly created Grafana Cloud stacks in prod-eu-west-4. Customers creating a new stack in this region may be unable to use some products, including Cloud App Platform apps, until activation completes, which may take longer than usual. Existing stacks are not known to be affected. \n\nNext update by 17:30 UTC.",
+          "created_at": "2026-12-18T16:28:46.588Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-18T16:28:46.588Z",
+          "id": "6wnsjfnm2mgw",
+          "incident_id": "7chzvv1cmqcm",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-18T16:28:46.588Z"
+        }
+      ],
+      "monitoring_at": null,
+      "name": "Delayed Product Activation for Newly Created Stacks in prod-eu-west-4",
+      "page_id": "6r99zhljywjf",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-18T20:31:45.055Z",
+      "shortlink": "https://stspg.io/bt1mzt6nlzlb",
+      "started_at": "2026-12-18T16:28:46.480Z",
+      "status": "resolved",
+      "updated_at": "2026-12-18T20:31:45.079Z"
+    }
   }
 ]

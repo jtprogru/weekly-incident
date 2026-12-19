@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "record": {
+    "key": "cloudflare/kd9clyqk8rp5",
+    "vendor": "cloudflare",
+    "native_id": "kd9clyqk8rp5",
+    "title": "Increased HTTP Response Times",
+    "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
+    "impact": "minor",
+    "status": "resolved",
+    "started_at": "2026-12-17T17:15:05.364Z",
+    "resolved_at": "2026-12-18T17:12:41.781Z",
+    "duration_minutes": 1437,
+    "components": [
+      "CDN/Cache"
+    ],
+    "updates": [
+      {
+        "native_id": "vwbbmsgp9uc3",
+        "status": "investigating",
+        "body": "Cloudflare is investigating an issue causing increased response times for some HTTP requests across multiple data centers. Visitors to affected websites and applications may experience intermittent slow loading times.\n\nAdditionally, some R2 requests may fail with a 409 status code.\n\nWe are working to resolve the issue and will provide further updates as more information becomes available.",
+        "created_at": "2026-12-17T17:15:05.364Z"
+      },
+      {
+        "native_id": "66e594j9wzhw",
+        "status": "identified",
+        "body": "We're deploying a fix starting Friday 18 December 2026 at 06:00 UTC.  While the fix is being deployed, you might see: \nBrief slow requests: a small share of requests may take 2–10 seconds to start responding. This can include cached content.\n499 status codes in your logs: visitors with short timeouts may abandon a slow request. A visitor that retries will succeed.",
+        "created_at": "2026-12-18T02:33:55.964Z"
+      },
+      {
+        "native_id": "4lruqvbjh1lh",
+        "status": "resolved",
+        "body": "This incident has been resolved.",
+        "created_at": "2026-12-18T17:12:41.781Z"
+      }
+    ],
+    "first_seen_at": "0001-01-01T00:00:00Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2020-03-25T19:03:33.000Z",
+          "description": null,
+          "group": false,
+          "group_id": "1km35smx8p41",
+          "id": "5wnz34mhfhrk",
+          "name": "CDN/Cache",
+          "only_show_if_degraded": false,
+          "page_id": "yh6f0r4529hb",
+          "position": 1,
+          "showcase": false,
+          "start_date": null,
+          "status": "operational",
+          "updated_at": "2026-12-18T17:12:41.781Z"
+        }
+      ],
+      "created_at": "2026-12-17T17:15:05.364Z",
+      "id": "kd9clyqk8rp5",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": null,
+          "body": "This incident has been resolved.",
+          "created_at": "2026-12-18T17:12:41.781Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-18T17:12:41.781Z",
+          "id": "4lruqvbjh1lh",
+          "incident_id": "kd9clyqk8rp5",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-18T17:12:41.781Z"
+        },
+        {
+          "affected_components": null,
+          "body": "We're deploying a fix starting Friday 18 December 2026 at 06:00 UTC.  While the fix is being deployed, you might see: \nBrief slow requests: a small share of requests may take 2–10 seconds to start responding. This can include cached content.\n499 status codes in your logs: visitors with short timeouts may abandon a slow request. A visitor that retries will succeed.",
+          "created_at": "2026-12-18T02:33:55.964Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-18T02:33:55.964Z",
+          "id": "66e594j9wzhw",
+          "incident_id": "kd9clyqk8rp5",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-18T02:33:55.964Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "5wnz34mhfhrk",
+              "name": "CDN \u0026 Performance - CDN/Cache",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "Cloudflare is investigating an issue causing increased response times for some HTTP requests across multiple data centers. Visitors to affected websites and applications may experience intermittent slow loading times.\n\nAdditionally, some R2 requests may fail with a 409 status code.\n\nWe are working to resolve the issue and will provide further updates as more information becomes available.",
+          "created_at": "2026-12-17T17:15:05.364Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-17T17:15:05.364Z",
+          "id": "vwbbmsgp9uc3",
+          "incident_id": "kd9clyqk8rp5",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-17T18:03:18.977Z"
+        }
+      ],
+      "monitoring_at": null,
+      "name": "Increased HTTP Response Times",
+      "page_id": "yh6f0r4529hb",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-18T17:12:41.781Z",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
+      "started_at": "2026-12-17T17:15:05.364Z",
+      "status": "resolved",
+      "updated_at": "2026-12-18T17:12:41.781Z"
+    }
+  }
+}
