@@ -4,6 +4,7 @@ import (
 	"errors"
 	"flag"
 	"fmt"
+	"html"
 	"io"
 	"path/filepath"
 	"strings"
@@ -178,6 +179,14 @@ func planMarkdown(p canonical.Plan) string {
 			beforeScores = append(beforeScores, fmt.Sprintf("%.2f", row.Score.Value))
 		}
 		fmt.Fprintf(&b, "| %s | %s | %s → %s | %s → %.2f | %s |\n", c.CanonicalID, strings.Join(c.Members, ", "), strings.Join(beforeWeeks, ", "), c.After.Week, strings.Join(beforeScores, ", "), c.After.Score.Value, strings.Join(c.Reasons, ", "))
+	}
+	if len(p.Diagnostics) > 0 {
+		b.WriteString("\n## Конфликты и автоматические предупреждения\n\n<pre>\n")
+		for _, d := range p.Diagnostics {
+			line := fmt.Sprintf("%s %s %q %q", d.Severity, d.CanonicalID, d.Members, d.Code)
+			b.WriteString(html.EscapeString(line) + "\n")
+		}
+		b.WriteString("</pre>\n")
 	}
 	if len(p.Conflicts) > 0 {
 		b.WriteString("\nПрименение заблокировано конфликтами; подробности — в plan.json.\n")

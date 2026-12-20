@@ -31,6 +31,10 @@ func TestUnknownDurationRequiresPinnedAcknowledgement(t *testing.T) {
 	if len(p.Plan.Conflicts) != 1 {
 		t.Fatal("negative interval was accepted")
 	}
+	blocked := p.Incidents[0].Projection()
+	if duration, ongoing := blocked.DurationAt(testNow.Add(time.Hour)); duration != 0 || ongoing {
+		t.Fatal("conflicting closed incident inflated the plan score")
+	}
 	extra := "    field: duration_unknown\n    value: true\n    expected_hashes:\n      '" + in.Key + "': '" + p.Plan.SourceHeads[in.Key] + "'\n"
 	if err := storage.Write(dp, []byte("schema_version: 1\ndecisions:\n"+fmtDecision("unknown", "field_override", []string{in.Key}, extra))); err != nil {
 		t.Fatal(err)

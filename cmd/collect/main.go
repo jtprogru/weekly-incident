@@ -53,6 +53,33 @@ func run(configPath, dataDir, summaryPath, warningPath, nowFlag string) error {
 type RunResult struct {
 	SourceSaved    bool `json:"source_saved"`
 	CanonicalSaved bool `json:"canonical_saved"`
+	SourcesOK      int  `json:"sources_ok"`
+	SourcesTotal   int  `json:"sources_total"`
+	*Analysis
+	FailedPlan *canonical.Plan `json:"failed_plan,omitempty"`
+}
+
+// Analysis is absent when reconciliation never produced a plan, not a clean bill of health.
+type Analysis struct {
+	SourceRecords      int                    `json:"source_records"`
+	CanonicalIncidents int                    `json:"canonical_incidents"`
+	TimestampAnomalies int                    `json:"timestamp_anomalies"`
+	BlockingConflicts  int                    `json:"blocking_conflicts"`
+	Diagnostics        []canonical.Diagnostic `json:"diagnostics,omitempty"`
+}
+
+func describe(plan canonical.Plan) *Analysis {
+	a := &Analysis{SourceRecords: plan.Statistics.SourceRecords, CanonicalIncidents: plan.Statistics.Incidents, BlockingConflicts: len(plan.Conflicts), Diagnostics: plan.Diagnostics}
+	for _, d := range plan.Diagnostics {
+		action := "inspect_plan"
+		if d.Severity == "warning" {
+			a.TimestampAnomalies++
+			action = "duration_unknown"
+		}
+		log.Printf("%s canonical: code=%q vendor=%q members=%q canonical_id=%q started_at=%v resolved_at=%v action=%s", strings.ToUpper(d.Severity), d.Code, d.Vendor, d.Members, d.CanonicalID, d.StartedAt, d.ResolvedAt, action)
+	}
+	log.Printf("canonical: %d source records, %d incidents, %d timestamp anomalies, %d blocking groups", a.SourceRecords, a.CanonicalIncidents, a.TimestampAnomalies, a.BlockingConflicts)
+	return a
 }
 
 func runWithResult(configPath, dataDir, summaryPath, warningPath, nowFlag, resultPath string) error {
@@ -174,6 +201,8 @@ func runWithResult(configPath, dataDir, summaryPath, warningPath, nowFlag, resul
 		}
 	}
 
+	result.SourcesTotal = len(cfg.Sources)
+	result.SourcesOK = result.SourcesTotal - failed
 	result.SourceSaved = true
 	if err := saveResult(); err != nil {
 		return err
@@ -184,7 +213,12 @@ func runWithResult(configPath, dataDir, summaryPath, warningPath, nowFlag, resul
 		if err != nil {
 			return fmt.Errorf("sources saved; canonical reconciliation failed: %w", err)
 		}
+		result.Analysis = describe(p.Plan)
 		if err := canonical.Commit(dataDir, p, cfg, statuses, stats.Weeks); err != nil {
+			result.FailedPlan = &p.Plan
+			if reportErr := saveResult(); reportErr != nil {
+				log.Printf("could not save diagnostics: %v", reportErr)
+			}
 			return fmt.Errorf("sources saved; canonical build failed: %w", err)
 		}
 	case "shadow":

@@ -279,7 +279,13 @@ func buildGroup(o archive.Observations, g dedup.Group, active []dedup.Decision, 
 	if c.Fields.ResolvedAt != nil {
 		duration := int(c.Fields.ResolvedAt.Sub(c.Fields.StartedAt).Minutes())
 		if c.Fields.ResolvedAt.Before(c.Fields.StartedAt) {
-			if !c.DurationUnknown {
+			if warning := c.timeWarning(base, kinds[base.Vendor]); warning != "" {
+				c.DurationUnknown = true
+				c.Warnings = append(c.Warnings, warning)
+				if warning == "resolved_before_created_fallback" {
+					c.StartQuality = "created_at_fallback"
+				}
+			} else if !c.DurationUnknown {
 				c.Conflicts = append(c.Conflicts, "resolved_before_started")
 			}
 		} else {
@@ -291,6 +297,19 @@ func buildGroup(o archive.Observations, g dedup.Group, active []dedup.Decision, 
 	}
 	c.Conflicts = uniqueStrings(c.Conflicts)
 	return c, nil
+}
+
+// Only a single unambiguous, unedited timeline can attest to its own bad dates.
+func (c Incident) timeWarning(base model.Incident, kind config.Kind) string {
+	if kind != config.KindStatuspage || c.DurationUnknown || len(c.Members) != 1 || len(c.Conflicts) != 0 {
+		return ""
+	}
+	for _, field := range []string{"started_at", "resolved_at", "status", "source_revision/" + base.Key} {
+		if c.DecisionFields[field] != "" {
+			return ""
+		}
+	}
+	return source.StatuspageTimeWarning(base)
 }
 
 func fieldValue(in model.Incident, field string) any {

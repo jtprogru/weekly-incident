@@ -8,6 +8,7 @@ import (
 	"reflect"
 	"slices"
 	"sort"
+	"strings"
 	"time"
 
 	"github.com/jtprogru/weekly-incident/internal/archive"
@@ -48,7 +49,19 @@ type Change struct {
 	After       RowComparison   `json:"after"`
 }
 
+// Diagnostic ties a blocking conflict or automatic warning to its source evidence.
+type Diagnostic struct {
+	Severity    string     `json:"severity"`
+	Code        string     `json:"code"`
+	CanonicalID string     `json:"canonical_id"`
+	Vendor      string     `json:"vendor"`
+	Members     []string   `json:"members"`
+	StartedAt   time.Time  `json:"started_at"`
+	ResolvedAt  *time.Time `json:"resolved_at,omitempty"`
+}
+
 type Plan struct {
+	Diagnostics     []Diagnostic          `json:"diagnostics,omitempty"`
 	WeekComparisons []WeekComparison      `json:"week_comparisons"`
 	SourceHeads     map[string]string     `json:"source_heads"`
 	RevisionOptions map[string][]string   `json:"revision_options"`
@@ -171,9 +184,21 @@ func Prepare(root string, cfg *config.Config, decisionsPath string, now time.Tim
 	}
 	stats := statistics(incidents, p.Pending, dedup.IdentityRulesVersion)
 	conflicts := map[string][]string{}
+	var diagnostics []Diagnostic
 	for _, c := range incidents {
+		d := Diagnostic{CanonicalID: c.ID, Vendor: c.Fields.Vendor, Members: c.Members, StartedAt: c.Fields.StartedAt, ResolvedAt: c.Fields.ResolvedAt}
 		if len(c.Conflicts) > 0 {
 			conflicts[c.ID] = c.Conflicts
+			for _, code := range c.Conflicts {
+				d.Severity, d.Code = "error", code
+				diagnostics = append(diagnostics, d)
+			}
+		}
+		if c.DurationUnknown && c.DecisionFields["duration_unknown"] == "" {
+			for _, code := range c.Warnings {
+				d.Severity, d.Code = "warning", code
+				diagnostics = append(diagnostics, d)
+			}
 		}
 	}
 	rh, err := storage.Digest(r)
@@ -192,6 +217,7 @@ func Prepare(root string, cfg *config.Config, decisionsPath string, now time.Tim
 		weeks[archive.WeekOf(c.Fields.StartedAt).String()] = true
 	}
 	p.Plan = Plan{SchemaVersion: 1, RulesVersion: dedup.IdentityRulesVersion, At: now.UTC(), Inputs: inputs, RegistryHash: rh, CanonicalHash: ch, Statistics: stats, Changes: compareRows(inv, incidents, cfg, now), Conflicts: conflicts, Weeks: sortedKeys(weeks)}
+	p.Plan.Diagnostics = diagnostics
 	p.Plan.WeekComparisons = compareWeeks(inv, incidents, cfg, now, p.Plan.Weeks)
 	p.Plan.SourceHeads = map[string]string{}
 	p.Plan.RevisionOptions = map[string][]string{}
@@ -428,7 +454,20 @@ func Load(root string, cfg *config.Config, decisionsPath string) (Prepared, erro
 		return p, err
 	}
 	if inputs != m.Inputs {
-		return p, fmt.Errorf("canonical inputs changed; run dedup plan/apply or rebuild")
+		changed := []string{}
+		for _, field := range []struct{ name, old, current string }{
+			{"source archive", m.Inputs.Archive, inputs.Archive},
+			{"weeks", m.Inputs.Weeks, inputs.Weeks},
+			{"observations", m.Inputs.Observations, inputs.Observations},
+			{"registry", m.Inputs.Registry, inputs.Registry},
+			{"decisions", m.Inputs.Decisions, inputs.Decisions},
+			{"config", m.Inputs.Config, inputs.Config},
+		} {
+			if field.old != field.current {
+				changed = append(changed, field.name)
+			}
+		}
+		return p, fmt.Errorf("canonical inputs changed: %s; inspect latest collect, run make dedup-plan, resolve conflicts, then make dedup-apply and make dedup-validate", strings.Join(changed, ", "))
 	}
 	if m.Artifacts["identity/registry.json"] == "" || m.Artifacts["canonical/incidents.json"] == "" {
 		return p, fmt.Errorf("incomplete canonical manifest")

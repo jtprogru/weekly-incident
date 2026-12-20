@@ -1,9 +1,9 @@
 {
   "dedup": {
     "rules_version": "identity-v1",
-    "source_records_total": 21,
-    "source_versions_total": 25,
-    "canonical_incidents_total": 21,
+    "source_records_total": 47,
+    "source_versions_total": 122,
+    "canonical_incidents_total": 47,
     "merged_source_records_total": 0,
     "pending_candidate_pairs": 0,
     "conflicted_groups_total": 0
@@ -11,7 +11,7 @@
   "week": "2026-W50",
   "from": "2026-12-07T00:00:00Z",
   "to": "2026-12-14T00:00:00Z",
-  "generated_at": "2026-12-09T19:31:25.648718831Z",
+  "generated_at": "2026-12-20T11:17:19Z",
   "sources": [
     {
       "last_success_at": "2026-12-09T19:31:25.648718831Z",
@@ -148,17 +148,131 @@
       "title": "Hybrid Post-Quantum Encryption Updates",
       "url": "https://slack-status.com/2026-12/fba5a1806dc01de1",
       "impact": "unknown",
-      "status": "investigating",
+      "status": "resolved",
       "started_at": "2026-12-08T22:21:22Z",
-      "ongoing": true,
+      "resolved_at": "2026-12-17T19:20:45Z",
+      "duration_minutes": 12779,
+      "ongoing": false,
       "components": [
         "Connectivity"
       ],
       "score": {
-        "value": 1524,
-        "duration_minutes": 1270,
+        "value": 15334.8,
+        "duration_minutes": 12779,
         "components": 1,
         "vendor_weight": 1.2
+      },
+      "above_threshold": true
+    },
+    {
+      "canonical": {
+        "id": "ci-e0b7796cd5136374b8aaefe5",
+        "sources": [
+          {
+            "key": "cloudflare/fcxza02y1yhq",
+            "path": "2026/W50/cloudflare.json",
+            "url": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-e0b7796cd5136374b8aaefe5",
+      "vendor": "cloudflare",
+      "title": "Increased HTTP Errors in a few locations in the Middle East and Africa",
+      "url": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-10T14:57:27.599Z",
+      "resolved_at": "2026-12-11T01:06:19.875Z",
+      "duration_minutes": 608,
+      "ongoing": false,
+      "components": [
+        "Abidjan, Côte d’Ivoire - (ABJ)",
+        "Beirut, Lebanon - (BEY)",
+        "Lagos, Nigeria - (LOS)",
+        "Luanda, Angola - (LAD)"
+      ],
+      "score": {
+        "value": 4377.6,
+        "duration_minutes": 608,
+        "components": 4,
+        "vendor_weight": 1.8
+      },
+      "above_threshold": true
+    },
+    {
+      "canonical": {
+        "id": "ci-cc76cee5935558aabf6b0a7d",
+        "sources": [
+          {
+            "key": "digitalocean/35b72d67n9qw",
+            "path": "2026/W50/digitalocean.json",
+            "url": "https://stspg.io/yzqznjf8kv5b"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-cc76cee5935558aabf6b0a7d",
+      "vendor": "digitalocean",
+      "title": "AMS3 Network Connectivity",
+      "url": "https://stspg.io/yzqznjf8kv5b",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-10T09:21:41.535Z",
+      "resolved_at": "2026-12-10T15:57:16.283Z",
+      "duration_minutes": 395,
+      "ongoing": false,
+      "components": [
+        "AMS3",
+        "AMS3",
+        "AMS3",
+        "AMS3",
+        "AMS3",
+        "AMS3",
+        "Amsterdam"
+      ],
+      "score": {
+        "value": 2212,
+        "duration_minutes": 395,
+        "components": 7,
+        "vendor_weight": 0.8
+      },
+      "above_threshold": true
+    },
+    {
+      "canonical": {
+        "id": "ci-fd8e6e98bcba97a6baa936ba",
+        "sources": [
+          {
+            "key": "openai/01M9RNR3B60NGC52DM88NQ673R",
+            "path": "2026/W50/openai.json",
+            "url": "https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-fd8e6e98bcba97a6baa936ba",
+      "vendor": "openai",
+      "title": "Elevated error rates in ChatGPT, Codex",
+      "url": "https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-13T21:43:07Z",
+      "resolved_at": "2026-12-14T17:27:34Z",
+      "duration_minutes": 1184,
+      "ongoing": false,
+      "components": [],
+      "score": {
+        "value": 1776,
+        "duration_minutes": 1184,
+        "components": 1,
+        "vendor_weight": 1.5
       },
       "above_threshold": true
     },
@@ -225,6 +339,74 @@
       "score": {
         "value": 635.4,
         "duration_minutes": 353,
+        "components": 1,
+        "vendor_weight": 1.8
+      },
+      "above_threshold": true
+    },
+    {
+      "canonical": {
+        "id": "ci-78c4133e9344809728991d19",
+        "sources": [
+          {
+            "key": "cloudflare/xgmf2gi54roi",
+            "path": "2026/W50/cloudflare.json",
+            "url": "https://www.cloudflarestatus.com/incidents/xgmf2gi54roi"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-78c4133e9344809728991d19",
+      "vendor": "cloudflare",
+      "title": "SSL Certificate Provisioning Delays",
+      "url": "https://www.cloudflarestatus.com/incidents/xgmf2gi54roi",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-10T11:53:04.236Z",
+      "resolved_at": "2026-12-10T16:33:45.421Z",
+      "duration_minutes": 280,
+      "ongoing": false,
+      "components": [],
+      "score": {
+        "value": 504,
+        "duration_minutes": 280,
+        "components": 1,
+        "vendor_weight": 1.8
+      },
+      "above_threshold": true
+    },
+    {
+      "canonical": {
+        "id": "ci-5bca98154a4914dccb49770c",
+        "sources": [
+          {
+            "key": "cloudflare/1nr1elmmgf2x",
+            "path": "2026/W50/cloudflare.json",
+            "url": "https://www.cloudflarestatus.com/incidents/1nr1elmmgf2x"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-5bca98154a4914dccb49770c",
+      "vendor": "cloudflare",
+      "title": "Temporary Audit logs ingestion issues",
+      "url": "https://www.cloudflarestatus.com/incidents/1nr1elmmgf2x",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-09T14:10:00Z",
+      "resolved_at": "2026-12-09T18:45:00Z",
+      "duration_minutes": 275,
+      "ongoing": false,
+      "components": [
+        "Audit Logs"
+      ],
+      "score": {
+        "value": 495,
+        "duration_minutes": 275,
         "components": 1,
         "vendor_weight": 1.8
       },
@@ -382,6 +564,42 @@
     },
     {
       "canonical": {
+        "id": "ci-3a4aa1a6812f8470c584d836",
+        "sources": [
+          {
+            "key": "grafana/06jxr7gq7rn6",
+            "path": "2026/W50/grafana.json",
+            "url": "https://stspg.io/3rs00n75072h"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-3a4aa1a6812f8470c584d836",
+      "vendor": "grafana",
+      "title": "Grafana Cloud: AWS IoT SiteWise data source queries failing",
+      "url": "https://stspg.io/3rs00n75072h",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-09T20:47:15.117Z",
+      "resolved_at": "2026-12-09T22:33:54.566Z",
+      "duration_minutes": 106,
+      "ongoing": false,
+      "components": [
+        "AWS US East (OH) - prod-us-east-0",
+        "AWS US East (VA) - prod-us-east-3"
+      ],
+      "score": {
+        "value": 212,
+        "duration_minutes": 106,
+        "components": 2,
+        "vendor_weight": 1
+      },
+      "above_threshold": false
+    },
+    {
+      "canonical": {
         "id": "ci-ab88000ebc6e3048dbf02e32",
         "sources": [
           {
@@ -410,6 +628,183 @@
       "score": {
         "value": 203.4,
         "duration_minutes": 113,
+        "components": 1,
+        "vendor_weight": 1.8
+      },
+      "above_threshold": false
+    },
+    {
+      "canonical": {
+        "id": "ci-de2dc7009fba04167b644f13",
+        "sources": [
+          {
+            "key": "openai/01M9HNXJMJS7GX6CTBV93TCCWH",
+            "path": "2026/W50/openai.json",
+            "url": "https://status.openai.com/incidents/01M9HNXJMJS7GX6CTBV93TCCWH"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-de2dc7009fba04167b644f13",
+      "vendor": "openai",
+      "title": "Elevated errors with Codex and ChatGPT conversations",
+      "url": "https://status.openai.com/incidents/01M9HNXJMJS7GX6CTBV93TCCWH",
+      "impact": "none",
+      "status": "resolved",
+      "started_at": "2026-12-11T04:31:26Z",
+      "resolved_at": "2026-12-11T06:27:21Z",
+      "duration_minutes": 115,
+      "ongoing": false,
+      "components": [],
+      "score": {
+        "value": 172.5,
+        "duration_minutes": 115,
+        "components": 1,
+        "vendor_weight": 1.5
+      },
+      "above_threshold": false
+    },
+    {
+      "canonical": {
+        "id": "ci-7b220334db9a379d28e4d172",
+        "sources": [
+          {
+            "key": "stripe/3ds5p0c4l5ww",
+            "path": "2026/W50/stripe.json",
+            "url": "https://stspg.io/n76mnqd65zk7"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-7b220334db9a379d28e4d172",
+      "vendor": "stripe",
+      "title": "Elevated MobilePay errors",
+      "url": "https://stspg.io/n76mnqd65zk7",
+      "impact": "none",
+      "status": "resolved",
+      "started_at": "2026-12-12T12:23:49.909Z",
+      "resolved_at": "2026-12-12T13:32:34.247Z",
+      "duration_minutes": 68,
+      "ongoing": false,
+      "components": [
+        "Acquirers and payment methods",
+        "Global payments"
+      ],
+      "score": {
+        "value": 163.2,
+        "duration_minutes": 68,
+        "components": 2,
+        "vendor_weight": 1.2
+      },
+      "above_threshold": false
+    },
+    {
+      "canonical": {
+        "id": "ci-5058c0e2e51fcbb4500604cf",
+        "sources": [
+          {
+            "key": "anthropic/ny2cxjf1b0hr",
+            "path": "2026/W50/anthropic.json",
+            "url": "https://stspg.io/pdz23zjf7lbg"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-5058c0e2e51fcbb4500604cf",
+      "vendor": "anthropic",
+      "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+      "url": "https://stspg.io/pdz23zjf7lbg",
+      "impact": "major",
+      "status": "resolved",
+      "started_at": "2026-12-11T00:49:32.182Z",
+      "resolved_at": "2026-12-11T01:17:31.795Z",
+      "duration_minutes": 27,
+      "ongoing": false,
+      "components": [
+        "Claude API (api.anthropic.com)",
+        "Claude Code",
+        "Claude Cowork",
+        "claude.ai"
+      ],
+      "score": {
+        "value": 162,
+        "duration_minutes": 27,
+        "components": 4,
+        "vendor_weight": 1.5
+      },
+      "above_threshold": true
+    },
+    {
+      "canonical": {
+        "id": "ci-f3be40093c889b1c081da03a",
+        "sources": [
+          {
+            "key": "github/3frb6d8ttxj6",
+            "path": "2026/W50/github.json",
+            "url": "https://stspg.io/33nzwkgs8tkx"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-f3be40093c889b1c081da03a",
+      "vendor": "github",
+      "title": "Incident with Webhooks",
+      "url": "https://stspg.io/33nzwkgs8tkx",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-13T19:13:26.11Z",
+      "resolved_at": "2026-12-13T21:00:32.457Z",
+      "duration_minutes": 107,
+      "ongoing": false,
+      "components": [
+        "Webhooks"
+      ],
+      "score": {
+        "value": 160.5,
+        "duration_minutes": 107,
+        "components": 1,
+        "vendor_weight": 1.5
+      },
+      "above_threshold": false
+    },
+    {
+      "canonical": {
+        "id": "ci-9570c2c0012a51612beb32ab",
+        "sources": [
+          {
+            "key": "cloudflare/elh0a0nqx1s3",
+            "path": "2026/W50/cloudflare.json",
+            "url": "https://www.cloudflarestatus.com/incidents/elh0a0nqx1s3"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-9570c2c0012a51612beb32ab",
+      "vendor": "cloudflare",
+      "title": "Delayed Domain Registration",
+      "url": "https://www.cloudflarestatus.com/incidents/elh0a0nqx1s3",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-10T19:39:36.126Z",
+      "resolved_at": "2026-12-10T21:06:30.45Z",
+      "duration_minutes": 86,
+      "ongoing": false,
+      "components": [
+        "Registrar"
+      ],
+      "score": {
+        "value": 154.8,
+        "duration_minutes": 86,
         "components": 1,
         "vendor_weight": 1.8
       },
@@ -447,6 +842,41 @@
         "value": 144,
         "duration_minutes": 40,
         "components": 2,
+        "vendor_weight": 1.8
+      },
+      "above_threshold": false
+    },
+    {
+      "canonical": {
+        "id": "ci-ca8cd8337f343e1594a19a38",
+        "sources": [
+          {
+            "key": "cloudflare/g80h2zlfznd0",
+            "path": "2026/W50/cloudflare.json",
+            "url": "https://www.cloudflarestatus.com/incidents/g80h2zlfznd0"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-ca8cd8337f343e1594a19a38",
+      "vendor": "cloudflare",
+      "title": "Cloudflare Dashboard issues in EU region",
+      "url": "https://www.cloudflarestatus.com/incidents/g80h2zlfznd0",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-09T19:24:26.728Z",
+      "resolved_at": "2026-12-09T20:43:01.787Z",
+      "duration_minutes": 78,
+      "ongoing": false,
+      "components": [
+        "Dashboard"
+      ],
+      "score": {
+        "value": 140.4,
+        "duration_minutes": 78,
+        "components": 1,
         "vendor_weight": 1.8
       },
       "above_threshold": false
@@ -560,6 +990,39 @@
     },
     {
       "canonical": {
+        "id": "ci-729779a60aae7aedbdc7b81b",
+        "sources": [
+          {
+            "key": "openai/01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
+            "path": "2026/W50/openai.json",
+            "url": "https://status.openai.com/incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-729779a60aae7aedbdc7b81b",
+      "vendor": "openai",
+      "title": "Elevated errors with ChatGPT web and Codex Web",
+      "url": "https://status.openai.com/incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-10T09:32:04Z",
+      "resolved_at": "2026-12-10T10:40:41Z",
+      "duration_minutes": 68,
+      "ongoing": false,
+      "components": [],
+      "score": {
+        "value": 102,
+        "duration_minutes": 68,
+        "components": 1,
+        "vendor_weight": 1.5
+      },
+      "above_threshold": false
+    },
+    {
+      "canonical": {
         "id": "ci-01e7eb4e2bd4d283b0a81e0c",
         "sources": [
           {
@@ -631,6 +1094,41 @@
     },
     {
       "canonical": {
+        "id": "ci-30ef72d695e889ab4d4bf2bc",
+        "sources": [
+          {
+            "key": "github/t1q0vzcsl87y",
+            "path": "2026/W50/github.json",
+            "url": "https://stspg.io/1c77lncpsvrs"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-30ef72d695e889ab4d4bf2bc",
+      "vendor": "github",
+      "title": "Incident with Copilot",
+      "url": "https://stspg.io/1c77lncpsvrs",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-10T18:01:50.831Z",
+      "resolved_at": "2026-12-10T19:00:35.538Z",
+      "duration_minutes": 58,
+      "ongoing": false,
+      "components": [
+        "Copilot"
+      ],
+      "score": {
+        "value": 87,
+        "duration_minutes": 58,
+        "components": 1,
+        "vendor_weight": 1.5
+      },
+      "above_threshold": false
+    },
+    {
+      "canonical": {
         "id": "ci-31ce510ea2fc4e7f3f62d51f",
         "sources": [
           {
@@ -666,6 +1164,148 @@
     },
     {
       "canonical": {
+        "id": "ci-f02e61f98820b0fda99a7652",
+        "sources": [
+          {
+            "key": "cloudflare/q0xt1rlnok88",
+            "path": "2026/W50/cloudflare.json",
+            "url": "https://www.cloudflarestatus.com/incidents/q0xt1rlnok88"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-f02e61f98820b0fda99a7652",
+      "vendor": "cloudflare",
+      "title": "Temporary disruption in logpush delivery",
+      "url": "https://www.cloudflarestatus.com/incidents/q0xt1rlnok88",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-09T20:40:00Z",
+      "resolved_at": "2026-12-09T21:20:00Z",
+      "duration_minutes": 40,
+      "ongoing": false,
+      "components": [
+        "Logs"
+      ],
+      "score": {
+        "value": 72,
+        "duration_minutes": 40,
+        "components": 1,
+        "vendor_weight": 1.8
+      },
+      "above_threshold": false
+    },
+    {
+      "canonical": {
+        "id": "ci-f6cdafc1c8ae59a99835b9e0",
+        "sources": [
+          {
+            "key": "github/07jlls0lbzmr",
+            "path": "2026/W50/github.json",
+            "url": "https://stspg.io/63dlnl09zxzw"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-f6cdafc1c8ae59a99835b9e0",
+      "vendor": "github",
+      "title": "Disruption with some GitHub services",
+      "url": "https://stspg.io/63dlnl09zxzw",
+      "impact": "critical",
+      "status": "resolved",
+      "started_at": "2026-12-10T17:16:56.528Z",
+      "resolved_at": "2026-12-10T17:32:26.784Z",
+      "duration_minutes": 15,
+      "ongoing": false,
+      "components": [
+        "Actions",
+        "Issues",
+        "Pull Requests"
+      ],
+      "score": {
+        "value": 67.5,
+        "duration_minutes": 15,
+        "components": 3,
+        "vendor_weight": 1.5
+      },
+      "above_threshold": true
+    },
+    {
+      "canonical": {
+        "id": "ci-e499db0332baf64ce35ac4ff",
+        "sources": [
+          {
+            "key": "grafana/y590sp3g4kd4",
+            "path": "2026/W50/grafana.json",
+            "url": "https://stspg.io/v8822wqjwgn8"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-e499db0332baf64ce35ac4ff",
+      "vendor": "grafana",
+      "title": "Degraded ingestion performance on Azure US Central (us-central-7)",
+      "url": "https://stspg.io/v8822wqjwgn8",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-13T12:12:01.909Z",
+      "resolved_at": "2026-12-13T13:19:12.556Z",
+      "duration_minutes": 67,
+      "ongoing": false,
+      "components": [
+        "Azure US Central - us-central7"
+      ],
+      "score": {
+        "value": 67,
+        "duration_minutes": 67,
+        "components": 1,
+        "vendor_weight": 1
+      },
+      "above_threshold": false
+    },
+    {
+      "canonical": {
+        "id": "ci-edf6ac636ae7d411c5d730f3",
+        "sources": [
+          {
+            "key": "grafana/p42xv1pzllx8",
+            "path": "2026/W50/grafana.json",
+            "url": "https://stspg.io/d07s453vnc5b"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-edf6ac636ae7d411c5d730f3",
+      "vendor": "grafana",
+      "title": "Grafana Cloud Logs: query failures in prod-us-central-5",
+      "url": "https://stspg.io/d07s453vnc5b",
+      "impact": "critical",
+      "status": "resolved",
+      "started_at": "2026-12-11T10:07:06Z",
+      "resolved_at": "2026-12-11T11:12:29.392Z",
+      "duration_minutes": 65,
+      "ongoing": false,
+      "components": [
+        "GCP US Central - prod-us-central-5"
+      ],
+      "score": {
+        "value": 65,
+        "duration_minutes": 65,
+        "components": 1,
+        "vendor_weight": 1
+      },
+      "above_threshold": true
+    },
+    {
+      "canonical": {
         "id": "ci-334a4dfd630069aa8f687d21",
         "sources": [
           {
@@ -695,6 +1335,111 @@
         "value": 64.8,
         "duration_minutes": 36,
         "components": 1,
+        "vendor_weight": 1.8
+      },
+      "above_threshold": false
+    },
+    {
+      "canonical": {
+        "id": "ci-c70e37261df9d92b5077e4b7",
+        "sources": [
+          {
+            "key": "grafana/yf563tv5g5z4",
+            "path": "2026/W50/grafana.json",
+            "url": "https://stspg.io/k4jf9d57r3dm"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-c70e37261df9d92b5077e4b7",
+      "vendor": "grafana",
+      "title": "Synthetic Monitoring – checks using secrets failing (AWS US East, VA)",
+      "url": "https://stspg.io/k4jf9d57r3dm",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-10T11:17:26.584Z",
+      "resolved_at": "2026-12-10T11:50:11.86Z",
+      "duration_minutes": 32,
+      "ongoing": false,
+      "components": [
+        "AWS US East - prod-us-east-3: API",
+        "AWS US East - prod-us-east-3: Public Probes"
+      ],
+      "score": {
+        "value": 64,
+        "duration_minutes": 32,
+        "components": 2,
+        "vendor_weight": 1
+      },
+      "above_threshold": false
+    },
+    {
+      "canonical": {
+        "id": "ci-b14a1628f25107f4bdf99e36",
+        "sources": [
+          {
+            "key": "openai/01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
+            "path": "2026/W50/openai.json",
+            "url": "https://status.openai.com/incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-b14a1628f25107f4bdf99e36",
+      "vendor": "openai",
+      "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
+      "url": "https://status.openai.com/incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-11T12:19:44Z",
+      "resolved_at": "2026-12-11T13:01:59Z",
+      "duration_minutes": 42,
+      "ongoing": false,
+      "components": [],
+      "score": {
+        "value": 63,
+        "duration_minutes": 42,
+        "components": 1,
+        "vendor_weight": 1.5
+      },
+      "above_threshold": false
+    },
+    {
+      "canonical": {
+        "id": "ci-4785939b98dd10f6c3ef4885",
+        "sources": [
+          {
+            "key": "cloudflare/snoxwzsrkfqo",
+            "path": "2026/W50/cloudflare.json",
+            "url": "https://www.cloudflarestatus.com/incidents/snoxwzsrkfqo"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-4785939b98dd10f6c3ef4885",
+      "vendor": "cloudflare",
+      "title": "Increased errors with Cloudflare Workers and Pages Uploads",
+      "url": "https://www.cloudflarestatus.com/incidents/snoxwzsrkfqo",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-09T21:13:19.267Z",
+      "resolved_at": "2026-12-09T21:29:43.041Z",
+      "duration_minutes": 16,
+      "ongoing": false,
+      "components": [
+        "Pages",
+        "Workers"
+      ],
+      "score": {
+        "value": 57.6,
+        "duration_minutes": 16,
+        "components": 2,
         "vendor_weight": 1.8
       },
       "above_threshold": false
@@ -736,32 +1481,174 @@
     },
     {
       "canonical": {
-        "id": "ci-ca8cd8337f343e1594a19a38",
+        "id": "ci-e66c1b8f88084fe9b5acef34",
         "sources": [
           {
-            "key": "cloudflare/g80h2zlfznd0",
-            "path": "2026/W50/cloudflare.json",
-            "url": "https://www.cloudflarestatus.com/incidents/g80h2zlfznd0"
+            "key": "circleci/2dwz8ny2sds7",
+            "path": "2026/W50/circleci.json",
+            "url": "https://stspg.io/dqm2d0b36rqj"
           }
         ],
         "reasons": [],
         "start_quality": "vendor_reported",
         "warnings": []
       },
-      "key": "ci-ca8cd8337f343e1594a19a38",
-      "vendor": "cloudflare",
-      "title": "Cloudflare Dashboard issues",
-      "url": "https://www.cloudflarestatus.com/incidents/g80h2zlfznd0",
+      "key": "ci-e66c1b8f88084fe9b5acef34",
+      "vendor": "circleci",
+      "title": "Some ARM Gen2 Docker jobs delayed",
+      "url": "https://stspg.io/dqm2d0b36rqj",
       "impact": "minor",
-      "status": "investigating",
-      "started_at": "2026-12-09T19:24:26.728Z",
-      "ongoing": true,
+      "status": "resolved",
+      "started_at": "2026-12-10T11:43:38.129Z",
+      "resolved_at": "2026-12-10T12:15:25.614Z",
+      "duration_minutes": 31,
+      "ongoing": false,
       "components": [
-        "Dashboard"
+        "Docker Jobs"
       ],
       "score": {
-        "value": 10.8,
-        "duration_minutes": 6,
+        "value": 31,
+        "duration_minutes": 31,
+        "components": 1,
+        "vendor_weight": 1
+      },
+      "above_threshold": false
+    },
+    {
+      "canonical": {
+        "id": "ci-93f9bff0fe19c82f7cadfcb3",
+        "sources": [
+          {
+            "key": "grafana/jvvhb5wshsn7",
+            "path": "2026/W50/grafana.json",
+            "url": "https://stspg.io/4nstywvyqhcw"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-93f9bff0fe19c82f7cadfcb3",
+      "vendor": "grafana",
+      "title": "Metrics read path outage affecting cortex-dedicated-14",
+      "url": "https://stspg.io/4nstywvyqhcw",
+      "impact": "major",
+      "status": "resolved",
+      "started_at": "2026-12-10T20:47:13.432Z",
+      "resolved_at": "2026-12-10T21:14:58.394Z",
+      "duration_minutes": 27,
+      "ongoing": false,
+      "components": [
+        "GCP US Central - prod-us-central-5: Querying"
+      ],
+      "score": {
+        "value": 27,
+        "duration_minutes": 27,
+        "components": 1,
+        "vendor_weight": 1
+      },
+      "above_threshold": true
+    },
+    {
+      "canonical": {
+        "id": "ci-e994fbcd2c9729099f237835",
+        "sources": [
+          {
+            "key": "cloudflare/j1mkfnyzehvm",
+            "path": "2026/W50/cloudflare.json",
+            "url": "https://www.cloudflarestatus.com/incidents/j1mkfnyzehvm"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-e994fbcd2c9729099f237835",
+      "vendor": "cloudflare",
+      "title": "Elevated R2 error rates in Eastern North America region",
+      "url": "https://www.cloudflarestatus.com/incidents/j1mkfnyzehvm",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-11T16:15:03.308Z",
+      "resolved_at": "2026-12-11T16:30:12.366Z",
+      "duration_minutes": 15,
+      "ongoing": false,
+      "components": [
+        "R2"
+      ],
+      "score": {
+        "value": 27,
+        "duration_minutes": 15,
+        "components": 1,
+        "vendor_weight": 1.8
+      },
+      "above_threshold": false
+    },
+    {
+      "canonical": {
+        "id": "ci-1383379246f597158cf75681",
+        "sources": [
+          {
+            "key": "cloudflare/rrefzjyk20ah",
+            "path": "2026/W50/cloudflare.json",
+            "url": "https://www.cloudflarestatus.com/incidents/rrefzjyk20ah"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-1383379246f597158cf75681",
+      "vendor": "cloudflare",
+      "title": "Consumer WARP Errors",
+      "url": "https://www.cloudflarestatus.com/incidents/rrefzjyk20ah",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-09T21:06:25.568Z",
+      "resolved_at": "2026-12-09T21:15:39.245Z",
+      "duration_minutes": 9,
+      "ongoing": false,
+      "components": [
+        "WARP"
+      ],
+      "score": {
+        "value": 16.2,
+        "duration_minutes": 9,
+        "components": 1,
+        "vendor_weight": 1.8
+      },
+      "above_threshold": false
+    },
+    {
+      "canonical": {
+        "id": "ci-806326292d5f7e32c2429c92",
+        "sources": [
+          {
+            "key": "cloudflare/21nr44vfl9we",
+            "path": "2026/W50/cloudflare.json",
+            "url": "https://www.cloudflarestatus.com/incidents/21nr44vfl9we"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-806326292d5f7e32c2429c92",
+      "vendor": "cloudflare",
+      "title": "Network Performance Issues in Paris, France",
+      "url": "https://www.cloudflarestatus.com/incidents/21nr44vfl9we",
+      "impact": "minor",
+      "status": "resolved",
+      "started_at": "2026-12-13T10:56:00Z",
+      "resolved_at": "2026-12-13T11:00:00Z",
+      "duration_minutes": 4,
+      "ongoing": false,
+      "components": [
+        "Network"
+      ],
+      "score": {
+        "value": 7.2,
+        "duration_minutes": 4,
         "components": 1,
         "vendor_weight": 1.8
       },
@@ -867,6 +1754,39 @@
         "duration_minutes": 0,
         "components": 1,
         "vendor_weight": 1.2
+      },
+      "above_threshold": false
+    },
+    {
+      "canonical": {
+        "id": "ci-694c8b1e035d8bb396dc2f27",
+        "sources": [
+          {
+            "key": "github/b88q5hs9vljn",
+            "path": "2026/W50/github.json",
+            "url": "https://stspg.io/hq5y3z9g58bs"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-694c8b1e035d8bb396dc2f27",
+      "vendor": "github",
+      "title": "Incident with Multiple GitHub Services",
+      "url": "https://stspg.io/hq5y3z9g58bs",
+      "impact": "none",
+      "status": "resolved",
+      "started_at": "2026-12-10T16:00:00Z",
+      "resolved_at": "2026-12-10T16:00:00Z",
+      "duration_minutes": 0,
+      "ongoing": false,
+      "components": [],
+      "score": {
+        "value": 0,
+        "duration_minutes": 0,
+        "components": 1,
+        "vendor_weight": 1.5
       },
       "above_threshold": false
     }

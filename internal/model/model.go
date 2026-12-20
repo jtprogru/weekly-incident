@@ -190,6 +190,10 @@ func (in *Incident) DurationAt(now time.Time) (int, bool) {
 	if in.DurationMinutes != nil {
 		return *in.DurationMinutes, false
 	}
+	// A blocked plan can have a resolution but no valid duration. Do not rank it as ongoing.
+	if in.ResolvedAt != nil {
+		return 0, false
+	}
 	d := int(now.UTC().Sub(in.StartedAt).Minutes())
 	if d < 0 {
 		d = 0

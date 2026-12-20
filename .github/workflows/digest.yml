@@ -50,8 +50,7 @@ jobs:
         run: |
           set -euo pipefail
 
-          if [ -n "${WEEK_INPUT}" ] &&
-             ! printf '%s' "${WEEK_INPUT}" | grep -qE '^[0-9]{4}-W[0-9]{2}$'; then
+          if [[ -n "$WEEK_INPUT" && ! "$WEEK_INPUT" =~ ^[0-9]{4}-W[0-9]{2}$ ]]; then
             echo "not an ISO week: ${WEEK_INPUT}" >&2
             exit 1
           fi
@@ -121,6 +120,14 @@ jobs:
           message: |
             ${{ steps.render.outputs.summary }}
             <a href="https://github.com/${{ github.repository }}/blob/main/weeks/${{ steps.render.outputs.week }}/digest.md">Full digest for ${{ steps.render.outputs.week }}</a>
+
+      - name: Report failed render or publication
+        if: failure() && steps.render.outcome == 'failure'
+        run: |
+          {
+            echo '### Digest was not published'
+            echo 'See the render log. For changed canonical inputs, review the latest collect diagnostics and run make dedup-plan. Resolve conflicts before make dedup-apply and make dedup-validate.'
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Notify on failure
         if: failure()

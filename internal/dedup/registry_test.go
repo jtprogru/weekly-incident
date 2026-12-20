@@ -23,6 +23,27 @@ func decision(id, kind string, members ...string) Decision {
 }
 func decisions(ds ...Decision) Decisions { return Decisions{SchemaVersion: 1, Decisions: ds} }
 
+func TestRetireDurationOverride(t *testing.T) {
+	records := recordsFor("a", "b")
+	a, b := synthetic("a").Key, synthetic("b").Key
+	pin := decision("pin", "field_override", a)
+	pin.Field, pin.Value, pin.ExpectedHashes = "duration_unknown", true, map[string]string{a: "old"}
+	end := decision("end", "retire_duration_override", a)
+	end.Supersedes = pin.ID
+	if active, err := decisions(pin, end).Active(records); err != nil || len(active) != 0 {
+		t.Fatalf("retired pin still active: %+v %v", active, err)
+	}
+	wrong := end
+	wrong.Members = []string{b}
+	other := pin
+	other.Field = "impact"
+	for _, ds := range []Decisions{decisions(end), decisions(pin, wrong), decisions(other, end), decisions(decision("missing", end.Type, a))} {
+		if _, err := ds.Active(records); err == nil {
+			t.Fatal("invalid retirement accepted")
+		}
+	}
+}
+
 func TestRegistryMergeSplitAndStableIdentity(t *testing.T) {
 	records := recordsFor("a", "b", "c")
 	r, err := Reconcile(EmptyRegistry(), records, nil, decisions(), false, fixedNow, true)

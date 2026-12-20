@@ -55,6 +55,7 @@ func TestPublishWorkflowSourceOnlyAndResync(t *testing.T) {
 			}
 			runGit("add", "data")
 			runGit("commit", "-qm", "baseline")
+			base := strings.TrimSpace(runGit("rev-parse", "HEAD"))
 			gitMock := `#!/usr/bin/env bash
 set -euo pipefail
 case "$1" in
@@ -83,8 +84,8 @@ printf 'derived-%s\n' "$n" > data/2026/W09/index.json
 printf 'derived-%s\n' "$n" > data/canonical/incidents.json
 printf 'derived-%s\n' "$n" > data/identity/registry.json
 echo 'fixture collect' > .collect-summary.txt
-if [ "$SCENARIO" = partial ]; then
- echo '{"source_saved":true,"canonical_saved":false}' > .collect-result.json
+if [ "$SCENARIO" = partial ] || { [ "$SCENARIO" = retry ] && [ "$n" = 1 ]; }; then
+ echo '{"source_saved":true,"canonical_saved":false,"failed_plan":{"attempt":1}}' > .collect-result.json
  exit 2
 fi
 echo '{"source_saved":true,"canonical_saved":true}' > .collect-result.json
@@ -96,13 +97,25 @@ echo '{"source_saved":true,"canonical_saved":true}' > .collect-result.json
 			}
 			cmd := exec.Command("bash", script)
 			cmd.Dir = repo
-			cmd.Env = append(env, "PATH="+bin+string(os.PathListSeparator)+os.Getenv("PATH"))
+			outputFile := filepath.Join(root, "output")
+			cmd.Env = append(env, "PATH="+bin+string(os.PathListSeparator)+os.Getenv("PATH"), "GITHUB_OUTPUT="+outputFile)
 			output, err := cmd.CombinedOutput()
 			if scenario == "retry" && err != nil {
 				t.Fatalf("retry: %s %v", output, err)
 			}
 			if scenario != "retry" && err == nil {
 				t.Fatalf("failure turned green: %s", output)
+			}
+			if scenario == "partial" && cmd.ProcessState.ExitCode() != 2 {
+				t.Fatalf("lost original failure: %s", output)
+			}
+			metadata, err := os.ReadFile(outputFile)
+			if err != nil || !strings.Contains(string(metadata), "base="+base+"\n") {
+				t.Fatalf("bad comparison base %s: %v", metadata, err)
+			}
+			report, err := os.ReadFile(filepath.Join(repo, "reports/collect/result.json"))
+			if err != nil || strings.Contains(string(report), "failed_plan") != (scenario == "partial") {
+				t.Fatalf("missing or stale diagnostics %s: %v", report, err)
 			}
 			if scenario == "source-failure" {
 				if strings.TrimSpace(runGit("rev-list", "--count", "HEAD")) != "1" {

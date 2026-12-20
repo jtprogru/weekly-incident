@@ -6,12 +6,28 @@ set -euo pipefail
 
 git config user.name 'github-actions[bot]'
 git config user.email 'github-actions[bot]@users.noreply.github.com'
-trap 'rm -f .collect-result.json .collect-summary.txt .collect-warning.txt' EXIT
-
+# Keep only the final attempt for the always-run report step, even on failure.
+# shellcheck disable=SC2329 # Invoked by the EXIT trap.
+finish() {
+  local status=$1
+  if [ -n "${GITHUB_OUTPUT:-}" ]; then
+    printf 'base=%s\npublished=%s\n' "${base:-}" "$published" >> "$GITHUB_OUTPUT" || true
+    if [ -f .collect-result.json ]; then
+      mkdir -p reports/collect && cp .collect-result.json reports/collect/result.json || echo 'could not retain collect diagnostics' >&2
+    fi
+  fi
+  rm -f .collect-result.json .collect-summary.txt .collect-warning.txt || true
+  exit "$status"
+}
 published=''
+if [ -n "${GITHUB_OUTPUT:-}" ]; then
+  rm -f reports/collect/{result.json,summary.md,plan.json}
+fi
+trap 'finish "$?"' EXIT
 collect_status=0
 for attempt in 1 2 3; do
   rm -f .collect-result.json .collect-summary.txt .collect-warning.txt
+  base=$(git rev-parse HEAD)
   collect_status=0
   make collect SUMMARY=.collect-summary.txt WARNING=.collect-warning.txt RESULT=.collect-result.json || collect_status=$?
 

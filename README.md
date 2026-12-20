@@ -39,7 +39,7 @@ Adding a vendor on the Statuspage schema is one entry in `config.yaml`. Adding o
 
 A few endpoints are not where you would guess. `status.stripe.com` answers 404; the live host is `www.stripestatus.com`. `status.anthropic.com` redirects to `status.claude.com`. AWS still serves `status.aws.amazon.com/rss/all.rss` despite the documentation pointing at a replacement that only reports current state. Yandex Cloud is fetched through its former address, `status.cloud.yandex.ru`: a cold request to `status.yandex.cloud` itself is answered 403 by Yandex's antirobot, while the old host redirects to the same endpoint and gets through.
 
-A source that stops answering is a mark in the week, not a failed job. The digest and the brief open with a note naming the unavailable vendors, how long each has been silent and the fetch error, because a vendor that is missing leaves no trace of itself in the incident list; the Telegram summary carries the same ages in one line. `collect` goes red only when more than `fail_threshold` of the sources are unreachable, and an archive gap is alerted without failing the run.
+A source that stops answering is a mark in the week, not a failed job. The digest and the brief open with a note naming the unavailable vendors, how long each has been silent and the fetch error, because a vendor that is missing leaves no trace of itself in the incident list; the Telegram summary carries the same ages in one line. Source outages alone turn `collect` red only when more than `fail_threshold` of the sources are unreachable, and an archive gap is alerted without failing the run.
 
 ## Running it
 
@@ -55,7 +55,7 @@ make cover build fmt      # the rest of the targets; make help lists them
 
 `collect` is the only thing that touches the network. `digest` reads the archive alone, so a week can be re-rendered with a different threshold or a different score without re-fetching anything.
 
-Both accept `-config`, `-data` and `-now` (RFC 3339); pinning the clock is what makes a run reproducible, and the tests rely on it. `digest` also takes `-week` and `-out`, and prints the rendered week to stdout with everything else on stderr, which is how the workflow learns which week it just built. `collect` also takes `-result` for separate source/canonical persistence status. It takes `-summary` for the commit message and `-warning` for the archive-gap alert, both written only when there is something to say.
+Both accept `-config`, `-data` and `-now` (RFC 3339); pinning the clock is what makes a run reproducible, and the tests rely on it. `digest` also takes `-week` and `-out`, and prints the rendered week to stdout with everything else on stderr, which is how the workflow learns which week it just built. `collect` also takes `-result` for separate source/canonical persistence status, diagnostics and the failed plan when available. Missing analysis counters mean reconciliation did not produce a plan, not zero conflicts. It takes `-summary` for the commit message and `-warning` for the archive-gap alert, both written only when there is something to say.
 
 Parser tests run offline against feed responses captured in `testdata/`. When a vendor changes its schema and a test fails, re-capture with `make testdata` instead of editing the golden by hand.
 
@@ -68,6 +68,8 @@ Parser tests run offline against feed responses captured in `testdata/`. When a 
 Both write to `main` and share a `concurrency: archive` group; if a push still loses a race, the job resyncs onto the new tip and re-runs itself. Collect merges upsert-only and digest reads only the archive, so the second pass lands exactly what the first one would have.
 
 `ci.yml` gates every push and pull request on `make lint`, `make test` and `make dedup-validate`, so the gate is `gofmt -l`, `go vet`, golangci-lint and `go test -race` — the same four checks a developer runs locally, from the same targets. The scheduled workflows call `make collect` and `make digest` for the same reason: the only thing CI adds is the git plumbing around them.
+
+The collect job summary lists timestamp warnings and blocking groups. Check the run's `collect-…` artifact for `result.json` and `summary.md` (14 days for warnings, 30 days for failures). A failed canonical commit also includes `plan.json`; review a fresh local plan before applying. Telegram reports new timestamp warnings only, compared with the last published canonical view. Resolved warnings appear only in the summary.
 
 All three need `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` as repository secrets for [notiflow](https://github.com/jtprogru/notiflow) notifications: the week's summary on Monday, a failure alert from either job, and a separate alert when `collect` finds the archive going stale. That last one matters more than it looks — a gap in the archive is silent damage, and the incidents that aged out of the feeds are gone for good.
 
@@ -121,7 +123,7 @@ source data even when reconciliation fails.
 
 Every multiplier is printed next to the row it produced, so the ordering can be explained without reading the code. An unresolved incident is measured against render time and marked `ongoing`.
 
-Closed records with contradictory vendor timestamps have unknown duration only after a pinned review decision. Their duration contribution to the score is zero, their original timestamps are preserved, and the digest shows a warning; zero contribution does not mean a zero-minute outage. Components with the same display name may have different vendor IDs, so their source multiplicity is retained.
+A single resolved Statuspage card with inverted dates gets unknown duration automatically only when its raw ID, status, onset (or creation fallback) and resolution confirm the normalized values. Merged, edited or ambiguous timelines still require review. Their duration contribution to the score is zero, their original timestamps are preserved, and the digest shows a warning; zero contribution does not mean a zero-minute outage. Components with the same display name may have different vendor IDs, so their source multiplicity is retained.
 
 The score sorts and suggests; it does not decide. Picking the incident of the week is an editorial call.
 

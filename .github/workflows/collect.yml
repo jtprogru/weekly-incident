@@ -33,6 +33,29 @@ jobs:
         id: collect
         run: bash scripts/collect-publish.sh
 
+      - name: Report collection and data quality
+        id: report
+        if: always() && steps.collect.outcome != 'skipped'
+        continue-on-error: true
+        env:
+          BASE: ${{ steps.collect.outputs.base }}
+          PUBLISHED: ${{ steps.collect.outputs.published }}
+          OUTCOME: ${{ steps.collect.outcome }}
+        run: python3 scripts/collect-report.py
+
+      - name: Retain diagnostics
+        if: always() && (steps.collect.outcome == 'failure' || steps.report.outputs.warnings == 'yes')
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
+        with:
+          name: collect-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            reports/collect/result.json
+            reports/collect/plan.json
+            reports/collect/summary.md
+          retention-days: ${{ steps.collect.outcome == 'failure' && 30 || 14 }}
+          if-no-files-found: warn
+
       - name: Notify on failure
         if: failure()
         uses: jtprogru/notiflow@v2
@@ -40,6 +63,26 @@ jobs:
           bot_token: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           chat_id: ${{ secrets.TELEGRAM_CHAT_ID }}
           status: failure
+          parse_mode: HTML
+          message: |
+            <b>Weekly Incident — collect failed</b>
+            ${{ steps.report.outputs.failure || 'Check the failed step in the run log.' }}
+            <a href="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}">Run log and diagnostics</a>
+
+      - name: Notify on new timestamp anomalies
+        if: success() && steps.report.outputs.alert != ''
+        uses: jtprogru/notiflow@v2
+        with:
+          bot_token: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          chat_id: ${{ secrets.TELEGRAM_CHAT_ID }}
+          status: success
+          notify_on: success
+          parse_mode: HTML
+          message: |
+            <b>Weekly Incident — new data quality warnings</b>
+            ${{ steps.report.outputs.alert }}
+            Duration unknown. Publication was not blocked.
+            <a href="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}">Run log and diagnostics</a>
 
       - name: Notify on archive gap
         if: success() && steps.collect.outputs.warning != ''

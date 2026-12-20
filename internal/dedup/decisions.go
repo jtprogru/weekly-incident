@@ -74,6 +74,12 @@ func (d Decisions) Active(records map[string]model.Incident) ([]Decision, error)
 		}
 		minMembers := 2
 		switch item.Type {
+		case "retire_duration_override":
+			if item.Supersedes == "" {
+				return nil, fmt.Errorf("%s must supersede a duration override", item.ID)
+			}
+			minMembers = 1
+			fallthrough
 		case "same_incident", "different_incident":
 			if item.Field != "" || item.Value != nil || len(item.ExpectedHashes) > 0 {
 				return nil, fmt.Errorf("unexpected override fields in %s", item.ID)
@@ -124,6 +130,9 @@ func (d Decisions) Active(records map[string]model.Incident) ([]Decision, error)
 		if !ok || prior.At.After(item.At) {
 			return nil, fmt.Errorf("invalid supersedes in %s", id)
 		}
+		if item.Type == "retire_duration_override" && (prior.Type != "field_override" || prior.Field != "duration_unknown" || !slices.Equal(item.Members, prior.Members)) {
+			return nil, fmt.Errorf("%s must retire a duration override for the same members", id)
+		}
 		if _, ok := superseded[item.Supersedes]; ok {
 			return nil, fmt.Errorf("multiple replacements for %s", item.Supersedes)
 		}
@@ -141,7 +150,7 @@ func (d Decisions) Active(records map[string]model.Incident) ([]Decision, error)
 	}
 	out := []Decision{}
 	for id, item := range byID {
-		if _, ok := superseded[id]; !ok {
+		if _, ok := superseded[id]; !ok && item.Type != "retire_duration_override" {
 			out = append(out, item)
 		}
 	}

@@ -75,18 +75,40 @@ func (s *statuspage) parse(b []byte) (Result, error) {
 	return res, nil
 }
 
+// started_at is the reported onset; created_at only dates the card.
+func (sp spIncident) onset() *time.Time {
+	if sp.StartedAt != nil {
+		return sp.StartedAt
+	}
+	return sp.CreatedAt
+}
+
+// StatuspageTimeWarning verifies the original card, not just the normalized dates.
+func StatuspageTimeWarning(in model.Incident) string {
+	var sp spIncident
+	if in.Status != model.StatusResolved || in.ResolvedAt == nil || in.ResolvedAt.IsZero() || !in.ResolvedAt.Before(in.StartedAt) {
+		return ""
+	}
+	if json.Unmarshal(in.Raw, &sp) != nil || sp.ID == "" || sp.ID != in.NativeID || model.ParseStatus(sp.Status) != in.Status {
+		return ""
+	}
+	start := sp.onset()
+	if start == nil || !start.Equal(in.StartedAt) || sp.ResolvedAt == nil || !sp.ResolvedAt.Equal(*in.ResolvedAt) {
+		return ""
+	}
+	if sp.StartedAt == nil {
+		return "resolved_before_created_fallback"
+	}
+	return "vendor_resolved_before_started"
+}
+
 func (s *statuspage) normalize(raw json.RawMessage, pageURL string) (model.Incident, error) {
 	var sp spIncident
 	if err := json.Unmarshal(raw, &sp); err != nil {
 		return model.Incident{}, err
 	}
 
-	// started_at is the real onset; created_at is when the vendor opened the
-	// record. Prefer the former, fall back to the latter.
-	started := sp.StartedAt
-	if started == nil {
-		started = sp.CreatedAt
-	}
+	started := sp.onset()
 	if started == nil {
 		return model.Incident{}, fmt.Errorf("incident %q: no started_at or created_at", sp.ID)
 	}
