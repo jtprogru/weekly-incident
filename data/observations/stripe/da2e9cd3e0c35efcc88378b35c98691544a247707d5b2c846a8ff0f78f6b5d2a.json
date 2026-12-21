@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "record": {
+    "key": "stripe/ywd6bttqkfcf",
+    "vendor": "stripe",
+    "native_id": "ywd6bttqkfcf",
+    "title": "Card payment failures in Mexico",
+    "url": "https://stspg.io/sn7zdsn01jb6",
+    "impact": "none",
+    "status": "resolved",
+    "started_at": "2026-12-15T16:34:15.331Z",
+    "resolved_at": "2026-12-15T19:39:06.201Z",
+    "duration_minutes": 184,
+    "components": [
+      "Global payments",
+      "Acquirers and payment methods"
+    ],
+    "updates": [
+      {
+        "native_id": "35twt7wgpz3b",
+        "status": "identified",
+        "body": "We’re currently seeing some card payments in Mexico fail, including Terminal, 3D Secure, and Installment payments. We’ve traced this to a partner outage and are rerouting eligible payments. This issue is external to Stripe. We will provide further updates once recovery is observed.",
+        "created_at": "2026-12-15T16:34:15.484Z"
+      },
+      {
+        "native_id": "sn1crq3lb0nh",
+        "status": "resolved",
+        "body": "From 11:45 UTC–16:25 UTC, we saw elevated card authorization errors in Mexico, including Terminal, 3D Secure, and Installment payments.  We rerouted eligible payments.  This was due to a Partner-side issue external to Stripe.  This issue is now resolved.",
+        "created_at": "2026-12-15T19:39:06.201Z"
+      }
+    ],
+    "first_seen_at": "0001-01-01T00:00:00Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2023-05-25T21:26:58.953Z",
+          "description": "Checkout, Elements, Connect, Payment Links, Terminal, 3DS, and more",
+          "group": false,
+          "group_id": null,
+          "id": "qcs5gg7rz4ps",
+          "name": "Global payments",
+          "only_show_if_degraded": false,
+          "page_id": "d5zv7xbys5v3",
+          "position": 2,
+          "showcase": false,
+          "start_date": "2023-05-25",
+          "status": "operational",
+          "updated_at": "2026-12-15T19:39:06.125Z"
+        },
+        {
+          "created_at": "2023-05-25T21:28:17.189Z",
+          "description": "Banks, card networks, and local payments",
+          "group": false,
+          "group_id": null,
+          "id": "glvywj51z2g9",
+          "name": "Acquirers and payment methods",
+          "only_show_if_degraded": false,
+          "page_id": "d5zv7xbys5v3",
+          "position": 6,
+          "showcase": false,
+          "start_date": "2023-05-25",
+          "status": "partial_outage",
+          "updated_at": "2026-12-21T13:25:05.278Z"
+        }
+      ],
+      "created_at": "2026-12-15T16:34:15.342Z",
+      "id": "ywd6bttqkfcf",
+      "impact": "none",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "qcs5gg7rz4ps",
+              "name": "Global payments",
+              "new_status": "operational",
+              "old_status": "partial_outage"
+            },
+            {
+              "code": "glvywj51z2g9",
+              "name": "Acquirers and payment methods",
+              "new_status": "operational",
+              "old_status": "partial_outage"
+            }
+          ],
+          "body": "From 11:45 UTC–16:25 UTC, we saw elevated card authorization errors in Mexico, including Terminal, 3D Secure, and Installment payments.  We rerouted eligible payments.  This was due to a Partner-side issue external to Stripe.  This issue is now resolved.",
+          "created_at": "2026-12-15T19:39:06.201Z",
+          "custom_tweet": null,
+          "deliver_notifications": false,
+          "display_at": "2026-12-15T19:39:06.201Z",
+          "id": "sn1crq3lb0nh",
+          "incident_id": "ywd6bttqkfcf",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-15T19:39:06.201Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "qcs5gg7rz4ps",
+              "name": "Global payments",
+              "new_status": "partial_outage",
+              "old_status": "operational"
+            },
+            {
+              "code": "glvywj51z2g9",
+              "name": "Acquirers and payment methods",
+              "new_status": "partial_outage",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We’re currently seeing some card payments in Mexico fail, including Terminal, 3D Secure, and Installment payments. We’ve traced this to a partner outage and are rerouting eligible payments. This issue is external to Stripe. We will provide further updates once recovery is observed.",
+          "created_at": "2026-12-15T16:34:15.484Z",
+          "custom_tweet": null,
+          "deliver_notifications": false,
+          "display_at": "2026-12-15T16:34:15.484Z",
+          "id": "35twt7wgpz3b",
+          "incident_id": "ywd6bttqkfcf",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-15T16:34:15.484Z"
+        }
+      ],
+      "monitoring_at": null,
+      "name": "Card payment failures in Mexico",
+      "page_id": "d5zv7xbys5v3",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-15T19:39:06.201Z",
+      "shortlink": "https://stspg.io/sn7zdsn01jb6",
+      "started_at": "2026-12-15T16:34:15.331Z",
+      "status": "resolved",
+      "updated_at": "2026-12-15T19:39:06.230Z"
+    }
+  }
+}

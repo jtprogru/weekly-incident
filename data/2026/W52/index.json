@@ -1,0 +1,166 @@
+{
+  "dedup": {
+    "rules_version": "identity-v1",
+    "source_records_total": 1,
+    "source_versions_total": 1,
+    "canonical_incidents_total": 1,
+    "merged_source_records_total": 0,
+    "pending_candidate_pairs": 0,
+    "conflicted_groups_total": 0
+  },
+  "week": "2026-W52",
+  "from": "2026-12-21T00:00:00Z",
+  "to": "2026-12-28T00:00:00Z",
+  "generated_at": "2026-12-21T13:40:29.026838734Z",
+  "sources": [
+    {
+      "last_success_at": "2026-12-21T13:40:29.026838734Z",
+      "vendor": "anthropic",
+      "ok": true,
+      "fetched_at": "2026-12-21T13:40:29.026838734Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-21T13:40:29.026838734Z",
+      "vendor": "atlassian",
+      "ok": true,
+      "fetched_at": "2026-12-21T13:40:29.026838734Z",
+      "incidents_seen": 34,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-21T13:40:29.026838734Z",
+      "vendor": "aws",
+      "ok": true,
+      "fetched_at": "2026-12-21T13:40:29.026838734Z",
+      "incidents_seen": 6,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-21T13:40:29.026838734Z",
+      "vendor": "circleci",
+      "ok": true,
+      "fetched_at": "2026-12-21T13:40:29.026838734Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-21T13:40:29.026838734Z",
+      "vendor": "cloudflare",
+      "ok": true,
+      "fetched_at": "2026-12-21T13:40:29.026838734Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-10-29T11:52:25.981929879Z",
+      "vendor": "datadog",
+      "ok": false,
+      "error": "GET https://status.datadoghq.com/api/v2/incidents.json: status 403",
+      "fetched_at": "2026-12-21T13:40:29.026838734Z",
+      "incidents_seen": 0,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-21T13:40:29.026838734Z",
+      "vendor": "digitalocean",
+      "ok": true,
+      "fetched_at": "2026-12-21T13:40:29.026838734Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-21T13:40:29.026838734Z",
+      "vendor": "gcp",
+      "ok": true,
+      "fetched_at": "2026-12-21T13:40:29.026838734Z",
+      "incidents_seen": 8,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-21T13:40:29.026838734Z",
+      "vendor": "github",
+      "ok": true,
+      "fetched_at": "2026-12-21T13:40:29.026838734Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-21T13:40:29.026838734Z",
+      "vendor": "grafana",
+      "ok": true,
+      "fetched_at": "2026-12-21T13:40:29.026838734Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-21T13:40:29.026838734Z",
+      "vendor": "openai",
+      "ok": true,
+      "fetched_at": "2026-12-21T13:40:29.026838734Z",
+      "incidents_seen": 25,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-21T13:40:29.026838734Z",
+      "vendor": "slack",
+      "ok": true,
+      "fetched_at": "2026-12-21T13:40:29.026838734Z",
+      "incidents_seen": 15,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-21T13:40:29.026838734Z",
+      "vendor": "stripe",
+      "ok": true,
+      "fetched_at": "2026-12-21T13:40:29.026838734Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-10-29T11:52:25.981929879Z",
+      "vendor": "yandexcloud",
+      "ok": false,
+      "error": "GET https://status.cloud.yandex.ru/api/incidents?lang=en\u0026page=4: status 403",
+      "fetched_at": "2026-12-21T13:40:29.026838734Z",
+      "incidents_seen": 0,
+      "parse_errors": 0
+    }
+  ],
+  "incidents": [
+    {
+      "canonical": {
+        "id": "ci-624728a5c5881e3750045c53",
+        "sources": [
+          {
+            "key": "stripe/flmqk6qgs9wp",
+            "path": "2026/W52/stripe.json",
+            "url": "https://stspg.io/4d67gsp4mmbv"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-624728a5c5881e3750045c53",
+      "vendor": "stripe",
+      "title": "Elevated Swish errors",
+      "url": "https://stspg.io/4d67gsp4mmbv",
+      "impact": "none",
+      "status": "monitoring",
+      "started_at": "2026-12-21T13:25:05.205Z",
+      "ongoing": true,
+      "components": [
+        "Acquirers and payment methods"
+      ],
+      "score": {
+        "value": 18,
+        "duration_minutes": 15,
+        "components": 1,
+        "vendor_weight": 1.2
+      },
+      "above_threshold": false
+    }
+  ]
+}
