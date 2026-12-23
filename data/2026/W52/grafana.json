@@ -127,5 +127,198 @@
       "status": "resolved",
       "updated_at": "2026-12-22T00:46:34.010Z"
     }
+  },
+  {
+    "key": "grafana/xrkw99dxbf5d",
+    "vendor": "grafana",
+    "native_id": "xrkw99dxbf5d",
+    "title": "Delayed personal notifications in IRM (prod-eu-west-0)",
+    "url": "https://stspg.io/5y6n64n59qr9",
+    "impact": "minor",
+    "status": "monitoring",
+    "started_at": "2026-12-23T09:26:43.816Z",
+    "components": [
+      "Incident Management and Response (IRM)",
+      "GCP Belgium - prod-eu-west-0"
+    ],
+    "updates": [
+      {
+        "native_id": "jfr9plz9fws2",
+        "status": "identified",
+        "body": "We are investigating delays to personal notifications and escalations in Grafana IRM in the prod-eu-west-0 region.\n\nStarting at approximately 08:00 UTC, a high volume of alerts from a single stack caused Microsoft Teams notification traffic to exceed rate limits and created a backlog. Between approximately 08:01 and 08:23 UTC, personal notifications and escalations were delayed by around one minute for some customers. Processing has since returned to normal.\n\nWe have not confirmed any permanent notification loss, and we have not seen ongoing impact to other customers. We are working to clear the backlog and continuing to monitor notification delivery.\n\nWe will continue to asses and updated accordingly.",
+        "created_at": "2026-12-23T09:26:43.982Z"
+      },
+      {
+        "native_id": "7yhlll09dbpl",
+        "status": "identified",
+        "body": "We are continuing to work on a backlog of notification retries in Grafana IRM in the prod-eu-west-0 region",
+        "created_at": "2026-12-23T10:35:44.025Z"
+      },
+      {
+        "native_id": "w2yy3f5g7pkc",
+        "status": "monitoring",
+        "body": "General alert notification and escalation processing is operating normally. We continue to observe delays affecting some Microsoft Teams notifications and updates to existing Teams alert messages.\n\nThe backlog is gradually decreasing, and we are continuing to monitor recovery. We have not confirmed any permanent notification loss.",
+        "created_at": "2026-12-23T11:40:15.176Z"
+      },
+      {
+        "native_id": "4yh9whnhm96k",
+        "status": "monitoring",
+        "body": "There are no changes since our last update. General alert notification and escalation processing continues to operate normally. We continue to observe delays affecting some Microsoft Teams notifications and updates to existing Teams alert messages.\n\nThe backlog is gradually decreasing, and we are continuing to monitor recovery. We have not confirmed any permanent notification loss.\n\nWe will continue to asses and update accordingly.",
+        "created_at": "2026-12-23T12:46:46.978Z"
+      }
+    ],
+    "first_seen_at": "2026-12-23T12:47:12.703818911Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2024-03-25T16:09:00.130Z",
+          "description": "Former Grafana Incident and Grafana OnCall",
+          "group": false,
+          "group_id": null,
+          "id": "1mxpk7q1bkb6",
+          "name": "Incident Management and Response (IRM)",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 17,
+          "showcase": false,
+          "start_date": "2024-03-25",
+          "status": "degraded_performance",
+          "updated_at": "2026-12-23T09:26:43.880Z"
+        },
+        {
+          "created_at": "2023-03-01T23:31:21.570Z",
+          "description": null,
+          "group": false,
+          "group_id": "y8nfqvv7w562",
+          "id": "c66zgq8xld33",
+          "name": "GCP Belgium - prod-eu-west-0",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 35,
+          "showcase": false,
+          "start_date": "2023-03-01",
+          "status": "degraded_performance",
+          "updated_at": "2026-12-23T09:26:43.906Z"
+        }
+      ],
+      "created_at": "2026-12-23T09:26:43.828Z",
+      "id": "xrkw99dxbf5d",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "c66zgq8xld33",
+              "name": "Grafana - GCP Belgium - prod-eu-west-0",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "1mxpk7q1bkb6",
+              "name": "Incident Management and Response (IRM)",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "There are no changes since our last update. General alert notification and escalation processing continues to operate normally. We continue to observe delays affecting some Microsoft Teams notifications and updates to existing Teams alert messages.\n\nThe backlog is gradually decreasing, and we are continuing to monitor recovery. We have not confirmed any permanent notification loss.\n\nWe will continue to asses and update accordingly.",
+          "created_at": "2026-12-23T12:46:46.978Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-23T12:46:46.978Z",
+          "id": "4yh9whnhm96k",
+          "incident_id": "xrkw99dxbf5d",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-23T12:46:46.978Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "c66zgq8xld33",
+              "name": "Grafana - GCP Belgium - prod-eu-west-0",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "1mxpk7q1bkb6",
+              "name": "Incident Management and Response (IRM)",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "General alert notification and escalation processing is operating normally. We continue to observe delays affecting some Microsoft Teams notifications and updates to existing Teams alert messages.\n\nThe backlog is gradually decreasing, and we are continuing to monitor recovery. We have not confirmed any permanent notification loss.",
+          "created_at": "2026-12-23T11:40:15.176Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-23T11:40:15.176Z",
+          "id": "w2yy3f5g7pkc",
+          "incident_id": "xrkw99dxbf5d",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-23T11:40:15.176Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "c66zgq8xld33",
+              "name": "Grafana - GCP Belgium - prod-eu-west-0",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            },
+            {
+              "code": "1mxpk7q1bkb6",
+              "name": "Incident Management and Response (IRM)",
+              "new_status": "degraded_performance",
+              "old_status": "degraded_performance"
+            }
+          ],
+          "body": "We are continuing to work on a backlog of notification retries in Grafana IRM in the prod-eu-west-0 region",
+          "created_at": "2026-12-23T10:35:44.025Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-23T10:35:44.025Z",
+          "id": "7yhlll09dbpl",
+          "incident_id": "xrkw99dxbf5d",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-23T10:35:44.025Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "c66zgq8xld33",
+              "name": "Grafana - GCP Belgium - prod-eu-west-0",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            },
+            {
+              "code": "1mxpk7q1bkb6",
+              "name": "Incident Management and Response (IRM)",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "We are investigating delays to personal notifications and escalations in Grafana IRM in the prod-eu-west-0 region.\n\nStarting at approximately 08:00 UTC, a high volume of alerts from a single stack caused Microsoft Teams notification traffic to exceed rate limits and created a backlog. Between approximately 08:01 and 08:23 UTC, personal notifications and escalations were delayed by around one minute for some customers. Processing has since returned to normal.\n\nWe have not confirmed any permanent notification loss, and we have not seen ongoing impact to other customers. We are working to clear the backlog and continuing to monitor notification delivery.\n\nWe will continue to asses and updated accordingly.",
+          "created_at": "2026-12-23T09:26:43.982Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-23T09:26:43.982Z",
+          "id": "jfr9plz9fws2",
+          "incident_id": "xrkw99dxbf5d",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-23T09:26:43.982Z"
+        }
+      ],
+      "monitoring_at": "2026-12-23T11:40:15.176Z",
+      "name": "Delayed personal notifications in IRM (prod-eu-west-0)",
+      "page_id": "6r99zhljywjf",
+      "reminder_intervals": null,
+      "resolved_at": null,
+      "shortlink": "https://stspg.io/5y6n64n59qr9",
+      "started_at": "2026-12-23T09:26:43.816Z",
+      "status": "monitoring",
+      "updated_at": "2026-12-23T12:46:46.980Z"
+    }
   }
 ]
