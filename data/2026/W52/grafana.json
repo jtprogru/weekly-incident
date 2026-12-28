@@ -426,24 +426,111 @@
     "title": "Degraded Metrics (Mimir) query performance in GCP us-central1",
     "url": "https://stspg.io/0w13cdhxgw57",
     "impact": "none",
-    "status": "investigating",
+    "status": "resolved",
     "started_at": "2026-12-27T11:30:17.873Z",
-    "components": [],
+    "resolved_at": "2026-12-27T17:39:39.805Z",
+    "duration_minutes": 369,
+    "components": [
+      "GCP US Central - prod-us-central-0: Querying",
+      "GCP US Central - prod-us-central-5: Querying"
+    ],
     "updates": [
       {
         "native_id": "ptsj6m3f0cs1",
         "status": "investigating",
         "body": "We are investigating an issue affecting the read path of Grafana Cloud Metrics (Mimir) for stacks hosted in the prod-us-central-0 and prod-us-central-5 clusters (GCP us-central1)",
         "created_at": "2026-12-27T11:30:17.943Z"
+      },
+      {
+        "native_id": "323rgj6vk7x6",
+        "status": "monitoring",
+        "body": "The issue affecting Grafana Cloud in the prod-us-central-0 and prod-us-central-5 clusters (GCP us-central1) has been resolved. We are now monitoring to confirm that service remains stable.\n\nThe issue was caused by a problem with our cloud provider's infrastructure, which led to temporary unavailability of some services in the region.",
+        "created_at": "2026-12-27T12:19:32.647Z"
+      },
+      {
+        "native_id": "bh34jz07706j",
+        "status": "resolved",
+        "body": "This incident has been resolved. Thank you for your patience.",
+        "created_at": "2026-12-27T17:39:39.805Z"
       }
     ],
     "first_seen_at": "2026-12-27T12:14:13.416410115Z",
     "raw": {
-      "components": [],
+      "components": [
+        {
+          "created_at": "2019-04-10T08:43:51.752Z",
+          "description": null,
+          "group": false,
+          "group_id": "lw2vgyyz3mxd",
+          "id": "jhc34sjt42wd",
+          "name": "GCP US Central - prod-us-central-0: Querying",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 44,
+          "showcase": false,
+          "start_date": null,
+          "status": "operational",
+          "updated_at": "2026-12-01T12:32:44.664Z"
+        },
+        {
+          "created_at": "2025-08-07T05:27:53.431Z",
+          "description": null,
+          "group": false,
+          "group_id": "lw2vgyyz3mxd",
+          "id": "cp7lzhn0jrgw",
+          "name": "GCP US Central - prod-us-central-5: Querying",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 46,
+          "showcase": false,
+          "start_date": "2025-08-07",
+          "status": "operational",
+          "updated_at": "2026-12-10T21:14:58.345Z"
+        }
+      ],
       "created_at": "2026-12-27T11:30:17.879Z",
       "id": "9sp0djzgpxms",
       "impact": "none",
       "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "jhc34sjt42wd",
+              "name": "Metrics - GCP US Central - prod-us-central-0: Querying",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "cp7lzhn0jrgw",
+              "name": "Metrics - GCP US Central - prod-us-central-5: Querying",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "This incident has been resolved. Thank you for your patience.",
+          "created_at": "2026-12-27T17:39:39.805Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-27T17:39:39.805Z",
+          "id": "bh34jz07706j",
+          "incident_id": "9sp0djzgpxms",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-27T17:39:39.805Z"
+        },
+        {
+          "affected_components": null,
+          "body": "The issue affecting Grafana Cloud in the prod-us-central-0 and prod-us-central-5 clusters (GCP us-central1) has been resolved. We are now monitoring to confirm that service remains stable.\n\nThe issue was caused by a problem with our cloud provider's infrastructure, which led to temporary unavailability of some services in the region.",
+          "created_at": "2026-12-27T12:19:32.647Z",
+          "custom_tweet": null,
+          "deliver_notifications": false,
+          "display_at": "2026-12-27T12:19:32.647Z",
+          "id": "323rgj6vk7x6",
+          "incident_id": "9sp0djzgpxms",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-27T12:19:32.647Z"
+        },
         {
           "affected_components": null,
           "body": "We are investigating an issue affecting the read path of Grafana Cloud Metrics (Mimir) for stacks hosted in the prod-us-central-0 and prod-us-central-5 clusters (GCP us-central1)",
@@ -458,15 +545,15 @@
           "updated_at": "2026-12-27T11:30:17.943Z"
         }
       ],
-      "monitoring_at": null,
+      "monitoring_at": "2026-12-27T12:19:32.647Z",
       "name": "Degraded Metrics (Mimir) query performance in GCP us-central1",
       "page_id": "6r99zhljywjf",
       "reminder_intervals": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-27T17:39:39.805Z",
       "shortlink": "https://stspg.io/0w13cdhxgw57",
       "started_at": "2026-12-27T11:30:17.873Z",
-      "status": "investigating",
-      "updated_at": "2026-12-27T11:30:17.945Z"
+      "status": "resolved",
+      "updated_at": "2026-12-27T17:39:39.826Z"
     }
   },
   {
@@ -476,24 +563,111 @@
     "title": "Elevated errors on Logs (Loki) queries in GCP us-central1",
     "url": "https://stspg.io/dl0c2g5x31bd",
     "impact": "none",
-    "status": "investigating",
+    "status": "resolved",
     "started_at": "2026-12-27T11:33:12.987Z",
-    "components": [],
+    "resolved_at": "2026-12-27T17:40:25.992Z",
+    "duration_minutes": 367,
+    "components": [
+      "GCP US Central - prod-us-central-0",
+      "GCP US Central - prod-us-central-5"
+    ],
     "updates": [
       {
         "native_id": "g0n1nd3kttmn",
         "status": "investigating",
         "body": "We are investigating an issue affecting the read path of Grafana Cloud Logs (Loki) in the prod-us-central-0 and prod-us-central-5 clusters (GCP us-central1).",
         "created_at": "2026-12-27T11:33:13.17Z"
+      },
+      {
+        "native_id": "75t631xm1vgr",
+        "status": "monitoring",
+        "body": "The issue affecting Grafana Cloud Logs (Loki) in the prod-us-central-0 and prod-us-central-5 clusters (GCP us-central1) has been resolved and we are monitoring to confirm that service remains stable.\n\nThe incident was caused by excessive disk latency resulting from an incident with our cloud provider. It affected the read path and parts of the write path.",
+        "created_at": "2026-12-27T12:23:18.553Z"
+      },
+      {
+        "native_id": "htwxfwf73tvj",
+        "status": "resolved",
+        "body": "This incident has been resolved. Thank you for your patience.",
+        "created_at": "2026-12-27T17:40:25.992Z"
       }
     ],
     "first_seen_at": "2026-12-27T12:14:13.416410115Z",
     "raw": {
-      "components": [],
+      "components": [
+        {
+          "created_at": "2019-12-10T22:16:56.701Z",
+          "description": null,
+          "group": false,
+          "group_id": "r8qj089qzgy1",
+          "id": "l72f5c7651n5",
+          "name": "GCP US Central - prod-us-central-0",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 26,
+          "showcase": false,
+          "start_date": null,
+          "status": "operational",
+          "updated_at": "2026-12-08T06:40:10.088Z"
+        },
+        {
+          "created_at": "2024-07-16T13:33:08.758Z",
+          "description": null,
+          "group": false,
+          "group_id": "r8qj089qzgy1",
+          "id": "98skfgrdgchf",
+          "name": "GCP US Central - prod-us-central-5",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 27,
+          "showcase": false,
+          "start_date": "2024-07-16",
+          "status": "operational",
+          "updated_at": "2026-12-11T11:12:29.320Z"
+        }
+      ],
       "created_at": "2026-12-27T11:33:13.087Z",
       "id": "xgk515f2kxc3",
       "impact": "none",
       "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "l72f5c7651n5",
+              "name": "Logs - GCP US Central - prod-us-central-0",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "98skfgrdgchf",
+              "name": "Logs - GCP US Central - prod-us-central-5",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "This incident has been resolved. Thank you for your patience.",
+          "created_at": "2026-12-27T17:40:25.992Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-27T17:40:25.992Z",
+          "id": "htwxfwf73tvj",
+          "incident_id": "xgk515f2kxc3",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-27T17:40:25.992Z"
+        },
+        {
+          "affected_components": null,
+          "body": "The issue affecting Grafana Cloud Logs (Loki) in the prod-us-central-0 and prod-us-central-5 clusters (GCP us-central1) has been resolved and we are monitoring to confirm that service remains stable.\n\nThe incident was caused by excessive disk latency resulting from an incident with our cloud provider. It affected the read path and parts of the write path.",
+          "created_at": "2026-12-27T12:23:18.553Z",
+          "custom_tweet": null,
+          "deliver_notifications": false,
+          "display_at": "2026-12-27T12:23:18.553Z",
+          "id": "75t631xm1vgr",
+          "incident_id": "xgk515f2kxc3",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-27T12:23:18.553Z"
+        },
         {
           "affected_components": null,
           "body": "We are investigating an issue affecting the read path of Grafana Cloud Logs (Loki) in the prod-us-central-0 and prod-us-central-5 clusters (GCP us-central1).",
@@ -508,15 +682,15 @@
           "updated_at": "2026-12-27T11:33:13.170Z"
         }
       ],
-      "monitoring_at": null,
+      "monitoring_at": "2026-12-27T12:23:18.553Z",
       "name": "Elevated errors on Logs (Loki) queries in GCP us-central1",
       "page_id": "6r99zhljywjf",
       "reminder_intervals": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-27T17:40:25.992Z",
       "shortlink": "https://stspg.io/dl0c2g5x31bd",
       "started_at": "2026-12-27T11:33:12.987Z",
-      "status": "investigating",
-      "updated_at": "2026-12-27T11:33:13.172Z"
+      "status": "resolved",
+      "updated_at": "2026-12-27T17:40:26.015Z"
     }
   }
 ]

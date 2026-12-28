@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "record": {
+    "key": "grafana/9sp0djzgpxms",
+    "vendor": "grafana",
+    "native_id": "9sp0djzgpxms",
+    "title": "Degraded Metrics (Mimir) query performance in GCP us-central1",
+    "url": "https://stspg.io/0w13cdhxgw57",
+    "impact": "none",
+    "status": "resolved",
+    "started_at": "2026-12-27T11:30:17.873Z",
+    "resolved_at": "2026-12-27T17:39:39.805Z",
+    "duration_minutes": 369,
+    "components": [
+      "GCP US Central - prod-us-central-0: Querying",
+      "GCP US Central - prod-us-central-5: Querying"
+    ],
+    "updates": [
+      {
+        "native_id": "ptsj6m3f0cs1",
+        "status": "investigating",
+        "body": "We are investigating an issue affecting the read path of Grafana Cloud Metrics (Mimir) for stacks hosted in the prod-us-central-0 and prod-us-central-5 clusters (GCP us-central1)",
+        "created_at": "2026-12-27T11:30:17.943Z"
+      },
+      {
+        "native_id": "323rgj6vk7x6",
+        "status": "monitoring",
+        "body": "The issue affecting Grafana Cloud in the prod-us-central-0 and prod-us-central-5 clusters (GCP us-central1) has been resolved. We are now monitoring to confirm that service remains stable.\n\nThe issue was caused by a problem with our cloud provider's infrastructure, which led to temporary unavailability of some services in the region.",
+        "created_at": "2026-12-27T12:19:32.647Z"
+      },
+      {
+        "native_id": "bh34jz07706j",
+        "status": "resolved",
+        "body": "This incident has been resolved. Thank you for your patience.",
+        "created_at": "2026-12-27T17:39:39.805Z"
+      }
+    ],
+    "first_seen_at": "0001-01-01T00:00:00Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2019-04-10T08:43:51.752Z",
+          "description": null,
+          "group": false,
+          "group_id": "lw2vgyyz3mxd",
+          "id": "jhc34sjt42wd",
+          "name": "GCP US Central - prod-us-central-0: Querying",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 44,
+          "showcase": false,
+          "start_date": null,
+          "status": "operational",
+          "updated_at": "2026-12-01T12:32:44.664Z"
+        },
+        {
+          "created_at": "2025-08-07T05:27:53.431Z",
+          "description": null,
+          "group": false,
+          "group_id": "lw2vgyyz3mxd",
+          "id": "cp7lzhn0jrgw",
+          "name": "GCP US Central - prod-us-central-5: Querying",
+          "only_show_if_degraded": false,
+          "page_id": "6r99zhljywjf",
+          "position": 46,
+          "showcase": false,
+          "start_date": "2025-08-07",
+          "status": "operational",
+          "updated_at": "2026-12-10T21:14:58.345Z"
+        }
+      ],
+      "created_at": "2026-12-27T11:30:17.879Z",
+      "id": "9sp0djzgpxms",
+      "impact": "none",
+      "incident_updates": [
+        {
+          "affected_components": [
+            {
+              "code": "jhc34sjt42wd",
+              "name": "Metrics - GCP US Central - prod-us-central-0: Querying",
+              "new_status": "operational",
+              "old_status": "operational"
+            },
+            {
+              "code": "cp7lzhn0jrgw",
+              "name": "Metrics - GCP US Central - prod-us-central-5: Querying",
+              "new_status": "operational",
+              "old_status": "operational"
+            }
+          ],
+          "body": "This incident has been resolved. Thank you for your patience.",
+          "created_at": "2026-12-27T17:39:39.805Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-27T17:39:39.805Z",
+          "id": "bh34jz07706j",
+          "incident_id": "9sp0djzgpxms",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-27T17:39:39.805Z"
+        },
+        {
+          "affected_components": null,
+          "body": "The issue affecting Grafana Cloud in the prod-us-central-0 and prod-us-central-5 clusters (GCP us-central1) has been resolved. We are now monitoring to confirm that service remains stable.\n\nThe issue was caused by a problem with our cloud provider's infrastructure, which led to temporary unavailability of some services in the region.",
+          "created_at": "2026-12-27T12:19:32.647Z",
+          "custom_tweet": null,
+          "deliver_notifications": false,
+          "display_at": "2026-12-27T12:19:32.647Z",
+          "id": "323rgj6vk7x6",
+          "incident_id": "9sp0djzgpxms",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-27T12:19:32.647Z"
+        },
+        {
+          "affected_components": null,
+          "body": "We are investigating an issue affecting the read path of Grafana Cloud Metrics (Mimir) for stacks hosted in the prod-us-central-0 and prod-us-central-5 clusters (GCP us-central1)",
+          "created_at": "2026-12-27T11:30:17.943Z",
+          "custom_tweet": null,
+          "deliver_notifications": false,
+          "display_at": "2026-12-27T11:30:17.943Z",
+          "id": "ptsj6m3f0cs1",
+          "incident_id": "9sp0djzgpxms",
+          "status": "investigating",
+          "tweet_id": null,
+          "updated_at": "2026-12-27T11:30:17.943Z"
+        }
+      ],
+      "monitoring_at": "2026-12-27T12:19:32.647Z",
+      "name": "Degraded Metrics (Mimir) query performance in GCP us-central1",
+      "page_id": "6r99zhljywjf",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-27T17:39:39.805Z",
+      "shortlink": "https://stspg.io/0w13cdhxgw57",
+      "started_at": "2026-12-27T11:30:17.873Z",
+      "status": "resolved",
+      "updated_at": "2026-12-27T17:39:39.826Z"
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "dedup": {
+    "rules_version": "identity-v1",
+    "source_records_total": 2,
+    "source_versions_total": 2,
+    "canonical_incidents_total": 2,
+    "merged_source_records_total": 0,
+    "pending_candidate_pairs": 0,
+    "conflicted_groups_total": 0
+  },
+  "week": "2026-W53",
+  "from": "2026-12-28T00:00:00Z",
+  "to": "2027-01-04T00:00:00Z",
+  "generated_at": "2026-12-28T14:57:25.314470127Z",
+  "sources": [
+    {
+      "last_success_at": "2026-12-28T14:57:25.314470127Z",
+      "vendor": "anthropic",
+      "ok": true,
+      "fetched_at": "2026-12-28T14:57:25.314470127Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-28T14:57:25.314470127Z",
+      "vendor": "atlassian",
+      "ok": true,
+      "fetched_at": "2026-12-28T14:57:25.314470127Z",
+      "incidents_seen": 34,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-28T14:57:25.314470127Z",
+      "vendor": "aws",
+      "ok": true,
+      "fetched_at": "2026-12-28T14:57:25.314470127Z",
+      "incidents_seen": 7,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-28T14:57:25.314470127Z",
+      "vendor": "circleci",
+      "ok": true,
+      "fetched_at": "2026-12-28T14:57:25.314470127Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-28T14:57:25.314470127Z",
+      "vendor": "cloudflare",
+      "ok": true,
+      "fetched_at": "2026-12-28T14:57:25.314470127Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-10-29T11:52:25.981929879Z",
+      "vendor": "datadog",
+      "ok": false,
+      "error": "GET https://status.datadoghq.com/api/v2/incidents.json: status 403",
+      "fetched_at": "2026-12-28T14:57:25.314470127Z",
+      "incidents_seen": 0,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-28T14:57:25.314470127Z",
+      "vendor": "digitalocean",
+      "ok": true,
+      "fetched_at": "2026-12-28T14:57:25.314470127Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-28T14:57:25.314470127Z",
+      "vendor": "gcp",
+      "ok": true,
+      "fetched_at": "2026-12-28T14:57:25.314470127Z",
+      "incidents_seen": 8,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-28T14:57:25.314470127Z",
+      "vendor": "github",
+      "ok": true,
+      "fetched_at": "2026-12-28T14:57:25.314470127Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-28T14:57:25.314470127Z",
+      "vendor": "grafana",
+      "ok": true,
+      "fetched_at": "2026-12-28T14:57:25.314470127Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-28T14:57:25.314470127Z",
+      "vendor": "openai",
+      "ok": true,
+      "fetched_at": "2026-12-28T14:57:25.314470127Z",
+      "incidents_seen": 25,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-28T14:57:25.314470127Z",
+      "vendor": "slack",
+      "ok": true,
+      "fetched_at": "2026-12-28T14:57:25.314470127Z",
+      "incidents_seen": 14,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-12-28T14:57:25.314470127Z",
+      "vendor": "stripe",
+      "ok": true,
+      "fetched_at": "2026-12-28T14:57:25.314470127Z",
+      "incidents_seen": 50,
+      "parse_errors": 0
+    },
+    {
+      "last_success_at": "2026-10-29T11:52:25.981929879Z",
+      "vendor": "yandexcloud",
+      "ok": false,
+      "error": "GET https://status.cloud.yandex.ru/api/incidents?lang=en\u0026page=4: status 403",
+      "fetched_at": "2026-12-28T14:57:25.314470127Z",
+      "incidents_seen": 0,
+      "parse_errors": 0
+    }
+  ],
+  "incidents": [
+    {
+      "canonical": {
+        "id": "ci-4193d5f9a9d86ac80a2282cd",
+        "sources": [
+          {
+            "key": "stripe/s9nh66lwmn08",
+            "path": "2026/W53/stripe.json",
+            "url": "https://stspg.io/kn2v0g9pbtyr"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "vendor_reported",
+        "warnings": []
+      },
+      "key": "ci-4193d5f9a9d86ac80a2282cd",
+      "vendor": "stripe",
+      "title": "PromptPay payment processing disruption",
+      "url": "https://stspg.io/kn2v0g9pbtyr",
+      "impact": "none",
+      "status": "identified",
+      "started_at": "2026-12-28T12:43:33.105Z",
+      "ongoing": true,
+      "components": [
+        "Acquirers and payment methods"
+      ],
+      "score": {
+        "value": 159.6,
+        "duration_minutes": 133,
+        "components": 1,
+        "vendor_weight": 1.2
+      },
+      "above_threshold": true
+    },
+    {
+      "canonical": {
+        "id": "ci-9cfcf4185a8170ae51af4e9a",
+        "sources": [
+          {
+            "key": "aws/083b254f17b3c8d2",
+            "path": "2026/W53/aws.json",
+            "url": "https://health.aws.amazon.com/health/status"
+          }
+        ],
+        "reasons": [],
+        "start_quality": "first_observed_update",
+        "warnings": [
+          "AWS onset is the first observed message, not a verified impact start"
+        ]
+      },
+      "key": "ci-9cfcf4185a8170ae51af4e9a",
+      "vendor": "aws",
+      "title": "Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+      "url": "https://health.aws.amazon.com/health/status",
+      "impact": "unknown",
+      "status": "investigating",
+      "started_at": "2026-12-28T14:14:43Z",
+      "ongoing": true,
+      "components": [
+        "connect-eu-central-1"
+      ],
+      "score": {
+        "value": 84,
+        "duration_minutes": 42,
+        "components": 1,
+        "vendor_weight": 2
+      },
+      "above_threshold": false
+    }
+  ]
+}
