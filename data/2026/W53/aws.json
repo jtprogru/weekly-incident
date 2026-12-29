@@ -6,8 +6,10 @@
     "title": "Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
     "url": "https://health.aws.amazon.com/health/status",
     "impact": "unknown",
-    "status": "investigating",
+    "status": "resolved",
     "started_at": "2026-12-28T14:14:43Z",
+    "resolved_at": "2026-12-28T15:46:36Z",
+    "duration_minutes": 91,
     "components": [
       "connect-eu-central-1"
     ],
@@ -17,6 +19,18 @@
         "status": "investigating",
         "body": "We are investigating an issue with Real-Time Metrics in the EU-CENTRAL-1 Region. Starting at 5:05 AM PST, some customers may see agent and queue counts displayed as zero in Real-Time Metrics reports, and real-time metrics data retrieved via API may be inaccurate. Flows that use real-time queue metrics, such as checks for agent availability or the number of contacts in queue, may route contacts differently than expected. We are actively working to resolve the issue and will provide an update by 7:30 AM PST, or sooner if we have additional information to share.",
         "created_at": "2026-12-28T14:14:43Z"
+      },
+      {
+        "native_id": "https://status.aws.amazon.com/#connect-eu-central-1_1798471159",
+        "status": "investigating",
+        "body": "We are seeing early signs of recovery for the Real-Time Metrics issue in the EU-CENTRAL-1 Region. We will provide you with another update by 7:45 AM PST or sooner if we have additional information to share.",
+        "created_at": "2026-12-28T15:19:19Z"
+      },
+      {
+        "native_id": "https://status.aws.amazon.com/#connect-eu-central-1_1798472796",
+        "status": "resolved",
+        "body": "Between 12:30 AM and 6:56 AM PST, we experienced an issue that caused agent and queue counts to be displayed as zero in Real-Time Metrics reports and Real-Time Metrics data retrieved via API to be inaccurate in the EU-CENTRAL-1 Region. During this time, flows that use real-time queue metrics, such as checks for agent availability or the number of contacts in a queue, may have routed contacts differently than expected, and historical metrics reports were delayed. Outbound campaigns may also have failed to place calls. Previously, we indicated that impact started at 5:05 AM, however, further investigation showed that impact began earlier, at 12:30 AM. We identified the issue as originating in a subsystem responsible for processing agent and contact events and applied a mitigation that restored normal event processing. As of 6:56 AM, Real-Time Metrics, historical metrics, and flows that use real-time queue metrics are operating normally. We are now redriving the remaining conversational analytics data, and customers may see missing conversational analytics reports for contacts handled during the impact window until the redrive completes, after which the data will become available automatically. We will provide an update by 9:30 AM PST, or sooner if we have additional information to share.",
+        "created_at": "2026-12-28T15:46:36Z"
       }
     ],
     "first_seen_at": "2026-12-28T14:57:25.314470127Z",
@@ -27,6 +41,53 @@
         "link": "https://status.aws.amazon.com/",
         "pub_date": "Mon, 28 Dec 2026 06:14:43 PST",
         "title": "Service impact: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region"
+      },
+      {
+        "description": "We are seeing early signs of recovery for the Real-Time Metrics issue in the EU-CENTRAL-1 Region. We will provide you with another update by 7:45 AM PST or sooner if we have additional information to share.",
+        "guid": "https://status.aws.amazon.com/#connect-eu-central-1_1798471159",
+        "link": "https://status.aws.amazon.com/",
+        "pub_date": "Mon, 28 Dec 2026 07:19:19 PST",
+        "title": "Service impact: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region"
+      },
+      {
+        "description": "Between 12:30 AM and 6:56 AM PST, we experienced an issue that caused agent and queue counts to be displayed as zero in Real-Time Metrics reports and Real-Time Metrics data retrieved via API to be inaccurate in the EU-CENTRAL-1 Region. During this time, flows that use real-time queue metrics, such as checks for agent availability or the number of contacts in a queue, may have routed contacts differently than expected, and historical metrics reports were delayed. Outbound campaigns may also have failed to place calls. Previously, we indicated that impact started at 5:05 AM, however, further investigation showed that impact began earlier, at 12:30 AM. We identified the issue as originating in a subsystem responsible for processing agent and contact events and applied a mitigation that restored normal event processing. As of 6:56 AM, Real-Time Metrics, historical metrics, and flows that use real-time queue metrics are operating normally. We are now redriving the remaining conversational analytics data, and customers may see missing conversational analytics reports for contacts handled during the impact window until the redrive completes, after which the data will become available automatically. We will provide an update by 9:30 AM PST, or sooner if we have additional information to share.",
+        "guid": "https://status.aws.amazon.com/#connect-eu-central-1_1798472796",
+        "link": "https://status.aws.amazon.com/",
+        "pub_date": "Mon, 28 Dec 2026 07:46:36 PST",
+        "title": "Service is operating normally: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region"
+      }
+    ]
+  },
+  {
+    "key": "aws/16e14070c8afab6e",
+    "vendor": "aws",
+    "native_id": "16e14070c8afab6e",
+    "title": "[Resolved] Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+    "url": "https://health.aws.amazon.com/health/status",
+    "impact": "unknown",
+    "status": "resolved",
+    "started_at": "2026-12-28T17:07:11Z",
+    "resolved_at": "2026-12-28T17:07:11Z",
+    "duration_minutes": 0,
+    "components": [
+      "connect-eu-central-1"
+    ],
+    "updates": [
+      {
+        "native_id": "https://status.aws.amazon.com/#connect-eu-central-1_1798477631",
+        "status": "resolved",
+        "body": "We completed redriving the conversational analytics data at 9:00 AM PST, and reports for contacts handled during the impact window are now available. The issue has been resolved and the service is operating normally.",
+        "created_at": "2026-12-28T17:07:11Z"
+      }
+    ],
+    "first_seen_at": "2026-12-29T14:05:12.840694556Z",
+    "raw": [
+      {
+        "description": "We completed redriving the conversational analytics data at 9:00 AM PST, and reports for contacts handled during the impact window are now available. The issue has been resolved and the service is operating normally.",
+        "guid": "https://status.aws.amazon.com/#connect-eu-central-1_1798477631",
+        "link": "https://status.aws.amazon.com/",
+        "pub_date": "Mon, 28 Dec 2026 09:07:11 PST",
+        "title": "Service is operating normally: [Resolved] Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region"
       }
     ]
   }
