@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "record": {
+    "key": "cloudflare/0f4y1p51axmn",
+    "vendor": "cloudflare",
+    "native_id": "0f4y1p51axmn",
+    "title": "Errors on some R2 custom domains",
+    "url": "https://www.cloudflarestatus.com/incidents/0f4y1p51axmn",
+    "impact": "minor",
+    "status": "resolved",
+    "started_at": "2026-12-30T01:35:05.905Z",
+    "resolved_at": "2026-12-30T02:56:39.05Z",
+    "duration_minutes": 81,
+    "components": [
+      "R2"
+    ],
+    "updates": [
+      {
+        "native_id": "sgzvl7scrc3j",
+        "status": "identified",
+        "body": "Cloudflare has identified an issue affecting a subset of R2 custom domains. Since approximately 12:00 UTC on December 29, requests to R2 custom domains on zones where Cloudflare is paused (\"Pause Cloudflare on Site\") fail with HTTP 522 or 502 errors. R2 custom domains on zones that are not paused are not affected. Customers can restore access by un-pausing their zone. We are implementing a fix and will provide an update once it is in place.",
+        "created_at": "2026-12-30T01:35:05.905Z"
+      },
+      {
+        "native_id": "v33x40qmkjtg",
+        "status": "resolved",
+        "body": "This incident is resolved. From 12:02 UTC on December 29 to 01:57 UTC on December 30, requests to R2 custom domains on zones where Cloudflare is paused failed with HTTP 522 or 502 errors. A fix is in place and these domains are serving traffic again.",
+        "created_at": "2026-12-30T02:56:39.05Z"
+      }
+    ],
+    "first_seen_at": "0001-01-01T00:00:00Z",
+    "raw": {
+      "components": [
+        {
+          "created_at": "2022-07-05T10:55:24.000Z",
+          "description": "High-performance storage for files and objects with zero egress charges",
+          "group": false,
+          "group_id": "1km35smx8p41",
+          "id": "hb7g5sq2zz0h",
+          "name": "R2",
+          "only_show_if_degraded": false,
+          "page_id": "yh6f0r4529hb",
+          "position": 15,
+          "showcase": false,
+          "start_date": "2022-07-05",
+          "status": "operational",
+          "updated_at": "2026-12-30T02:56:39.050Z"
+        }
+      ],
+      "created_at": "2026-12-30T01:35:05.905Z",
+      "id": "0f4y1p51axmn",
+      "impact": "minor",
+      "incident_updates": [
+        {
+          "affected_components": null,
+          "body": "This incident is resolved. From 12:02 UTC on December 29 to 01:57 UTC on December 30, requests to R2 custom domains on zones where Cloudflare is paused failed with HTTP 522 or 502 errors. A fix is in place and these domains are serving traffic again.",
+          "created_at": "2026-12-30T02:56:39.050Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-30T02:56:39.050Z",
+          "id": "v33x40qmkjtg",
+          "incident_id": "0f4y1p51axmn",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-30T02:56:39.050Z"
+        },
+        {
+          "affected_components": [
+            {
+              "code": "hb7g5sq2zz0h",
+              "name": "Developer Services - R2",
+              "new_status": "degraded_performance",
+              "old_status": "operational"
+            }
+          ],
+          "body": "Cloudflare has identified an issue affecting a subset of R2 custom domains. Since approximately 12:00 UTC on December 29, requests to R2 custom domains on zones where Cloudflare is paused (\"Pause Cloudflare on Site\") fail with HTTP 522 or 502 errors. R2 custom domains on zones that are not paused are not affected. Customers can restore access by un-pausing their zone. We are implementing a fix and will provide an update once it is in place.",
+          "created_at": "2026-12-30T01:35:05.905Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-30T01:35:05.905Z",
+          "id": "sgzvl7scrc3j",
+          "incident_id": "0f4y1p51axmn",
+          "status": "identified",
+          "tweet_id": null,
+          "updated_at": "2026-12-30T01:35:05.905Z"
+        }
+      ],
+      "monitoring_at": null,
+      "name": "Errors on some R2 custom domains",
+      "page_id": "yh6f0r4529hb",
+      "reminder_intervals": null,
+      "resolved_at": "2026-12-30T02:56:39.050Z",
+      "shortlink": "https://www.cloudflarestatus.com/incidents/0f4y1p51axmn",
+      "started_at": "2026-12-30T01:35:05.905Z",
+      "status": "resolved",
+      "updated_at": "2026-12-30T02:56:39.050Z"
+    }
+  }
+}
