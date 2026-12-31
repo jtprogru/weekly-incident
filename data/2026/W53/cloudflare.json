@@ -135,7 +135,7 @@
       {
         "native_id": "g8vy5l3no604",
         "status": "resolved",
-        "body": "One of Cloudflare's peers experienced a route leak, affecting network performance in South America. We have mitigated impact.",
+        "body": "One of Cloudflare's peers experienced a route leak that affected network performance during two periods on December 28: 17:35–18:10 UTC and 18:25–19:35 UTC. During these periods, some customers may have seen slow or failed requests to R2 and other services that rely on traffic between Cloudflare data centers. South America was most affected, with lower impact in other regions. The leak has ended and service has recovered.",
         "created_at": "2026-12-28T18:25:50.192Z"
       }
     ],
@@ -171,7 +171,7 @@
               "old_status": "operational"
             }
           ],
-          "body": "One of Cloudflare's peers experienced a route leak, affecting network performance in South America. We have mitigated impact.",
+          "body": "One of Cloudflare's peers experienced a route leak that affected network performance during two periods on December 28: 17:35–18:10 UTC and 18:25–19:35 UTC. During these periods, some customers may have seen slow or failed requests to R2 and other services that rely on traffic between Cloudflare data centers. South America was most affected, with lower impact in other regions. The leak has ended and service has recovered.",
           "created_at": "2026-12-28T18:25:50.192Z",
           "custom_tweet": null,
           "deliver_notifications": true,
@@ -180,7 +180,7 @@
           "incident_id": "kxgowb1vekx6",
           "status": "resolved",
           "tweet_id": null,
-          "updated_at": "2026-12-28T18:25:50.192Z"
+          "updated_at": "2026-12-31T02:23:31.086Z"
         }
       ],
       "monitoring_at": null,
@@ -191,7 +191,7 @@
       "shortlink": "https://www.cloudflarestatus.com/incidents/kxgowb1vekx6",
       "started_at": "2026-12-28T17:35:00.000Z",
       "status": "resolved",
-      "updated_at": "2026-12-28T18:26:08.747Z"
+      "updated_at": "2026-12-31T02:23:31.086Z"
     }
   },
   {
@@ -297,8 +297,10 @@
     "title": "Network Interconnect issues in Phoenix",
     "url": "https://www.cloudflarestatus.com/incidents/0cff0oosv7m5",
     "impact": "minor",
-    "status": "identified",
+    "status": "resolved",
     "started_at": "2026-12-30T08:49:56.447Z",
+    "resolved_at": "2026-12-30T14:07:14.988Z",
+    "duration_minutes": 317,
     "components": [
       "Phoenix, United States - (PHX)"
     ],
@@ -314,6 +316,18 @@
         "status": "identified",
         "body": "The issue has been identified and a fix is being implemented.",
         "created_at": "2026-12-30T10:01:58.466Z"
+      },
+      {
+        "native_id": "y58shwh49uw1",
+        "status": "monitoring",
+        "body": "A fix has been implemented and we are monitoring the results.",
+        "created_at": "2026-12-30T13:23:36.91Z"
+      },
+      {
+        "native_id": "nule88g1ftf4",
+        "status": "resolved",
+        "body": "This incident has been resolved.",
+        "created_at": "2026-12-30T14:07:14.988Z"
       }
     ],
     "first_seen_at": "2026-12-30T13:16:36.120855617Z",
@@ -331,14 +345,40 @@
           "position": 40,
           "showcase": false,
           "start_date": null,
-          "status": "degraded_performance",
-          "updated_at": "2026-12-30T08:49:56.447Z"
+          "status": "operational",
+          "updated_at": "2026-12-30T14:07:14.988Z"
         }
       ],
       "created_at": "2026-12-30T08:49:56.447Z",
       "id": "0cff0oosv7m5",
       "impact": "minor",
       "incident_updates": [
+        {
+          "affected_components": null,
+          "body": "This incident has been resolved.",
+          "created_at": "2026-12-30T14:07:14.988Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-30T14:07:14.988Z",
+          "id": "nule88g1ftf4",
+          "incident_id": "0cff0oosv7m5",
+          "status": "resolved",
+          "tweet_id": null,
+          "updated_at": "2026-12-30T14:07:14.988Z"
+        },
+        {
+          "affected_components": null,
+          "body": "A fix has been implemented and we are monitoring the results.",
+          "created_at": "2026-12-30T13:23:36.910Z",
+          "custom_tweet": null,
+          "deliver_notifications": true,
+          "display_at": "2026-12-30T13:23:36.910Z",
+          "id": "y58shwh49uw1",
+          "incident_id": "0cff0oosv7m5",
+          "status": "monitoring",
+          "tweet_id": null,
+          "updated_at": "2026-12-30T13:23:36.910Z"
+        },
         {
           "affected_components": null,
           "body": "The issue has been identified and a fix is being implemented.",
@@ -377,11 +417,11 @@
       "name": "Network Interconnect issues in Phoenix",
       "page_id": "yh6f0r4529hb",
       "reminder_intervals": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-30T14:07:14.988Z",
       "shortlink": "https://www.cloudflarestatus.com/incidents/0cff0oosv7m5",
       "started_at": "2026-12-30T08:49:56.447Z",
-      "status": "identified",
-      "updated_at": "2026-12-30T10:01:58.466Z"
+      "status": "resolved",
+      "updated_at": "2026-12-30T14:07:14.988Z"
     }
   }
 ]
